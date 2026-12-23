@@ -57,12 +57,12 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
 
 | Seite | Begriffe im Glossar |
 |---|---|
-| `salze/aufloesen` | Lösung, Hydrathülle |
+| `salze/aufloesen` | Lösung, Ion, Ionengitter, Dipol, Hydrathülle |
 | `salze/konzentration` | Konzentration |
 | `salze/loesung-herstellen` | Messkolben, Verdünnen |
-| `saeure-base/protonen` | Proton, Säure und Base, Säure-Base-Reaktion |
-| `saeure-base/neutralisation` | Neutralisation |
-| `saeure-base/titration` | Titration |
+| `saeure-base/protonen` | Indikator, Oxonium-Ion, Proton, Säure und Base, Säure-Base-Reaktion, Hydroxid-Ion |
+| `saeure-base/neutralisation` | Neutralisation, Salz |
+| `saeure-base/titration` | Titration, Bürette |
 
 - Daten: `src/data/salze.yaml` (`konzentration`, `loesung-herstellen`; `name`, `formel`, `masse`, `kation`,
   `kationName`, `kationenJeFormel`, `anion`, `anionName`, `anionenJeFormel`), `saeuren.yaml` und `laugen.yaml`
@@ -92,7 +92,7 @@ Vorbild für den Aufbau: `src/saeure-base/titration.yaml` (Abschnitte `versuch`,
 - Eigene Komponenten: `TitrationAnzeige`, `AufloesenAnzeige`, `KonzentrationAnzeige`; Zeichnung
   `src/images/messkolben.svg`. Kopiert, nie nachbauen: C-01 `TeilchenAnzeige`, C-02 `VersuchAnzeige`, C-05
   `PhSkalaAnzeige`, C-06 `UebergabeAnzeige`.
-- `titration`: 10,00 mL Salzsäure, Natronlauge 0,10 mol/L, Umschlag bei 12,00 mL, Bromthymolblau (kein
+- `titration`: 10,00 mL Salzsäure, Natronlauge 0,10 mol/L, Umschlag bei 12,40 mL (nur mit Tropfen erreichbar; Säure 0,124 mol/L), Bromthymolblau (kein
   Phenolphthalein), 1 Kugel = 0,2 mmol (die Seite nennt den Wert nicht, sonst verrät die Lupe `probe`). Schutzbrille zeigen (`daten/piktogramme/schutzbrille.svg`, Nachweis dort);
   nicht für zu Hause anbieten.
 - `loesung-herstellen`: **Kochsalz**, 0,20 mol/L, 250 mL, 2,92 g.
@@ -109,7 +109,7 @@ Adressen im Plan unter „Recherche“. Stoffwerte aus `daten/stoffe.yaml` vor d
 - Belegt: Kupfersulfat-Pentahydrat als Feststoff H302, H318, H410. Natronlauge und Salzsäure je 0,10 mol/L: keine
   Haut- oder Augengefahr (Datenblätter; teils H290).
 - Unbelegt, im PR nennen: Einstufung der Kupfersulfat-Lösung (nur aus CLP-Gemischregeln abgeleitet, ein Datenblatt
-  für 0,5 mol/L weicht ab) und der Salzsäure 0,12 mol/L (von 0,10 mol/L übertragen).
+  für 0,5 mol/L weicht ab) und der Salzsäure 0,124 mol/L (von 0,10 mol/L übertragen).
 
 ## Adding a chapter or round
 
@@ -126,3 +126,6 @@ Adressen im Plan unter „Recherche“. Stoffwerte aus `daten/stoffe.yaml` vor d
 - Zahlen- und Generator-Felder brauchen `unit` (de, en), sonst wird „15 mL“ nicht gelesen (Prüfung der Musterseite).
 - Keine Aufgabe, deren Antwort im Bild oder Simulationstext steht (Prüfung der Musterseite).
 - `explainer-text-load`: Erklärungen richtiger Antworten auf einen Satz, nichts wiederholen, was das Bild sagt.
+- Zuordnungen und Reihenfolgen dürfen nicht über Signalwörter oder gleiche Elementzeichen lösbar sein; Rechenaufgaben
+  nicht durch reines Addieren der genannten Zahlen (Prüfung als Kind).
+- Inline-Formeln `$…$` nie über zwei Zeilen: sonst steht roher LaTeX-Text auf der Seite (Prüfung als Kind).
