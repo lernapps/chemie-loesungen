@@ -1,0 +1,27 @@
+# Block für src/salze/konzentration.yaml (in `blocks` einer section).
+- type: vue-component
+  component: KonzentrationAnzeige
+  props:
+    texte:
+      stoff: { de: Stoff, en: Substance }
+      formel: { de: Formel, en: Formula }
+      loesung: { de: "Kupfersulfat-Lösung", en: "Copper sulfate solution" }
+      n: { de: "Stoffmenge n", en: "Amount of substance n" }
+      v: { de: "Volumen V der Lösung", en: "Volume V of the solution" }
+      farbe: { de: "Die Lösung ist {farbe}.", en: "The solution is {farbe}." }
+      hell: { de: hellblau, en: pale blue }
+      mittel: { de: mittelblau, en: medium blue }
+      dunkel: { de: dunkelblau, en: dark blue }
+      ghs05: { de: "Gefahrenzeichen Ätzwirkung (GHS05)", en: "Hazard pictogram corrosion (GHS05)" }
+      ghs09: { de: "Gefahrenzeichen Umwelt (GHS09)", en: "Hazard pictogram environment (GHS09)" }
+      hinweis: { de: "Nicht zu Hause, nicht in den Abfluss.", en: "Not at home, not down the drain." }
+      gefahr:
+        de: "Kupfersulfat-Lösung schadet Wasserlebewesen. Stärkere Lösungen an diesem Regler können die Augen schwer schädigen, dünne reizen sie."
+        en: "Copper sulfate solution harms aquatic life. The stronger solutions on these sliders can seriously damage your eyes, thin ones irritate them."
+      quelle:
+        de: "Quelle der Einstufung: Verordnung (EU) 2016/1179"
+        en: "Source of the classification: Regulation (EU) 2016/1179"
+      dezimal: { de: ",", en: "." }
+  nojs:
+    de: "Bild: Becherglas mit blauer Kupfersulfat-Lösung, zwei Regler für Stoffmenge und Volumen. Bei 0,04 mol in 200 mL ist c = n / V = 0,20 mol/L. Mehr Stoff bei gleichem Volumen macht die Lösung dunkler, mehr Volumen bei gleichem Stoff macht sie heller. Gefahrenzeichen GHS05 (Ätzwirkung) und GHS09 (Umwelt): nicht zu Hause, nicht in den Abfluss."
+    en: "Picture: a beaker of blue copper sulfate solution and two sliders for amount of substance and volume. With 0.04 mol in 200 mL, c = n / V = 0.20 mol/L. More substance in the same volume makes the solution darker, more volume with the same substance makes it paler. Hazard pictograms GHS05 (corrosion) and GHS09 (environment): not at home, not down the drain."
