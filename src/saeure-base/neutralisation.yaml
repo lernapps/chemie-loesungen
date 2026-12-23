@@ -1,16 +1,236 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "Neutralisation", en: "Neutralisation" }
+description:
+  de: "Säure und Lauge heben sich auf: Du beschreibst die Neutralisation mit Gleichungen und findest heraus, welches Salz entsteht."
+  en: "Acid and alkali cancel out: you describe neutralisation with equations and find out which salt forms."
 competencies: [neutralisation]
 blocks:
+  - type: text
+    text:
+      de: |
+        **Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Salzsäure ist ätzend, wenn sie konzentriert ist,
+        Natronlauge auch. Mischst du sie im richtigen Verhältnis, entsteht eine neutrale Lösung. Doch ist es dann nur
+        noch Wasser? Eine **Lauge** ist eine alkalische Lösung.
+      en: |
+        **What is left when acid and alkali cancel out?** Concentrated hydrochloric acid is corrosive, and so is
+        concentrated sodium hydroxide solution. Mix them in the right ratio and you get a neutral solution. But is it
+        then just water? Here, an **alkali** means an alkaline solution.
+  - type: definition
+    term: { de: "Neutralisation", en: "Neutralisation" }
+    explanation:
+      de: "Bei einer Neutralisation geben Oxonium-Ionen H₃O⁺ je ein Proton an Hydroxid-Ionen OH⁻. Aus beiden wird Wasser."
+      en: "In a neutralisation, oxonium ions H₃O⁺ each give a proton to a hydroxide ion OH⁻. Both become water."
   - type: section
-    id: uebung
-    title: { de: "Aufgaben", en: "Exercises" }
+    id: versuch
+    title: { de: "Versuch: mischen und eindampfen", en: "Experiment: mix and evaporate" }
     blocks:
+      - type: text
+        text:
+          de: "Im Versuch kommt zu Salzsäure genau so viel Natronlauge, dass gleich viel Säure wie Lauge da ist. Geh die Schritte durch und achte darauf, was am Ende im Becherglas liegt. Den Versuch machst du nicht zu Hause."
+          en: "In the experiment, sodium hydroxide solution is added to hydrochloric acid until there is as much alkali as acid. Go through the steps and watch what is in the beaker at the end. Do not do this experiment at home."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [brenner]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            brennerAn: { de: Brenner an, en: Burner on }
+            brennerAus: { de: Brenner aus, en: Burner off }
+          schritte:
+            - satz:
+                {
+                  de: "Salzsäure mit Universalindikator, einem Farbstoff: Die Lösung ist rot, also sauer.",
+                  en: "Hydrochloric acid with universal indicator, a dye: the solution is red, so acidic.",
+                }
+              inhalt: { fluessig: 0.4, farbe: rot }
+              stand: { brenner: false }
+            - satz:
+                {
+                  de: "Die passende Menge Natronlauge ist dazugekommen: Die Lösung ist grün, also neutral.",
+                  en: "The matching amount of sodium hydroxide solution has been added: the solution is green, so neutral.",
+                }
+              inhalt: { fluessig: 0.8, farbe: gruen }
+              stand: { brenner: false }
+            - satz:
+                {
+                  de: "Dieselbe Mischung, jetzt ohne Farbstoff, wird erhitzt. Das Wasser verdampft.",
+                  en: "The same mixture, now without dye, is heated. The water evaporates.",
+                }
+              inhalt: { fluessig: 0.5, farbe: farblos, blasen: true }
+              stand: { brenner: true }
+            - satz:
+                {
+                  de: "Das Wasser ist weg. Am Boden liegt ein weißer Feststoff: Kochsalz (Natriumchlorid).",
+                  en: "The water is gone. A white solid lies at the bottom: table salt (sodium chloride).",
+                }
+              inhalt: { fluessig: 0, feststoff: weiss }
+              stand: { brenner: false }
+        nojs:
+          de: "Bild: Salzsäure mit Universalindikator ist rot. Mit gleich viel Natronlauge wird sie grün. Dampft man die Mischung ohne Farbstoff ein, bleibt weißes Kochsalz zurück. Schutzbrille tragen."
+          en: "Picture: hydrochloric acid with universal indicator is red. With as much sodium hydroxide solution it turns green. If you evaporate the mixture without dye, white table salt is left. Wear safety goggles."
+  - type: section
+    id: teilchen
+    title: { de: "Was passiert mit den Ionen?", en: "What happens to the ions?" }
+    blocks:
+      - type: text
+        text:
+          de: "Salzsäure enthält H₃O⁺ und Cl⁻, Natronlauge enthält Na⁺ und OH⁻. Schalte zwischen vorher und nachher um und vergleiche: Welche Teilchen sind noch da?"
+          en: "Hydrochloric acid contains H₃O⁺ and Cl⁻, sodium hydroxide solution contains Na⁺ and OH⁻. Switch between before and after and compare: which particles are still there?"
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: ion
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            wahl: { de: Zeitpunkt, en: Moment }
+            pause: { de: Pause, en: Pause }
+            weiter: { de: Bewegen, en: Move }
+          arten:
+            - id: h3o
+              name: { de: Oxonium-Ion, en: oxonium ion }
+              ladung: 1
+              kugeln:
+                - { symbol: { de: H, en: H }, x: 0, y: -19 }
+                - { symbol: { de: H, en: H }, x: -17, y: 11 }
+                - { symbol: { de: H, en: H }, x: 17, y: 11 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+            - id: cl
+              name: { de: Chlorid-Ion, en: chloride ion }
+              ladung: -1
+              kugeln: [{ symbol: { de: Cl, en: Cl }, x: 0, y: 0 }]
+            - id: na
+              name: { de: Natrium-Ion, en: sodium ion }
+              ladung: 1
+              kugeln: [{ symbol: { de: Na, en: Na }, x: 0, y: 0 }]
+            - id: oh
+              name: { de: Hydroxid-Ion, en: hydroxide ion }
+              ladung: -1
+              kugeln:
+                - { symbol: { de: H, en: H }, x: 18, y: 0 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+            - id: wasser
+              name: { de: Wasser-Molekül, en: water molecule }
+              kugeln:
+                - { symbol: { de: H, en: H }, x: -18, y: 13 }
+                - { symbol: { de: H, en: H }, x: 18, y: 13 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+          szenen:
+            - id: vorher
+              name: { de: vorher, en: before }
+              anordnung: geloest
+              satz:
+                de: "Vor dem Mischen: je 3 H₃O⁺, Cl⁻, Na⁺ und OH⁻. Das Wasser der Lösungen ist nicht gezeichnet."
+                en: "Before mixing: 3 each of H₃O⁺, Cl⁻, Na⁺ and OH⁻. The water of the solutions is not drawn."
+              teilchen:
+                [{ art: h3o, anzahl: 3 }, { art: cl, anzahl: 3 }, { art: na, anzahl: 3 }, { art: oh, anzahl: 3 }]
+            - id: nachher
+              name: { de: nachher, en: after }
+              anordnung: geloest
+              satz:
+                de: "Nach dem Mischen: Aus den H₃O⁺ und OH⁻ sind 6 Wasser-Moleküle geworden, die an den Ionen liegen. Na⁺ und Cl⁻ sind unverändert."
+                en: "After mixing: the H₃O⁺ and OH⁻ have become 6 water molecules, which sit next to the ions. Na⁺ and Cl⁻ are unchanged."
+              teilchen: [{ art: na, anzahl: 3 }, { art: cl, anzahl: 3 }, { art: wasser, anzahl: 6 }]
+        nojs:
+          de: "Bild: Vorher sind H₃O⁺, Cl⁻, Na⁺ und OH⁻ gelöst. Nachher sind aus H₃O⁺ und OH⁻ Wasser-Moleküle geworden, Na⁺ und Cl⁻ sind noch da."
+          en: "Picture: before, H₃O⁺, Cl⁻, Na⁺ and OH⁻ are dissolved. After, H₃O⁺ and OH⁻ have become water molecules, Na⁺ and Cl⁻ are still there."
+      - type: text
+        text:
+          de: "Na⁺ und Cl⁻ reagieren nicht, sie bleiben gelöst. Erst beim Eindampfen lagern sie sich zum festen **Salz** zusammen, einem Stoff aus Ionen. Das Salz ist also nie verschwunden."
+          en: "Na⁺ and Cl⁻ do not react, they stay dissolved. Only when you evaporate the water do they join into the solid **salt**, a substance made of ions. So the salt never disappeared."
+  - type: section
+    id: gleichung
+    title: { de: "Die Reaktionsgleichung", en: "The reaction equation" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Mit den Formeln der Stoffe schreibst du: HCl + NaOH → NaCl + H₂O. Die Ionen zeigen, was wirklich reagiert:
+            H₃O⁺ + OH⁻ → 2 H₂O.
+
+            Das Salz setzt sich aus dem positiven Ion der Lauge und dem negativen Ion der Säure zusammen:
+          en: |
+            With the formulas of the substances you write: HCl + NaOH → NaCl + H₂O. The ions show what really reacts:
+            H₃O⁺ + OH⁻ → 2 H₂O.
+
+            The salt is made of the positive ion of the alkali and the negative ion of the acid:
+      - type: table
+        caption: { de: "Säuren, Laugen und ihre Ionen", en: "Acids, alkalis and their ions" }
+        header:
+          [
+            { de: Lösung von, en: Solution of },
+            { de: Ionen für das Salz, en: Ions for the salt },
+            { de: Salz heißt, en: Salt is called },
+          ]
+        rows:
+          - [
+              { de: "Salzsäure HCl", en: "hydrochloric acid HCl" },
+              { de: "Cl⁻", en: "Cl⁻" },
+              { de: "… chlorid", en: "… chloride" },
+            ]
+          - [
+              { de: "Salpetersäure HNO₃", en: "nitric acid HNO₃" },
+              { de: "NO₃⁻", en: "NO₃⁻" },
+              { de: "… nitrat", en: "… nitrate" },
+            ]
+          - [
+              { de: "Schwefelsäure H₂SO₄", en: "sulfuric acid H₂SO₄" },
+              { de: "SO₄²⁻", en: "SO₄²⁻" },
+              { de: "… sulfat", en: "… sulfate" },
+            ]
+          - [
+              { de: "Natriumhydroxid NaOH", en: "sodium hydroxide NaOH" },
+              { de: "Na⁺", en: "Na⁺" },
+              { de: "Natrium …", en: "sodium …" },
+            ]
+          - [
+              { de: "Kaliumhydroxid KOH", en: "potassium hydroxide KOH" },
+              { de: "K⁺", en: "K⁺" },
+              { de: "Kalium …", en: "potassium …" },
+            ]
+          - [
+              { de: "Calciumhydroxid Ca(OH)₂", en: "calcium hydroxide Ca(OH)₂" },
+              { de: "Ca²⁺", en: "Ca²⁺" },
+              { de: "Calcium …", en: "calcium …" },
+            ]
+      - type: text
+        text:
+          de: |
+            Die Ladungen im Salz müssen sich aufheben. Eine **Formeleinheit** ist die kleinste Ionengruppe, die die
+            Formel angibt: Ca(OH)₂ sind ein Ca²⁺ und zwei OH⁻. Zähle deshalb, wie viele H₃O⁺ die Säure liefert und
+            wie viele OH⁻ die Lauge. Beide Zahlen müssen am Ende gleich sein:
+
+            H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O
+          en: |
+            The charges in the salt must cancel out. A **formula unit** is the smallest group of ions that the formula
+            states: Ca(OH)₂ is one Ca²⁺ and two OH⁻. So count how many H₃O⁺ the acid provides and how many OH⁻ the
+            alkali provides. In the end both numbers must be equal:
+
+            H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O
+  - type: section
+    id: ph
+    title: { de: "Ist das Ergebnis immer neutral?", en: "Is the result always neutral?" }
+    blocks:
+      - type: text
+        text:
+          de: "Neutral wird die Lösung nur, wenn genau gleich viele H₃O⁺ und OH⁻ zusammenkommen. Sonst bleibt eine Sorte übrig. Der **pH-Wert** sagt, wie sauer oder alkalisch eine Lösung ist. Schiebe den Regler und beobachte Farbe und Ionen."
+          en: "The solution only turns neutral if exactly equal numbers of H₃O⁺ and OH⁻ meet. Otherwise one kind is left over. The **pH value** says how acidic or alkaline a solution is. Move the slider and watch colour and ions."
       - type: vue-component
         component: PhSkalaAnzeige
         props:
           indikatoren: { data: indikatoren }
           wert: 7
+          ionen: true
           texte:
             regler: { de: pH-Wert, en: pH value }
             sauer: { de: sauer, en: acidic }
@@ -29,8 +249,168 @@ blocks:
         nojs:
           de: "Bild: pH-Skala von 0 bis 14. Universalindikator ist bei pH 7 grün, darunter gelb bis rot, darüber blau bis violett."
           en: "Picture: pH scale from 0 to 14. Universal indicator is green at pH 7, yellow to red below, blue to violet above."
-      - type: true-false
-        id: platzhalter
-        text: { de: "Diese Seite ist noch in Arbeit.", en: "This page is still being written." }
-        answer: true
-        explanation: { de: "Platzhalter.", en: "Placeholder." }
+  - type: section
+    id: uebung
+    title: { de: "Aufgaben", en: "Exercises" }
+    blocks:
+      - type: matching
+        id: salz-zuordnen
+        text: { de: "Welches Salz entsteht? Ordne zu.", en: "Which salt forms? Match them." }
+        pairs:
+          - {
+              left: { de: "Salpetersäure + Kaliumhydroxid", en: "nitric acid + potassium hydroxide" },
+              right: { de: "KNO₃", en: "KNO₃" },
+            }
+          - {
+              left: { de: "Schwefelsäure + Natriumhydroxid", en: "sulfuric acid + sodium hydroxide" },
+              right: { de: "Na₂SO₄", en: "Na₂SO₄" },
+            }
+          - {
+              left: { de: "Salzsäure + Calciumhydroxid", en: "hydrochloric acid + calcium hydroxide" },
+              right: { de: "CaCl₂", en: "CaCl₂" },
+            }
+          - {
+              left: { de: "Salpetersäure + Calciumhydroxid", en: "nitric acid + calcium hydroxide" },
+              right: { de: "Ca(NO₃)₂", en: "Ca(NO₃)₂" },
+            }
+        explanation:
+          de: "Das positive Ion kommt aus der Lauge, das negative aus der Säure. Die Ladungen heben sich auf."
+          en: "The positive ion comes from the alkali, the negative one from the acid. The charges cancel out."
+        hint:
+          {
+            de: "Lies in der Tabelle nach, welches Ion jede Seite mitbringt.",
+            en: "Look up in the table which ion each side brings.",
+          }
+      - type: single-choice
+        id: was-reagiert
+        text:
+          de: "Du gibst Kalilauge (Kaliumhydroxid-Lösung) zu Salpetersäure. Welche Gleichung zeigt, was wirklich reagiert?"
+          en: "You add potassium hydroxide solution to nitric acid. Which equation shows what really reacts?"
+        options:
+          - text: { de: "H₃O⁺ + OH⁻ → 2 H₂O", en: "H₃O⁺ + OH⁻ → 2 H₂O" }
+            correct: true
+            info: { de: "Nur das Proton wechselt den Platz.", en: "Only the proton moves." }
+          - text: { de: "K⁺ + NO₃⁻ → KNO₃", en: "K⁺ + NO₃⁻ → KNO₃" }
+            correct: false
+            info: { de: "Diese Ionen bleiben in der Lösung getrennt.", en: "These ions stay apart in the solution." }
+          - text: { de: "H₃O⁺ + NO₃⁻ → HNO₃ + H₂O", en: "H₃O⁺ + NO₃⁻ → HNO₃ + H₂O" }
+            correct: false
+            info:
+              {
+                de: "Die Säure gibt ihr Proton ab, sie holt es nicht zurück.",
+                en: "The acid gives its proton away, it does not take it back.",
+              }
+          - text: { de: "K⁺ + OH⁻ → KOH", en: "K⁺ + OH⁻ → KOH" }
+            correct: false
+            info:
+              {
+                de: "Die Lauge liefert OH⁻, das verbraucht wird. K⁺ reagiert nicht.",
+                en: "The alkali provides OH⁻, which is used up. K⁺ does not react.",
+              }
+        explanation:
+          de: "Bei jeder dieser Neutralisationen reagieren H₃O⁺ und OH⁻. Die anderen Ionen schauen nur zu."
+          en: "In each of these neutralisations H₃O⁺ and OH⁻ react. The other ions only look on."
+        hint: { de: "Welche Teilchen sind nachher nicht mehr da?", en: "Which particles are gone afterwards?" }
+      - type: generated
+        id: laugen-bedarf
+        given:
+          s: { pick: 1, from: { data: saeuren } }
+          l: { pick: 1, from: { data: laugen } }
+          k: { oneOf: [2, 4, 6, 8] }
+        where: ["s.protonen != l.hydroxid"]
+        task:
+          text:
+            de: "Vollständig neutralisieren: Wie viele Formeleinheiten {{l.formel}} braucht es für {{k}} Teilchen {{s.formel}}?"
+            en: "Complete neutralisation: how many formula units of {{l.formel}} are needed for {{k}} particles of {{s.formel}}?"
+        answer: { value: "k * s.protonen / l.hydroxid", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "k"
+            message:
+              de: "Du hast eins zu eins gerechnet. Zähle, wie viele Protonen und wie viele OH⁻ jede Formel hat."
+              en: "You matched them one to one. Count how many protons and how many OH⁻ each formula has."
+          - value: "k * l.hydroxid / s.protonen"
+            message:
+              de: "Du hast Säure und Lauge vertauscht. Wer mehr OH⁻ mitbringt, braucht weniger Formeleinheiten."
+              en: "You swapped acid and alkali. A formula unit with more OH⁻ means you need fewer of them."
+        hint: { de: "Zähle zuerst alle Protonen der Säure.", en: "First count all the protons of the acid." }
+        steps:
+          - de: "Zähle die Protonen: {{k}} mal die Protonen von {{s.formel}}."
+            en: "Count the protons: {{k}} times the protons of {{s.formel}}."
+          - de: "Teile durch die OH⁻ in {{l.formel}}: {{answer}} Formeleinheiten."
+            en: "Divide by the OH⁻ in {{l.formel}}: {{answer}} formula units."
+      - type: multiple-choice
+        id: eindampfen
+        text:
+          de: "Du neutralisierst Calciumhydroxid-Lösung genau mit Salzsäure und dampfst dann ein. Was stimmt?"
+          en: "You neutralise calcium hydroxide solution exactly with hydrochloric acid and then evaporate it. What is true?"
+        options:
+          - text:
+              {
+                de: "Vor dem Eindampfen sind Ca²⁺ und Cl⁻ gelöst.",
+                en: "Before evaporating, Ca²⁺ and Cl⁻ are dissolved.",
+              }
+            correct: true
+            info: { de: "Diese Ionen reagieren nicht.", en: "These ions do not react." }
+          - text: { de: "Zurück bleibt CaCl₂.", en: "CaCl₂ is left behind." }
+            correct: true
+            info: { de: "Je ein Ca²⁺ braucht zwei Cl⁻.", en: "Each Ca²⁺ needs two Cl⁻." }
+          - text:
+              {
+                de: "Zurück bleibt nichts, denn Säure und Lauge haben sich aufgehoben.",
+                en: "Nothing is left, because acid and alkali have cancelled out.",
+              }
+            correct: false
+            info: { de: "Aufgehoben haben sich nur H₃O⁺ und OH⁻.", en: "Only H₃O⁺ and OH⁻ have cancelled out." }
+          - text:
+              {
+                de: "Das Salz entsteht erst, weil Ca²⁺ ein Proton abgibt.",
+                en: "The salt only forms because Ca²⁺ gives away a proton.",
+              }
+            correct: false
+            info: { de: "Ca²⁺ hat kein Proton, das es abgeben könnte.", en: "Ca²⁺ has no proton to give." }
+        explanation:
+          de: "Die Ionen der Säure und der Lauge, die nicht reagieren, bilden beim Eindampfen das Salz."
+          en: "The ions of acid and alkali that do not react form the salt when you evaporate."
+        hint: { de: "Folge jedem Ion: Reagiert es oder bleibt es?", en: "Follow each ion: does it react or stay?" }
+      - type: single-choice
+        id: ungleiche-mengen
+        text:
+          de: "Du mischst Salpetersäure mit 0,020 mol HNO₃ und Kalilauge mit 0,030 mol KOH und gibst Universalindikator dazu. Welche Farbe erwartest du?"
+          en: "You mix nitric acid containing 0.020 mol HNO₃ with potassium hydroxide solution containing 0.030 mol KOH and add universal indicator. Which colour do you expect?"
+        options:
+          - text:
+              {
+                de: "Grün, denn bei jeder Neutralisation entsteht pH 7.",
+                en: "Green, because every neutralisation gives pH 7.",
+              }
+            correct: false
+            info:
+              { de: "Vergleiche, wie viele H₃O⁺ und OH⁻ zusammenkommen.", en: "Compare how many H₃O⁺ and OH⁻ meet." }
+          - text: { de: "Rot bis gelb", en: "Red to yellow" }
+            correct: false
+            info:
+              {
+                de: "Diese Farben zeigen übrige H₃O⁺. Welche Sorte bleibt hier?",
+                en: "These colours show H₃O⁺ left over. Which kind is left here?",
+              }
+          - text: { de: "Blau bis violett", en: "Blue to violet" }
+            correct: true
+            info: { de: "Es kommen mehr OH⁻ als H₃O⁺ zusammen.", en: "More OH⁻ than H₃O⁺ come together." }
+          - text: { de: "Keine, weil sich alles aufgehoben hat.", en: "None, because everything has cancelled out." }
+            correct: false
+            info:
+              {
+                de: "Nur gleich viele H₃O⁺ und OH⁻ heben sich auf.",
+                en: "Only equal numbers of H₃O⁺ and OH⁻ cancel out.",
+              }
+        explanation:
+          de: "Die Stoffmengen sind ungleich. Ein Teil der OH⁻ findet keinen Partner, die Lösung ist alkalisch."
+          en: "The amounts are unequal. Some OH⁻ finds no partner, so the solution is alkaline."
+        hint: { de: "Eine Stoffmenge ist größer. Was bleibt übrig?", en: "One amount is larger. What is left over?" }
+      - type: note
+        title: { de: "Rückblick", en: "Looking back" }
+        blocks:
+          - type: text
+            text:
+              de: "Du hast eine Neutralisation mit Gleichungen beschrieben, das Salz aus den Ionen von Säure und Lauge zusammengesetzt und geprüft, wann die Lösung nicht neutral wird."
+              en: "You described a neutralisation with equations, built the salt from the ions of acid and alkali and checked when the solution does not turn neutral."
