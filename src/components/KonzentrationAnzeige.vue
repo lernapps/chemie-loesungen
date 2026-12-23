@@ -27,6 +27,8 @@ const props = defineProps<{
   texte: {
     stoff: string;
     formel: string;
+    /** "Formel zeigen": the formula stays closed until the learner has made a guess. */
+    zeigen: string;
     loesung: string;
     n: string;
     v: string;
@@ -107,10 +109,13 @@ function stelle(ziel: "n" | "v", e: Event): void {
       />
     </div>
 
-    <p class="konz-formel" aria-live="polite">
-      <span class="konz-marke formel">{{ texte.formel }}</span> c = n / V = {{ nText }} /
-      {{ literText(v, texte.dezimal) }} L <strong>= {{ cWert }} mol/L</strong>
-    </p>
+    <details class="konz-formel">
+      <summary>{{ texte.zeigen }}</summary>
+      <p aria-live="polite">
+        <span class="konz-marke formel">{{ texte.formel }}</span> c = n / V = {{ nText }} /
+        {{ literText(v, texte.dezimal) }} L <strong>= {{ cWert }} mol/L</strong>
+      </p>
+    </details>
 
     <div class="konz-gefahr">
       <div class="konz-zeichen">
@@ -235,6 +240,11 @@ function stelle(ziel: "n" | "v", e: Event): void {
 }
 .konz-marke.formel {
   background: #6b21a8;
+}
+.konz-formel summary {
+  min-height: 44px;
+  line-height: 44px;
+  cursor: pointer;
 }
 .konz-bild {
   display: block;

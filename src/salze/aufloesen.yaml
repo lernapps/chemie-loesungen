@@ -221,16 +221,16 @@ blocks:
       - type: matching
         id: ion-wasser
         text:
-          de: "Vier Beschreibungen zeigen je ein Ion aus Li₂S oder MgF₂ in seiner Hydrathülle. Welches Ion ist es jeweils?"
-          en: "Four descriptions each show one ion from Li₂S or MgF₂ in its hydration shell. Which ion is it in each case?"
+          de: "Vier Beschreibungen zeigen je ein Ion aus LiBr oder MgCl₂ in seiner Hydrathülle. Welches Ion ist es jeweils?"
+          en: "Four descriptions each show one ion from LiBr or MgCl₂ in its hydration shell. Which ion is it in each case?"
         pairs:
-          - left: { de: "Li₂S: H zeigen nach innen", en: "Li₂S: H point inwards" }
-            right: { de: "S²⁻", en: "S²⁻" }
-          - left: { de: "Li₂S: O zeigen nach innen", en: "Li₂S: O point inwards" }
+          - left: { de: "LiBr: H zeigen nach innen", en: "LiBr: H point inwards" }
+            right: { de: "Br⁻", en: "Br⁻" }
+          - left: { de: "LiBr: O zeigen nach innen", en: "LiBr: O point inwards" }
             right: { de: "Li⁺", en: "Li⁺" }
-          - left: { de: "MgF₂: H zeigen nach innen", en: "MgF₂: H point inwards" }
-            right: { de: "F⁻", en: "F⁻" }
-          - left: { de: "MgF₂: O zeigen nach innen", en: "MgF₂: O point inwards" }
+          - left: { de: "MgCl₂: H zeigen nach innen", en: "MgCl₂: H point inwards" }
+            right: { de: "Cl⁻", en: "Cl⁻" }
+          - left: { de: "MgCl₂: O zeigen nach innen", en: "MgCl₂: O point inwards" }
             right: { de: "Mg²⁺", en: "Mg²⁺" }
         explanation:
           de: "Die etwas positiven H zeigen zu negativen Ionen, das etwas negative O zu positiven. Metalle bilden hier die positiven Ionen."

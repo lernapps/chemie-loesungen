@@ -100,6 +100,7 @@ Vorbild für den Aufbau: `src/saeure-base/titration.yaml` (Abschnitte `versuch`,
 - `loesung-herstellen`: **Kochsalz**, 0,20 mol/L, 250 mL, 2,92 g.
 - `konzentration`: Kupfersulfat **nur hier** am Regler, immer mit GHS05, GHS09 und „nicht zu Hause, nicht in den
   Abfluss“. n 0,02–0,10 mol, V 100–500 mL.
+  Die Formelzeile ist zugeklappt, die Definition steht hinter dem Regler: erst vermuten, dann Formel.
 - Versuche für zu Hause nur, wenn harmlos; gefährliche ohne Mengen und Anleitung.
 - Selbst gezeichnet (SVG) oder frei lizenziert mit Nachweis. Alt-Text und Unterschrift in de und en.
 

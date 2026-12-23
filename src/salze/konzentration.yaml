@@ -50,11 +50,6 @@ blocks:
         hint:
           de: "Wie viel Kochsalz wäre es, wenn jedes Glas genau 1 L Lösung derselben Art enthielte?"
           en: "How much table salt would there be if each glass held exactly 1 L of the same solution?"
-  - type: definition
-    term: { de: "Konzentration", en: "Concentration" }
-    explanation:
-      de: "Die Konzentration $c$ (genauer: Stoffmengenkonzentration) sagt, welche Stoffmenge $n$ in jedem Liter Lösung steckt: $c = \\frac{n}{V}$. $V$ ist das Volumen der ganzen Lösung. Die Einheit ist mol/L."
-      en: "The concentration $c$ (more exactly: amount concentration) tells you which amount of substance $n$ is in each litre of solution: $c = \\frac{n}{V}$. $V$ is the volume of the whole solution. The unit is mol/L."
   - type: section
     id: versuch
     title: { de: "Stelle n und V ein", en: "Set n and V" }
@@ -63,18 +58,21 @@ blocks:
         text:
           de: |
             Kochsalzlösung sieht immer farblos aus. Kupfersulfat-Lösung ist blau, deshalb siehst du hier am Regler,
-            wie konzentriert sie ist. Ändere erst nur $n$, dann nur $V$. Sage vorher: Wird das Blau dunkler oder heller?
+            wie konzentriert sie ist. Ändere erst nur die Stoffmenge $n$, dann nur das Volumen $V$. Sage vorher: Wird das Blau dunkler oder heller?
             Finde danach zwei verschiedene Einstellungen mit derselben Farbe. Was haben sie gemeinsam?
+            Öffne die Formel erst, wenn du eine Vermutung hast.
           en: |
             Table salt solution always looks colourless. Copper sulfate solution is blue, so on these sliders you can
-            see how concentrated it is. First change only $n$, then only $V$. Predict first: will the blue get darker or
+            see how concentrated it is. First change only the amount of substance $n$, then only the volume $V$. Predict first: will the blue get darker or
             paler? Then find two different settings with the same colour. What do they have in common?
+            Open the formula only once you have a guess.
       - type: vue-component
         component: KonzentrationAnzeige
         props:
           texte:
             stoff: { de: Stoff, en: Substance }
             formel: { de: Formel, en: Formula }
+            zeigen: { de: Formel zeigen, en: Show the formula }
             loesung: { de: "Kupfersulfat-Lösung", en: "Copper sulfate solution" }
             n: { de: "Stoffmenge n", en: "Amount of substance n" }
             v: { de: "Volumen V der Lösung", en: "Volume V of the solution" }
@@ -98,6 +96,11 @@ blocks:
         nojs:
           de: "Bild: Becherglas mit blauer Kupfersulfat-Lösung, zwei Regler für Stoffmenge und Volumen. Bei 0,04 mol in 200 mL ist c = n / V = 0,20 mol/L. Mehr Stoff bei gleichem Volumen macht die Lösung dunkler, mehr Volumen bei gleichem Stoff macht sie heller. Gefahrenzeichen GHS09 (Umwelt) bei jeder Einstellung, ab etwa 0,12 mol/L auch GHS05 (Ätzwirkung, schwere Augenschäden): nicht zu Hause, nicht in den Abfluss."
           en: "Picture: a beaker of blue copper sulfate solution and two sliders for amount of substance and volume. With 0.04 mol in 200 mL, c = n / V = 0.20 mol/L. More substance in the same volume makes the solution darker, more volume with the same substance makes it paler. Hazard pictogram GHS09 (environment) at every setting, from about 0.12 mol/L also GHS05 (corrosion, serious eye damage): not at home, not down the drain."
+  - type: definition
+    term: { de: "Konzentration", en: "Concentration" }
+    explanation:
+      de: "Die Konzentration $c$ (genauer: Stoffmengenkonzentration) sagt, welche Stoffmenge $n$ in jedem Liter Lösung steckt: $c = \\frac{n}{V}$. $V$ ist das Volumen der ganzen Lösung. Die Einheit ist mol/L."
+      en: "The concentration $c$ (more exactly: amount concentration) tells you which amount of substance $n$ is in each litre of solution: $c = \\frac{n}{V}$. $V$ is the volume of the whole solution. The unit is mol/L."
   - type: section
     id: rechnen
     title: { de: "Rechne c aus", en: "Calculate c" }
