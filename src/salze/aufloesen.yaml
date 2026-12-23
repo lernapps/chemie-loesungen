@@ -8,11 +8,12 @@ blocks:
   - type: text
     text:
       de: |
-        **Wo ist das Salz hin?** Du rührst Kochsalz (Natriumchlorid) in Wasser. Bald siehst du nichts mehr davon.
-        Ist es weg? Und was schwimmt dann in unserer Lösung?
+        Salz kennst du vom Kochen. Stell dir vor, du untersuchst es in einem Raum für Versuche.
+        So ein Raum heißt Labor. Dort rührst du Salz in Wasser, und bald siehst du nichts mehr.
+        **Ist das Salz weg, oder steckt es noch darin?**
       en: |
-        **Where has the salt gone?** You stir table salt (sodium chloride) into water. Soon you see nothing of it.
-        Is it gone? And what is floating in our solution then?
+        You know salt from cooking. Imagine you study it in a room for experiments. Such a room is called a laboratory.
+        There you stir salt into water, and soon you see nothing. **Is the salt gone, or is it still in there?**
   - type: definition
     term: { de: "Lösung", en: "Solution" }
     explanation:
@@ -24,8 +25,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zwei Stäbe und eine Lampe prüfen, ob eine Flüssigkeit Strom leitet. Leuchtet die Lampe, fließt Strom. Achte darauf, wann das geschieht."
-          en: "Two rods and a lamp test whether a liquid conducts electricity. If the lamp lights up, a current flows. Watch when that happens."
+          de: "Du nimmst Kochsalz. In der Chemie heißt es Natriumchlorid. Zwei Stäbe und eine Lampe prüfen, ob eine Flüssigkeit Strom leitet. Leuchtet die Lampe, fließt Strom. Achte darauf, wann das geschieht."
+          en: "You use table salt. In chemistry it is called sodium chloride. Two rods and a lamp test whether a liquid conducts electricity. If the lamp lights up, a current flows. Watch when that happens."
       - type: vue-component
         component: VersuchAnzeige
         props:

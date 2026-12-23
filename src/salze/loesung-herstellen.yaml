@@ -8,12 +8,11 @@ blocks:
   - type: text
     text:
       de: |
-        **Wie viel wiegst du ab?** Du brauchst 250 mL Kochsalzlösung mit der Konzentration 0,20 mol/L.
-        Kochsalz ist Natriumchlorid, NaCl. Die **Konzentration** sagt, wie viel Stoffmenge in jedem Liter Lösung steckt.
+        Im Labor brauchst du 250 mL Salzlösung mit 0,20 mol Salz je Liter. **Wie viel Gramm Salz wiegst du dafür
+        ab?**
       en: |
-        **How much do you weigh out?** You need 250 mL of table salt solution with a concentration of 0.20 mol/L.
-        Table salt is sodium chloride, NaCl. The **concentration** tells you which amount of substance is in each litre of
-        solution.
+        In the laboratory you need 250 mL of salt solution with 0.20 mol of salt per litre. **How many grams of salt do
+        you weigh out for it?**
   - type: section
     id: masse
     title: { de: "Von der Konzentration zur Masse", en: "From concentration to mass" }
@@ -21,6 +20,9 @@ blocks:
       - type: text
         text:
           de: |
+            Dein Salz ist Kochsalz, also Natriumchlorid, NaCl. Die Angabe 0,20 mol/L ist die **Konzentration** der Lösung.
+            Sie sagt, welche Stoffmenge in jedem Liter Lösung steckt.
+
             Eine Waage misst keine Stoffmenge in mol, sondern eine Masse in Gramm. Deshalb rechnest du in zwei Schritten.
             Die **molare Masse** $M$ sagt, wie viel Gramm 1 mol eines Stoffes wiegt. Für NaCl addierst du die Werte für
             Na und Cl: $22{,}99 + 35{,}45 = 58{,}44\ \text{g/mol}$.
@@ -28,6 +30,9 @@ blocks:
             1. Stoffmenge: $n = c \cdot V$. Das Volumen $V$ setzt du in Litern ein: $250\ \text{mL} = 0{,}250\ \text{L}$.
             2. Masse: $m = n \cdot M$
           en: |
+            Your salt is table salt, that is sodium chloride, NaCl. The value 0.20 mol/L is the **concentration** of the
+            solution. It tells you which amount of substance is in each litre of solution.
+
             A balance does not measure an amount of substance in mol, it measures a mass in grams. So you calculate in two
             steps. The **molar mass** $M$ tells you how many grams 1 mol of a substance weighs. For NaCl you add the
             values for Na and Cl: $22.99 + 35.45 = 58.44\ \text{g/mol}$.

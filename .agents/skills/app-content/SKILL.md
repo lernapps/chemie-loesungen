@@ -44,6 +44,10 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
   mindestens 4 gemischten Übungen, vom Wiedererkennen zum Anwenden. Jedes Kapitel und jede Seite beginnt einfach (nicht
   trivial) und endet schwieriger; die letzte Übung des Kapitels hat mehrere Schritte.
 - Anliegen: eine Lösung ansetzen; eine unbekannte Säure bestimmen. Keine erfundenen Figuren. Kapitelende: Rückblick.
+- Einstiege holen ab (`git show origin/vorgaben:konzepte/epic/einstieg.md`): Welt, Rolle, Ding, Frage; kein
+  Vermutungsergebnis, Gefahrenhinweise beim Versuch. Ein Gedanke je Satz, höchstens etwa 15 Wörter; neue Wörter im
+  eigenen Satz erklären, höchstens zwei. Erste Lernseite (`salze/aufloesen`) 3 bis 5 Sätze, sonst 1 bis 2; `recap`
+  ohne Welt und Rolle. „Stell dir vor“ nur auf der ersten Lernseite; Folgeseiten: „Im Labor …“.
 - Deutsch ist Ausgangssprache, Englisch vollständig (`{ de: …, en: … }`).
 
 ## Terminology

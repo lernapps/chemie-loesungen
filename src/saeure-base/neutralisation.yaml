@@ -8,22 +8,17 @@ blocks:
   - type: text
     text:
       de: |
-        **Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Eine **Lauge** ist eine alkalische Lösung, zum Beispiel Natronlauge.
-        Höher konzentrierte Salzsäure und Natronlauge sind ätzend.
-        Mischst du sie im richtigen Verhältnis, entsteht eine neutrale Lösung. Doch ist es dann nur
-        noch Wasser?
+        Im Labor hebt eine Lauge die Wirkung einer Säure genau auf. **Ist die Mischung dann nur noch Wasser?**
       en: |
-        **What is left when acid and alkali cancel out?** Here, an **alkali** means an alkaline solution, for example sodium hydroxide solution.
-        More concentrated hydrochloric acid and sodium hydroxide solution are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
-        then just water?
+        In the laboratory, an alkali exactly cancels out the effect of an acid. **Is the mixture then just water?**
   - type: section
     id: versuch
     title: { de: "Versuch: mischen und eindampfen", en: "Experiment: mix and evaporate" }
     blocks:
       - type: text
         text:
-          de: "Im Versuch kommt zu Salzsäure genau so viel Natronlauge, dass gleich viel Säure wie Lauge da ist. Geh die Schritte durch und achte darauf, was am Ende im Becherglas liegt. Den Versuch machst du nicht zu Hause."
-          en: "In the experiment, sodium hydroxide solution is added to hydrochloric acid until there is as much alkali as acid. Go through the steps and watch what is in the beaker at the end. Do not do this experiment at home."
+          de: "Eine **Lauge** ist eine alkalische Lösung, zum Beispiel Natronlauge. Im Versuch kommt zu Salzsäure genau so viel Natronlauge, dass gleich viel Säure wie Lauge da ist. Geh die Schritte durch und achte darauf, was am Ende im Becherglas liegt. Höher konzentrierte Salzsäure und Natronlauge sind ätzend. Den Versuch machst du nicht zu Hause."
+          en: "Here, an **alkali** means an alkaline solution, for example sodium hydroxide solution. In the experiment, sodium hydroxide solution is added to hydrochloric acid until there is as much alkali as acid. Go through the steps and watch what is in the beaker at the end. More concentrated hydrochloric acid and sodium hydroxide solution are corrosive. Do not do this experiment at home."
       - type: vue-component
         component: VersuchAnzeige
         props:

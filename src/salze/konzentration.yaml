@@ -8,11 +8,11 @@ blocks:
   - type: text
     text:
       de: |
-        **Wie konzentriert soll unsere Lösung sein?** „Ein bisschen Salz in Wasser“ reicht nicht, wenn jemand anderes genau
-        dieselbe Lösung herstellen soll. Dafür brauchst du eine Zahl.
+        Im Labor rührst du Salz in Wasser und erhältst eine Lösung. **Wie sagst du anderen, wie sie genau dieselbe
+        herstellen?**
       en: |
-        **How concentrated should our solution be?** “A bit of salt in water” is not enough if someone else is to make
-        exactly the same solution. For that you need a number.
+        In the laboratory you stir salt into water and get a solution. **How do you tell others to make exactly the same
+        one?**
   - type: section
     id: vergleichen
     title: { de: "Welches Glas?", en: "Which glass?" }

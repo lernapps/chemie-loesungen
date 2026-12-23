@@ -8,13 +8,11 @@ blocks:
   - type: text
     text:
       de: |
-        **Wann genau hörst du auf?** In einem Becherglas ist Salzsäure, aber niemand weiß, wie konzentriert sie ist.
-        Du gibst Natronlauge dazu, bis beide sich genau aufgebraucht haben. Aus dem Volumen der Lauge berechnest du
-        dann die Konzentration der Säure.
+        Im Labor steht Salzsäure, aber niemand weiß, wie viel Säure darin steckt.
+        Du gibst nach und nach Natronlauge dazu: **Wann genau hörst du auf?**
       en: |
-        **When exactly do you stop?** A beaker holds hydrochloric acid, but nobody knows how concentrated it is.
-        You add sodium hydroxide solution until the two have used each other up exactly. From the volume of alkali you
-        then calculate the concentration of the acid.
+        In the laboratory there is hydrochloric acid, but nobody knows how much acid is in it.
+        You add sodium hydroxide solution little by little: **when exactly do you stop?**
   - type: definition
     term: { de: "Titration", en: "Titration" }
     explanation:
@@ -27,10 +25,12 @@ blocks:
       - type: text
         text:
           de: |
+            Die Natronlauge hebt die Säure auf. Du weißt, wie viel davon in jedem Liter steckt.
             Die Lauge steht in einer **Bürette**. Gib Lauge zu und
             entscheide selbst, wann du den Hahn zudrehst. Beobachte dabei: Wann wechselt die Farbe? Welche Ionen
             werden weniger, welche mehr? Merke dir das Volumen am Umschlag.
           en: |
+            The sodium hydroxide solution cancels out the acid. You know how much of it is in each litre.
             The alkali is in a **burette**. Add alkali and
             decide for yourself when to close the tap. Watch: when does the colour change? Which ions become fewer,
             which become more? Remember the volume at the colour change.
