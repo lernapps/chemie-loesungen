@@ -8,12 +8,12 @@ blocks:
   - type: text
     text:
       de: |
-        **Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Salzsäure ist ätzend, wenn sie konzentriert ist,
-        Natronlauge auch. Mischst du sie im richtigen Verhältnis, entsteht eine neutrale Lösung. Doch ist es dann nur
+        **Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Stärkere Salzsäure und Natronlauge sind ätzend.
+        Mischst du sie im richtigen Verhältnis, entsteht eine neutrale Lösung. Doch ist es dann nur
         noch Wasser? Eine **Lauge** ist eine alkalische Lösung.
       en: |
-        **What is left when acid and alkali cancel out?** Concentrated hydrochloric acid is corrosive, and so is
-        concentrated sodium hydroxide solution. Mix them in the right ratio and you get a neutral solution. But is it
+        **What is left when acid and alkali cancel out?** Stronger hydrochloric acid and sodium hydroxide solution
+        are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
         then just water? Here, an **alkali** means an alkaline solution.
   - type: definition
     term: { de: "Neutralisation", en: "Neutralisation" }
@@ -320,8 +320,8 @@ blocks:
         where: ["s.protonen != l.hydroxid"]
         task:
           text:
-            de: "Vollständig neutralisieren: Wie viele Formeleinheiten {{l.formel}} braucht es für {{k}} Teilchen {{s.formel}}?"
-            en: "Complete neutralisation: how many formula units of {{l.formel}} are needed for {{k}} particles of {{s.formel}}?"
+            de: "Vollständig neutralisieren: Wie viele Formeleinheiten {{l.formel}} braucht es für {{k}} Formeleinheiten {{s.formel}}?"
+            en: "Complete neutralisation: how many formula units of {{l.formel}} are needed for {{k}} formula units of {{s.formel}}?"
         answer: { value: "k * s.protonen / l.hydroxid", compare: { number: { format: integer } } }
         mistakes:
           - value: "k"

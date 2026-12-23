@@ -1,5 +1,17 @@
 import { describe, expect, test } from "vite-plus/test";
-import { N, V, cText, deckung, fuelle, konzentration, literText, molText, raste, ton } from "./KonzentrationAnzeige.ts";
+import {
+  N,
+  V,
+  aetzend,
+  cText,
+  deckung,
+  fuelle,
+  konzentration,
+  literText,
+  molText,
+  raste,
+  ton,
+} from "./KonzentrationAnzeige.ts";
 
 const stufen = (r: { min: number; max: number; schritt: number }) =>
   Array.from({ length: (r.max - r.min) / r.schritt + 1 }, (_, i) => r.min + i * r.schritt);
@@ -17,6 +29,14 @@ describe("KonzentrationAnzeige", () => {
     expect(Math.max(...alle)).toBe(1);
     expect(stufen(N)).toContain(N.start);
     expect(stufen(V)).toContain(V.start);
+  });
+
+  test("GHS05 from 0,12 mol/L on, not below", () => {
+    expect(aetzend(30, 250)).toBe(true); // 0,12
+    expect(aetzend(40, 350)).toBe(false); // about 0,114
+    expect(aetzend(20, 500)).toBe(false); // 0,04
+    expect(aetzend(N.start, V.start)).toBe(true);
+    expect(aetzend(100, 100)).toBe(true);
   });
 
   test("more substance or less volume never makes the colour lighter", () => {

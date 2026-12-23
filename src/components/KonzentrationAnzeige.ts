@@ -39,6 +39,14 @@ export function deckung(c: number): number {
   return Math.min(0.92, 0.12 + 0.8 * c);
 }
 
+/**
+ * GHS05 from c = 0.12 mol/L, about 3 % CuSO4·5H2O (serious eye damage, CLP table 3.3.3); compared in whole numbers.
+ * GHS09 needs no rule: it is shown at every setting.
+ */
+export function aetzend(n: number, v: number): boolean {
+  return n * 100 >= 12 * v;
+}
+
 /** The colour in words, for those who cannot compare the shades. */
 export function ton(c: number): Ton {
   return c < 0.2 ? "hell" : c < 0.5 ? "mittel" : "dunkel";

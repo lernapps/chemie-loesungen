@@ -53,3 +53,23 @@ Die Seiten zu pH-Wert und Trinkwasserverordnung wurden über ein Abrufwerkzeug g
   blauviolett (blau).
 - Rotkohlsaft: pH 2 hellrot (rot), pH 3 rosa (rot), pH 4 rosaviolett (rosa), pH 5 violett (rosaviolett), pH 7 violett
   (violett, Farbton bläulicher), pH 12 gelb (gelbgrün).
+
+# Gefahrenangaben
+
+Abgerufen am 2026-12-23. Lösungs-Prozente sind eigene Umrechnung mit angenäherter Dichte.
+
+- Verordnung (EG) 1272/2008, konsolidiert 01.09.2025, <https://eur-lex.europa.eu/eli/reg/2008/1272/2025-09-01>
+  (gelesen über <http://publications.europa.eu/resource/celex/02008R1272-20250901>), Anhang VI: Kupfersulfat-Pentahydrat
+  (029-023-00-4) H302 H318 H400 H410, M = 10 / 1; Salzsäure (017-002-01-X) Reizung erst ab 10 %, ätzend ab 25 %;
+  Natronlauge (011-002-00-6) Reizung ab 0,5 %, ätzend ab 2 %.
+- Kupfersulfat-Lösung, Carl Roth: 0,1 mol/L H319 H411
+  <https://klueverundschulz.de/media/Datenblaetter/SDB_9948_DE_DE.pdf>; 0,01 mol/L H411
+  <https://klueverundschulz.de/media/Datenblaetter/SDB_1E30_DE_DE.pdf>.
+- Bromthymolblau-Lösung 0,04 % (ITW): kein Signalwort, keine H-Sätze, EUH210; 5 bis 20 % Ethanol.
+  <https://www.itwreagents.com/download_file/sds/281168/de/sds_281168_de.pdf>
+- Universalindikator-Lösung: je nach Rezept entzündbar (H225), teils H319, teils mit Methanol.
+  <https://Lovibond.com/ix_pim_assets/Wasseranalytik/SDS/45177/45177_Universal_Indicator_(GB).pdf> ·
+  <https://www.lobachemie.com/lab-chemical-msds/MSDS-UNIVERSAL-INDICATOR-SOLUTION-CASNO-06430-DE.aspx>
+- Salzsäure 0,1 mol/L: Merck stuft nicht ein
+  <https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Stabsstellen/ZLCHEM/zl4126-sdb.pdf>; Winlab: H290
+  <https://www.winlab.de/media/pdf/d5/08/22/Salzs-ure-0-1Mol-je-L.pdf>.

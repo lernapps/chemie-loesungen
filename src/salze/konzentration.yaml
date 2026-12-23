@@ -86,15 +86,18 @@ blocks:
             ghs09: { de: "Gefahrenzeichen Umwelt (GHS09)", en: "Hazard pictogram environment (GHS09)" }
             hinweis: { de: "Nicht zu Hause, nicht in den Abfluss.", en: "Not at home, not down the drain." }
             gefahr:
-              de: "Kupfersulfat-Lösung schadet Wasserlebewesen. Stärkere Lösungen an diesem Regler können die Augen schwer schädigen, dünne reizen sie."
-              en: "Copper sulfate solution harms aquatic life. The stronger solutions on these sliders can seriously damage your eyes, thin ones irritate them."
+              de: "Kupfersulfat-Lösung schadet Wasserlebewesen (GHS09). Ab etwa 0,12 mol/L kann sie die Augen schwer schädigen: Dann erscheint auch das Zeichen GHS05 (Ätzwirkung). Dünnere Lösungen können die Augen reizen."
+              en: "Copper sulfate solution harms aquatic life (GHS09). From about 0.12 mol/L it can seriously damage your eyes: then the GHS05 sign (corrosion) appears too. Thinner solutions can irritate your eyes."
             quelle:
-              de: "Quelle der Einstufung: Verordnung (EU) 2016/1179"
-              en: "Source of the classification: Regulation (EU) 2016/1179"
+              de: "Quelle der Einstufung: Verordnung (EG) 1272/2008, Stand 01.09.2025"
+              en: "Source of the classification: Regulation (EC) 1272/2008, as of 1 September 2025"
+            datenblatt:
+              de: "Dünne Lösungen: Sicherheitsdatenblatt eines Herstellers (0,01 mol/L)"
+              en: "Thin solutions: a supplier's safety data sheet (0.01 mol/L, in German)"
             dezimal: { de: ",", en: "." }
         nojs:
-          de: "Bild: Becherglas mit blauer Kupfersulfat-Lösung, zwei Regler für Stoffmenge und Volumen. Bei 0,04 mol in 200 mL ist c = n / V = 0,20 mol/L. Mehr Stoff bei gleichem Volumen macht die Lösung dunkler, mehr Volumen bei gleichem Stoff macht sie heller. Gefahrenzeichen GHS05 (Ätzwirkung) und GHS09 (Umwelt): nicht zu Hause, nicht in den Abfluss."
-          en: "Picture: a beaker of blue copper sulfate solution and two sliders for amount of substance and volume. With 0.04 mol in 200 mL, c = n / V = 0.20 mol/L. More substance in the same volume makes the solution darker, more volume with the same substance makes it paler. Hazard pictograms GHS05 (corrosion) and GHS09 (environment): not at home, not down the drain."
+          de: "Bild: Becherglas mit blauer Kupfersulfat-Lösung, zwei Regler für Stoffmenge und Volumen. Bei 0,04 mol in 200 mL ist c = n / V = 0,20 mol/L. Mehr Stoff bei gleichem Volumen macht die Lösung dunkler, mehr Volumen bei gleichem Stoff macht sie heller. Gefahrenzeichen GHS09 (Umwelt) bei jeder Einstellung, ab etwa 0,12 mol/L auch GHS05 (Ätzwirkung, schwere Augenschäden): nicht zu Hause, nicht in den Abfluss."
+          en: "Picture: a beaker of blue copper sulfate solution and two sliders for amount of substance and volume. With 0.04 mol in 200 mL, c = n / V = 0.20 mol/L. More substance in the same volume makes the solution darker, more volume with the same substance makes it paler. Hazard pictogram GHS09 (environment) at every setting, from about 0.12 mol/L also GHS05 (corrosion, serious eye damage): not at home, not down the drain."
   - type: section
     id: rechnen
     title: { de: "Rechne c aus", en: "Calculate c" }

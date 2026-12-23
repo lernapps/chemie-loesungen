@@ -53,11 +53,11 @@ blocks:
               stand: { lampe: false }
             - satz:
                 {
-                  de: "Du gibst Kochsalz dazu. Die weißen Kristalle sinken auf den Boden.",
-                  en: "You add table salt. The white crystals sink to the bottom.",
+                  de: "Du gibst Kochsalz dazu. Die weißen Kristalle sinken auf den Boden, und die Lampe beginnt zu leuchten.",
+                  en: "You add table salt. The white crystals sink to the bottom, and the lamp starts to light up.",
                 }
               inhalt: { fluessig: 0.8, farbe: wasser, feststoff: weiss }
-              stand: { lampe: false }
+              stand: { lampe: true }
             - satz:
                 {
                   de: "Nach dem Rühren siehst du kein Salz mehr. Die Flüssigkeit ist klar, und die Lampe leuchtet.",
@@ -66,8 +66,8 @@ blocks:
               inhalt: { fluessig: 0.8, farbe: wasser }
               stand: { lampe: true }
         nojs:
-          de: "Bild in 3 Schritten: Zwei Stäbe mit einer Lampe stecken in reinem Wasser, die Lampe bleibt aus. Kochsalz sinkt auf den Boden. Nach dem Rühren ist es nicht mehr zu sehen, und die Lampe leuchtet."
-          en: "Picture in 3 steps: two rods with a lamp are in pure water, the lamp stays off. Table salt sinks to the bottom. After stirring you cannot see it any more, and the lamp lights up."
+          de: "Bild in 3 Schritten: Zwei Stäbe mit einer Lampe stecken in reinem Wasser, die Lampe bleibt aus. Kochsalz sinkt auf den Boden, und die Lampe beginnt zu leuchten. Nach dem Rühren ist das Salz nicht mehr zu sehen, die Lampe leuchtet weiter."
+          en: "Picture in 3 steps: two rods with a lamp are in pure water, the lamp stays off. Table salt sinks to the bottom, and the lamp starts to light up. After stirring you cannot see the salt any more, and the lamp stays on."
       - type: text
         text:
           de: "Strom fließt durch eine Flüssigkeit nur, wenn sich darin geladene Teilchen bewegen. Also ist das Salz noch da: in Teilchen, die eine Ladung tragen und sich bewegen."

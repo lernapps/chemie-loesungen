@@ -4,10 +4,22 @@
 // Pictograms GHS05 and GHS09 unchanged from lernapps/apps#428 (branch vorgaben, konzepte/daten/piktogramme/), public
 // domain: https://commons.wikimedia.org/wiki/File:GHS-pictogram-acid.svg
 // https://commons.wikimedia.org/wiki/File:GHS-pictogram-pollu.svg
-// Classification: Regulation (EU) 2016/1179 (CuSO4·5H2O: H318, H410, M = 10) with the limits of Regulation (EC)
-// 1272/2008, tables 3.3.3 and 4.1.2; details in .vibe/bloecke/konzentration.md.
+// Classification: Regulation (EC) 1272/2008, consolidated 2025-09-01 (CuSO4·5H2O: H318, H410, M = 10 acute, 1 chronic;
+// tables 3.3.3 and 4.1.2) and a supplier's sheet for GHS09 in thin solutions; details in .vibe/bloecke/konzentration.md.
 import { computed, ref, useId } from "vue";
-import { N, V, cText, deckung, fuelle, konzentration, literText, molText, raste, ton } from "./KonzentrationAnzeige.ts";
+import {
+  N,
+  V,
+  aetzend,
+  cText,
+  deckung,
+  fuelle,
+  konzentration,
+  literText,
+  molText,
+  raste,
+  ton,
+} from "./KonzentrationAnzeige.ts";
 
 defineOptions({ nojs: "caption" });
 
@@ -28,6 +40,7 @@ const props = defineProps<{
     hinweis: string;
     gefahr: string;
     quelle: string;
+    datenblatt: string;
     dezimal: string;
   };
 }>();
@@ -101,7 +114,7 @@ function stelle(ziel: "n" | "v", e: Event): void {
 
     <div class="konz-gefahr">
       <div class="konz-zeichen">
-        <svg viewBox="0 0 735 735" role="img" :aria-label="texte.ghs05">
+        <svg v-if="aetzend(n, v)" viewBox="0 0 735 735" role="img" :aria-label="texte.ghs05">
           <path d="m367.5 727.4l360-360-360-360-360 360z" fill="#f00" />
           <path d="m367.5 670.3-302.8-302.8l302.8-302.8 302.8 302.8z" fill="#fff" />
           <path
@@ -185,7 +198,9 @@ function stelle(ziel: "n" | "v", e: Event): void {
       </p>
       <p>{{ texte.gefahr }}</p>
       <p class="konz-quelle">
-        <a href="https://eur-lex.europa.eu/eli/reg/2016/1179/oj">{{ texte.quelle }}</a>
+        <a href="https://eur-lex.europa.eu/eli/reg/2008/1272/2025-09-01">{{ texte.quelle }}</a
+        ><br />
+        <a href="https://klueverundschulz.de/media/Datenblaetter/SDB_1E30_DE_DE.pdf">{{ texte.datenblatt }}</a>
       </p>
     </div>
   </div>
