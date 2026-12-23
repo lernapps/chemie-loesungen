@@ -4,3 +4,13 @@ summary:
   de: "Wie Protonen von einem Teilchen zum anderen wandern und was bei einer Neutralisation entsteht."
   en: "How protons move from one particle to another and what a neutralisation produces."
 pages: [das-brauchst-du, protonen, neutralisation, titration]
+selfAssessment:
+  pages:
+    - exercises:
+        - /saeure-base/protonen/#ammoniak-rollen
+        - /saeure-base/protonen/#uebergang-erkennen
+        - /saeure-base/neutralisation/#was-reagiert
+    - exercises:
+        - /saeure-base/neutralisation/#laugen-bedarf
+        - /saeure-base/titration/#saeure-konzentration
+        - /saeure-base/titration/#schwefelsaeure-volumen

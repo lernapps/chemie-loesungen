@@ -5,9 +5,9 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Stand: Gerüst steht, jede Seite ist noch ein Platzhalter. Beim Bauen ersetzt jede
-Seite hier „geplant“ durch Datei und Übungs-IDs. Plan mit Recherche und Auflagen: `.vibe/plans/01-chemie-loesungen.md`.
-Vorgaben: `git show origin/vorgaben:konzepte/epic/regeln.md` und `…:konzepte/epic/issues/426.md` (Branch nie mergen).
+Stand: alle 6 Lernseiten und 2 Wiederholungen gebaut, je Kapitel eine Selbsteinschätzung. Plan mit Recherche und
+Auflagen: `.vibe/plans/01-chemie-loesungen.md`. Vorgaben: `git show origin/vorgaben:konzepte/epic/regeln.md` (samt
+Nachträgen) und `…:konzepte/epic/issues/426.md` (Branch nie mergen).
 
 ## Curriculum
 
@@ -18,20 +18,23 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
 ## Competencies
 
 - Kapitel `salze` („Salze lösen sich“):
-  - `salze-loesen`: Ich kann das Lösen eines Salzes in Wasser als Vorgang mit Ionen beschreiben. `salze/aufloesen`
-    (geplant).
+  - `salze-loesen`: Ich kann das Lösen eines Salzes in Wasser als Vorgang mit Ionen beschreiben. `salze/aufloesen`:
+    `ion-wasser`, `calciumchlorid`, `masse`, `benzin`, `eindampfen`.
   - `konzentration-von-loesungen`: Ich kann die Konzentration berechnen und eine Lösung bestimmter Konzentration
-    herstellen. `salze/konzentration`, `salze/loesung-herstellen` (geplant).
+    herstellen. `salze/konzentration`: `welches-glas` (Einstieg), `abgiessen`, `aenderung-wirkung`,
+    `konzentration-berechnen`, `stoffmenge-berechnen`. `salze/loesung-herstellen`: `einwaage`, `ueber-den-strich`,
+    `teilprobe`, `verduennen-volumen`, `verduennen-schritte`.
 - Kapitel `saeure-base` („Säure trifft Lauge“):
   - `saeure-base-reaktion`: Ich kann eine Säure-Base-Reaktion als Übertragung von Protonen beschreiben.
-    `saeure-base/protonen` (geplant).
+    `saeure-base/protonen`: `brom-base`, `ammoniak-rollen`, `schwefel-rest`, `uebergang-erkennen`, `freies-proton`.
   - `neutralisation`: Ich kann eine Neutralisation mit einer Reaktionsgleichung beschreiben.
-    `saeure-base/neutralisation` (geplant),
-    `saeure-base/titration` (Musterseite: `ionen-verlauf`, `teilchen-verlauf`, `umschlag`, `probe`,
-    `saeure-konzentration`, `schwefelsaeure-volumen`, `immer-neutral`).
-- Wiederholungen (`recap`, höchstens 2 Übungen): `salze/das-brauchst-du` (`ionengitter`,
-  `partialladungen-und-dipole`, `loeslichkeit`, `stoffmenge-und-molare-masse`), `saeure-base/das-brauchst-du`
-  (`ionen-in-sauren-und-alkalischen-loesungen`, `reaktionsgleichung-aufstellen`).
+    `saeure-base/neutralisation`: `salz-zuordnen`, `was-reagiert`, `laugen-bedarf`, `eindampfen`, `ungleiche-mengen`.
+    `saeure-base/titration` (Musterseite): `ionen-verlauf`, `teilchen-verlauf`, `umschlag`, `probe`,
+    `saeure-konzentration`, `schwefelsaeure-volumen`, `immer-neutral`.
+- Wiederholungen (`recap`, nur ein `self-test`, keine Übungs-IDs, keine Glossarblöcke): `salze/das-brauchst-du`
+  (`ionengitter`, `partialladungen-und-dipole`, `loeslichkeit`, `stoffmenge-und-molare-masse`),
+  `saeure-base/das-brauchst-du` (`ionen-in-sauren-und-alkalischen-loesungen`, `reaktionsgleichung-aufstellen`).
+- Selbsteinschätzung (`selfAssessment` in `chapter.yaml`): je Kapitel 2 Schritte zu 3 Übungen, je Lernseite 2.
 
 ## Content structure
 
@@ -54,44 +57,41 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
 
 | Seite | Begriffe im Glossar |
 |---|---|
-| `salze/das-brauchst-du` | Ion, Ionengitter, Dipol, Stoffmenge, molare Masse, Salz |
 | `salze/aufloesen` | Lösung, Hydrathülle |
 | `salze/konzentration` | Konzentration |
 | `salze/loesung-herstellen` | Messkolben, Verdünnen |
-| `saeure-base/das-brauchst-du` | Oxonium-Ion, Hydroxid-Ion, saure Lösung, alkalische Lösung, Ausgangsstoffe (Edukte), Produkte |
-| `saeure-base/protonen` | Proton, Säure, Base, Säure-Base-Reaktion, Indikator |
+| `saeure-base/protonen` | Proton, Säure und Base, Säure-Base-Reaktion |
 | `saeure-base/neutralisation` | Neutralisation |
 | `saeure-base/titration` | Titration |
 
-- Gemeinsame Dateien (`app.yaml`, beide `chapter.yaml`, `src/data/salze.yaml`) ändern Seiten-Agenten nicht.
-  `salze.yaml`: `name`, `formel`, `masse`, `kation`, `kationName`, `kationenJeFormel`, `anion`, `anionName`,
-  `anionenJeFormel`. Die Platzhalter in `konzentration` (nutzt `salze`) und `neutralisation` (nutzt `indikatoren`)
-  zeigen die Einbindung: Beide Datendateien müssen benutzt bleiben, sonst scheitert der Build.
-- Fremde Komponenten: Einbindung und Lücken in `.vibe/komponenten-stand.md`.
+- Daten: `src/data/salze.yaml` (`konzentration`, `loesung-herstellen`; `name`, `formel`, `masse`, `kation`,
+  `kationName`, `kationenJeFormel`, `anion`, `anionName`, `anionenJeFormel`), `saeuren.yaml` und `laugen.yaml`
+  (`neutralisation`), `indikatoren.yaml` (pH-Skala, Quellen in `docs/quellen.md`). Jede Datei muss benutzt bleiben.
+- Kopierte Komponenten (Herkunft im Dateikopf, nicht inhaltlich ändern): Einbindung in `.vibe/komponenten-stand.md`.
 
 ## Exercise patterns
 
-Gebaut ist nur „Auswerten“ (`src/saeure-base/titration.yaml`, Vorbild für Abschnitte `versuch`, `rechnen`, `uebung`);
-die anderen sind geplant.
+Vorbild für den Aufbau: `src/saeure-base/titration.yaml` (Abschnitte `versuch`, `rechnen`, `uebung`).
 
-| Muster | Baustein | Form | fest / wechselt | Daten |
+| Muster | Baustein | Form | fest / wechselt | Beispiel, Daten |
 |---|---|---|---|---|
-| Ion und Wasser zuordnen | `salze-loesen` | `matching`, `single-choice`, `multiple-choice`, `ordering` | Ion ↔ Seite des Moleküls / Salz | `src/data/salze.yaml` |
-| Rechnen mit Fehlerdiagnose | `konzentration-von-loesungen` | `generated`, `true-false`, `matching` | c = n / V, m = c · V · M, 2 Stellen / Salz, n, V, c | `salze.yaml` |
-| Wer gibt, wer nimmt | `saeure-base-reaktion` | `single-choice`, `matching`, `multiple-choice`, `true-false` | vor/nach der Übergabe / HCl+H₂O, H₃O⁺+OH⁻, HCl+NH₃ | keine |
-| Gleichung bauen | `neutralisation` | `generated`, `matching`, `single-choice`, `multiple-choice` | Säure + Lauge → Salz + Wasser / Stoffe, Koeffizient | `src/data/reaktionen.yaml` |
-| Auswerten (Titration) | `neutralisation` | `generated`, `multiple-choice`, `ordering` | n(Säure) = n(Lauge) · Faktor / Volumina, c, Wertigkeit | im Generator |
+| Ion und Wasser zuordnen | `salze-loesen` | `matching`, `multiple-choice`, `single-choice`, `ordering` | Ion ↔ Seite des Moleküls / Salz | `aufloesen#ion-wasser` |
+| Rechnen mit Fehlerdiagnose | `konzentration-von-loesungen` | `generated`, `true-false`, `matching` | c = n / V, m = c · V · M / Salz, n, V, c | `loesung-herstellen#einwaage`, `salze.yaml` |
+| Wer gibt, wer nimmt | `saeure-base-reaktion` | `single-choice`, `matching`, `multiple-choice`, `true-false` | Protonenabgabe / Teilchenpaar | `protonen#ammoniak-rollen` |
+| Gleichung bauen | `neutralisation` | `generated`, `matching`, `single-choice`, `multiple-choice` | Säure + Lauge → Salz + Wasser / Stoffe, Koeffizient | `neutralisation#laugen-bedarf`, `saeuren.yaml`, `laugen.yaml` |
+| Auswerten (Titration) | `neutralisation` | `generated`, `number`, `multiple-choice`, `ordering` | n(Säure) = n(Lauge) · Faktor / Volumina, c, Wertigkeit | `titration#saeure-konzentration` |
 
 - Fehlvorstellungen sind die Ablenker; Rückmeldungen nennen Fehler und Weg, nie das Ergebnis.
-- Generatoren exportieren `naiv(task)` (in `test/naiv.test.ts`, je Generator ein Eintrag); Test über 67 Seeds: naiver Löser in ≥ 70 % falsch, keine feste Antwort in
+- Je Generator ein `naiv(task)` in `test/naiv.test.ts`; Test über 67 Seeds: naiver Löser in ≥ 70 % falsch, keine feste Antwort in
   > 30 % richtig. `ordering` ohne Zahlen; richtige Option an wechselnden Stellen.
 - „Neutralisation ergibt immer pH 7“ nur mit ungleichen Stoffmengen widerlegen. Keine schwachen Säuren.
 
 ## Figures
 
 - Jedes Bild trägt die Marke Stoff, Teilchen oder Formel; Modelle ohne Maßstab. Skizzen: `.vibe/sketches/`.
-- Eigene Komponenten (geplant): `TitrationAnzeige`, `AufloesenAnzeige`, `KonzentrationAnzeige`; Zeichnung Messkolben
-  (`src/images/`). Fremd, nie nachbauen, Platz bleibt leer: C-01, C-02, C-05, C-06.
+- Eigene Komponenten: `TitrationAnzeige`, `AufloesenAnzeige`, `KonzentrationAnzeige`; Zeichnung
+  `src/images/messkolben.svg`. Kopiert, nie nachbauen: C-01 `TeilchenAnzeige`, C-02 `VersuchAnzeige`, C-05
+  `PhSkalaAnzeige`, C-06 `UebergabeAnzeige`.
 - `titration`: 10,00 mL Salzsäure, Natronlauge 0,10 mol/L, Umschlag bei 12,00 mL, Bromthymolblau (kein
   Phenolphthalein), 1 Kugel = 0,2 mmol (die Seite nennt den Wert nicht, sonst verrät die Lupe `probe`). Schutzbrille zeigen (`daten/piktogramme/schutzbrille.svg`, Nachweis dort);
   nicht für zu Hause anbieten.
@@ -116,10 +116,13 @@ Adressen im Plan unter „Recherche“. Stoffwerte aus `daten/stoffe.yaml` vor d
 1. Baustein in der Lernlandkarte lesen (nicht ändern), Seite im Plan eintragen.
 2. `src/<kapitel>/chapter.yaml` und `src/<kapitel>/<seite>.yaml`, Kapitel in `src/app.yaml`; Vorwissen als `recap`.
 3. Übungen nach den Mustern oben, Daten in `src/data/`, Komponenten nur `src/components/<Name>.{vue,ts,test.ts}`.
-4. Diesen Leitfaden ergänzen; `npx --no -- lernapps check`; Commit auf `work`.
-5. Ende: PR `work` → `main`. Nie auf `main` pushen, nichts veröffentlichen, kein Katalogeintrag.
+   Neuer Generator: Eintrag in `test/naiv.test.ts`.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+5. Diesen Leitfaden ergänzen; `npx --no -- lernapps check`; Commit auf `work`.
+6. Ende: PR `work` → `main`. Nie auf `main` pushen, nichts veröffentlichen, kein Katalogeintrag.
 
 ## Rules learned from mistakes
 
 - Zahlen- und Generator-Felder brauchen `unit` (de, en), sonst wird „15 mL“ nicht gelesen (Prüfung der Musterseite).
 - Keine Aufgabe, deren Antwort im Bild oder Simulationstext steht (Prüfung der Musterseite).
+- `explainer-text-load`: Erklärungen richtiger Antworten auf einen Satz, nichts wiederholen, was das Bild sagt.

@@ -29,11 +29,11 @@ blocks:
           de: |
             Die **Bürette** ist ein Glasrohr mit Hahn, an dem du das zugegebene Volumen abliest. Gib Lauge zu und
             entscheide selbst, wann du den Hahn zudrehst. Beobachte dabei: Wann wechselt die Farbe? Welche Ionen
-            werden weniger, welche mehr? Merke dir das Volumen am Umschlag, du brauchst es unten.
+            werden weniger, welche mehr? Merke dir das Volumen am Umschlag.
           en: |
             The **burette** is a glass tube with a tap, on which you read the volume you have added. Add alkali and
             decide for yourself when to close the tap. Watch: when does the colour change? Which ions become fewer,
-            which become more? Remember the volume at the colour change, you need it below.
+            which become more? Remember the volume at the colour change.
       - type: vue-component
         component: TitrationAnzeige
         props:
@@ -118,15 +118,13 @@ blocks:
             Die Oxonium-Ionen H₃O⁺ machen die Lösung sauer. Jedes Hydroxid-Ion OH⁻ aus der Lauge bekommt von einem
             H₃O⁺ ein Proton. Aus beiden wird je ein Wasser-Molekül, deshalb steht in der Gleichung 2 H₂O. Diese
             Reaktion heißt **Neutralisation**. Am **Umschlag** wechselt die Farbe, weil kein H₃O⁺ mehr übrig ist.
-            Schon ein Tropfen mehr macht die Lösung alkalisch.
 
             Gleich viele H₃O⁺ und OH⁻ sind nötig, nicht unbedingt gleiche Volumina: Die Lauge kann eine andere
             Konzentration haben als die Säure.
           en: |
             The oxonium ions H₃O⁺ make the solution acidic. Each hydroxide ion OH⁻ from the alkali gets one proton from
             an H₃O⁺. Each of the two becomes a water molecule, which is why the equation says 2 H₂O. This reaction is
-            called **neutralisation**. At the **end point** the colour changes, because no H₃O⁺ is left. Just one more
-            drop makes the solution alkaline.
+            called **neutralisation**. At the **end point** the colour changes, because no H₃O⁺ is left.
 
             You need equal numbers of H₃O⁺ and OH⁻, not necessarily equal volumes: the alkali can have a different
             concentration from the acid.
@@ -191,13 +189,9 @@ blocks:
           - left: { de: "OH⁻", en: "OH⁻" }
             right: { de: "sammeln sich noch nicht an", en: "do not build up yet" }
         explanation:
-          de: "Die Lauge bringt Na⁺ und OH⁻ mit. Jedes OH⁻ reagiert sofort mit einem H₃O⁺. Na⁺ und Cl⁻ reagieren nicht."
-          en: "The alkali brings Na⁺ and OH⁻. Each OH⁻ reacts at once with an H₃O⁺. Na⁺ and Cl⁻ do not react."
-        hint:
-          {
-            de: "Schau in die Teilchen-Lupe und gib noch einmal Lauge zu.",
-            en: "Look into the particle magnifier and add alkali again.",
-          }
+          de: "Jedes OH⁻ reagiert sofort mit einem H₃O⁺. Na⁺ und Cl⁻ reagieren nicht."
+          en: "Each OH⁻ reacts at once with an H₃O⁺. Na⁺ and Cl⁻ do not react."
+        hint: { de: "Schau in die Teilchen-Lupe.", en: "Look into the particle magnifier." }
       - type: ordering
         id: teilchen-verlauf
         text:
@@ -210,8 +204,8 @@ blocks:
           - { de: "Na⁺ und Cl⁻ sind gleich viele.", en: "There are equal numbers of Na⁺ and Cl⁻." }
           - { de: "Es gibt mehr Na⁺ als Cl⁻.", en: "There is more Na⁺ than Cl⁻." }
         explanation:
-          de: "Na⁺ kommt nur aus der Lauge und wird immer mehr. H₃O⁺ wird dabei verbraucht. Cl⁻ bleibt gleich viel."
-          en: "Na⁺ comes only from the alkali and keeps increasing. H₃O⁺ is used up. Cl⁻ stays the same."
+          de: "Na⁺ kommt aus der Lauge, Cl⁻ bleibt gleich."
+          en: "Na⁺ comes only from the alkali. Cl⁻ stays the same."
         hint:
           {
             de: "Überlege, woher Na⁺ kommt und was Cl⁻ macht.",
@@ -260,8 +254,8 @@ blocks:
                 en: "Only H₃O⁺ and OH⁻ are used up. Na⁺ and Cl⁻ are still there.",
               }
         explanation:
-          de: "Mehr Lauge heißt: Es war mehr Säure da, und es entsteht mehr gelöstes Kochsalz."
-          en: "More alkali means there was more acid, and more dissolved table salt forms."
+          de: "Mehr Lauge heißt: mehr Säure und mehr gelöstes Kochsalz."
+          en: "More alkali means more acid and more dissolved table salt."
         hint: { de: "Folge den Ionen: Woher kommt jedes?", en: "Follow the ions: where does each come from?" }
       - type: number
         id: probe
@@ -286,8 +280,8 @@ blocks:
               }
         hint: { de: "Berechne zuerst die Stoffmenge der Lauge.", en: "First calculate the amount of alkali." }
         explanation:
-          de: "Erst die Stoffmenge der Lauge, dann durch das Volumen der Säure teilen."
-          en: "First the amount of alkali, then divide by the volume of the acid."
+          de: "Stoffmenge der Lauge durch Volumen der Säure."
+          en: "Amount of alkali divided by volume of acid."
       - type: generated
         id: saeure-konzentration
         given:
@@ -361,8 +355,8 @@ blocks:
           en: "You mix 25.00 mL of hydrochloric acid with 0.20 mol/L and 25.00 mL of sodium hydroxide solution with 0.10 mol/L. Equal volumes and a neutralisation: so afterwards the solution has pH 7."
         answer: false
         explanation:
-          de: "Gleiche Volumina heißen nicht gleiche Stoffmengen. Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig, und die Lösung ist sauer."
-          en: "Equal volumes do not mean equal amounts. The acid is more concentrated, so H₃O⁺ is left over, and the solution is acidic."
+          de: "Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer."
+          en: "The acid is more concentrated, so H₃O⁺ is left over: the solution is acidic."
         hint:
           {
             de: "Vergleiche die Stoffmengen, nicht die Volumina.",
@@ -373,5 +367,5 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Aus der unbekannten Säure ist eine bekannte geworden. Dafür hast du gemessen, wie viel Lauge bis zum Umschlag nötig ist: Jedes OH⁻ nimmt ein Proton auf, die übrigen Ionen bleiben als gelöstes Salz zurück."
-              en: "The unknown acid is now a known one. To get there you measured how much alkali it takes to reach the end point: each OH⁻ takes up one proton, and the other ions stay behind as a dissolved salt."
+              de: "Aus der unbekannten Säure ist eine bekannte geworden: Du hast gemessen, wie viel Lauge sie bis zum Umschlag braucht."
+              en: "The unknown acid is now a known one: you measured how much alkali it takes to reach the end point."

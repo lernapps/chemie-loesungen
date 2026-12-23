@@ -4,3 +4,13 @@ summary:
   de: "Was beim Lösen eines Salzes geschieht und wie du eine Lösung bestimmter Konzentration herstellst."
   en: "What happens when a salt dissolves and how you make a solution of a given concentration."
 pages: [das-brauchst-du, aufloesen, konzentration, loesung-herstellen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /salze/aufloesen/#ion-wasser
+        - /salze/aufloesen/#calciumchlorid
+        - /salze/konzentration/#aenderung-wirkung
+    - exercises:
+        - /salze/konzentration/#konzentration-berechnen
+        - /salze/loesung-herstellen/#einwaage
+        - /salze/loesung-herstellen/#verduennen-volumen

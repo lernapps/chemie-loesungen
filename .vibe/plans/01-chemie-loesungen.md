@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 2
-failedChecks: { checks-pass: 4 }
+prePushFailures: 5
+failedChecks: { checks-pass: 9 }
 ---
 
 # Plan: chemie-loesungen, first version
@@ -177,12 +177,23 @@ Alle vier: Richtstufe 9-10, noch von keiner App geübt.
 
 Jedes Bild trägt die Ebenen-Marke Stoff, Teilchen oder Formel. Jedes Kapitel beginnt mit dem Versuch.
 
+### Erledigt außer der Reihe (2026-12-23)
+
+Selbsteinschätzung in beiden Kapiteln, je ein Durchlauf im Browser (auch `?via=tutor`); Leitfaden auf den Stand;
+`lernapps check` ohne Fund, Unit-Tests 66/66, Build; Seiten bei 360 px angesehen. Ganz-App- und Fachprüfung macht die
+Schlussprüfung.
+
+**Fehler in der Aufgabenliste:** Beim Abhaken habe ich `plan skip` eine Aufgabe zu früh aufgerufen. Die
+Lernenden-Prüfung der Musterseite steht deshalb als „skipped“ mit dem Grund der Fachprüfung da. Richtig ist: Sie wurde
+gemacht (`.vibe/pruefung-musterseite.md`, Funde behoben in 638b44c). Die Fachprüfung allein der Musterseite ist nicht
+belegt. Die übrigen erledigten Aufgaben sind noch nicht abgehakt.
+
 ### Offene Stellen (fremde Komponenten; nicht nachbauen)
 
 Auf der Seite bleibt die Stelle leer (kein Ersatzbild); hier abhaken, wenn kopiert. `konzepte/komponenten/` ist noch leer.
 
 - [x] C-01 `TeilchenAnzeige` kopiert, Modell `ion` (#420) fehlt: Stellen in `aufloesen`, `protonen`, `neutralisation` bleiben leer
-- [ ] C-02 `VersuchAnzeige` (#418): Commit am Format-Check gesperrt, siehe `.vibe/komponenten-stand.md`
+- [x] C-02 `VersuchAnzeige` (#418): kopiert, mit `vp fmt` formatiert, siehe `.vibe/komponenten-stand.md`
 - [x] C-05 `PhSkalaAnzeige` (#424): `neutralisation`, `titration`
 - [x] C-06 `UebergabeAnzeige` (#425): `protonen`
 
@@ -458,7 +469,7 @@ Titration; vier Bilder bleiben leer, bis die fremden Komponenten da sind.
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Pattern page `saeure-base/titration` with `TitrationAnzeige` (component, logic, test, nojs), app.yaml, chapter saeure-base and 4 exercises: shows burette, indicator colour, particle counts, slots C-01 and C-05 (sketch titration.svg).
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] (skipped: Fachprüfung allein der Musterseite nicht belegt; Schlussprüfung 2 prüft alle Seiten fachlich) Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
@@ -518,12 +529,20 @@ Titration; vier Bilder bleiben leer, bis die fremden Komponenten da sind.
 
 ### Phases reached
 
+Code gebaut, Explore und Plan vom Orchestrator genehmigt. Offen: zwei Schlussprüfungen, PR. Nicht veröffentlicht.
+
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
 ### Creator turns after the plan
 
+Keine; es gab keinen Creator, nur den Orchestrator.
+
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
 ### Where I had to guess
+
+Mit „(guess)“ markiert unter „Key decisions“ und „Recherche“. Die Aufgabenliste kann gestrichene und später fällige
+Aufgaben nicht überspringen: Nach den Schlussprüfungen stehen Leitfaden, `check`, Ansehen der Seiten und
+Selbsteinschätzung noch offen, obwohl sie erledigt sind (Stand 2026-12-23).
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
