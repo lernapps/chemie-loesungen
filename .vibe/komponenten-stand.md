@@ -3,32 +3,54 @@
 Quelle: `origin/vorgaben:konzepte/komponenten/` (aed363b). Jedes Beispiel hier wurde in dieser App gebaut (`npx vp build`).
 Ein Block steht in `blocks`; alle Texte brauchen de und en. Nichts an den Kopien ändern.
 
-## C-01 `TeilchenAnzeige`: kopiert, für uns noch nicht nutzbar
+## C-01 `TeilchenAnzeige`: kopiert, Modelle `kugel`, `atom`, `ion`
 
-Fehlt: Modell `ion` (baut #420). `aufloesen`, `protonen`, `neutralisation`: Platz bleibt leer, nichts nachbauen.
-`modell: kugel` zeigt keine Ionen.
+Stand der Quelle: 7766c0c (Herkunft anorganische-chemie d16f97a), unverändert. Gitter und in Wasser gelöst gehen mit `ion`.
+
+Fehlt für uns (laut README):
+- Herauslösen der Ionen aus dem Kristall (#426): C-01 wechselt nur zwischen fertigen Szenen.
+- Kein `regler` (#419). `protonen`, `neutralisation`: nichts davon da, nichts nachbauen.
+- Nur einfache Lösungen (höchstens 40 Teilchen je Szene). Zahl je Art in allen Szenen gleich halten; Wasser darf dazukommen.
 
 ```yaml
 - type: vue-component
   component: TeilchenAnzeige
   props:
-    modell: kugel
+    modell: ion
     texte:
       ebene: { de: Teilchen, en: Particles }
       wahl: { de: Zustand, en: State }
       pause: { de: Pause, en: Pause }
       weiter: { de: Bewegen, en: Move }
     arten:
-      - { id: wasser, name: { de: Wasser-Teilchen, en: water particles } }
+      - id: na
+        name: { de: Natrium-Ion, en: sodium ion }
+        ladung: 1
+        kugeln: [{ symbol: { de: Na, en: Na }, x: 0, y: 0 }]
+      - id: cl
+        name: { de: Chlorid-Ion, en: chloride ion }
+        ladung: -1
+        kugeln: [{ symbol: { de: Cl, en: Cl }, x: 0, y: 0 }]
+      - id: wasser
+        name: { de: Wasser-Molekül, en: water molecule }
+        kugeln:
+          - { symbol: { de: H, en: H }, x: -18, y: 13 }
+          - { symbol: { de: H, en: H }, x: 18, y: 13 }
+          - { symbol: { de: O, en: O }, x: 0, y: 0 }
     szenen:
-      - id: fest
-        name: { de: fest, en: solid }
-        anordnung: fest
-        satz: { de: "Die Teilchen liegen eng und geordnet.", en: "The particles are close together and in order." }
-        teilchen: [{ art: wasser, anzahl: 24 }]
+      - id: gitter
+        name: { de: Kristall, en: crystal }
+        anordnung: gitter
+        satz: { de: "Im Gitter wechseln sich die Ionen ab.", en: "In the lattice the ions take turns." }
+        teilchen: [{ art: na, anzahl: 6 }, { art: cl, anzahl: 6 }]
+      - id: geloest
+        name: { de: in Wasser gelöst, en: dissolved in water }
+        anordnung: geloest
+        satz: { de: "Wasser-Moleküle umhüllen jedes Ion.", en: "Water molecules surround each ion." }
+        teilchen: [{ art: na, anzahl: 6 }, { art: cl, anzahl: 6 }, { art: wasser, anzahl: 24 }]
   nojs:
-    de: "Bild: 24 Kugeln liegen eng und geordnet."
-    en: "Picture: 24 balls lie close together and in order."
+    de: "Bild: Natrium-Ionen (Na⁺) und Chlorid-Ionen (Cl⁻) wechseln sich im Gitter ab. Gelöst umhüllen Wasser-Moleküle jedes Ion."
+    en: "Picture: sodium ions (Na⁺) and chloride ions (Cl⁻) take turns in a lattice. Dissolved, water molecules surround each ion."
 ```
 
 ## C-02 `VersuchAnzeige`: kopiert, mit `vp fmt` formatiert
