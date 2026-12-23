@@ -261,6 +261,20 @@ blocks:
           de: "Mehr Lauge heißt: mehr Säure und mehr gelöstes Kochsalz."
           en: "More alkali means more acid and more dissolved table salt."
         hint: { de: "Folge den Ionen: Woher kommt jedes?", en: "Follow the ions: where does each come from?" }
+      - type: true-false
+        id: immer-neutral
+        text:
+          de: "Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7."
+          en: "You mix 25.00 mL of hydrochloric acid with 0.20 mol/L and 25.00 mL of sodium hydroxide solution with 0.10 mol/L. Equal volumes and a neutralisation: so afterwards the solution has pH 7."
+        answer: false
+        explanation:
+          de: "Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer."
+          en: "The acid is more concentrated, so H₃O⁺ is left over: the solution is acidic."
+        hint:
+          {
+            de: "Vergleiche die Stoffmengen, nicht die Volumina.",
+            en: "Compare the amounts of substance, not the volumes.",
+          }
       - type: number
         id: probe
         text:
@@ -358,20 +372,6 @@ blocks:
             en: "Amount of acid: {{ca}} mol/L times {{va}} mL."
           - de: "Doppelt so viel OH⁻, dann durch {{cl}} mol/L teilen: {{answer}} mL."
             en: "Twice as much OH⁻, then divide by {{cl}} mol/L: {{answer}} mL."
-      - type: true-false
-        id: immer-neutral
-        text:
-          de: "Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7."
-          en: "You mix 25.00 mL of hydrochloric acid with 0.20 mol/L and 25.00 mL of sodium hydroxide solution with 0.10 mol/L. Equal volumes and a neutralisation: so afterwards the solution has pH 7."
-        answer: false
-        explanation:
-          de: "Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer."
-          en: "The acid is more concentrated, so H₃O⁺ is left over: the solution is acidic."
-        hint:
-          {
-            de: "Vergleiche die Stoffmengen, nicht die Volumina.",
-            en: "Compare the amounts of substance, not the volumes.",
-          }
       - type: note
         title: { de: "Rückblick", en: "Looking back" }
         blocks:

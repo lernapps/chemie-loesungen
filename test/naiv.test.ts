@@ -12,6 +12,13 @@ export const naiv: Record<string, (task: Task) => number> = {
   einwaage: (task) =>
     (task.values["c"] as Fraction).toNumber() * (task.values["s"] as unknown as { masse: Fraction }).masse.toNumber(),
   "verduennen-volumen": (task) => (task.values["v1"] as Fraction).toNumber(),
+  // the volume as if the solution had 1 mol/L
+  "entnahme-volumen": (task) => (task.values["n"] as Fraction).toNumber() * 1000,
+  // stops at the first solution, without the dilution
+  "ansetzen-und-verduennen": (task) =>
+    (task.values["m"] as Fraction).toNumber() /
+    (task.values["s"] as unknown as { masse: Fraction }).masse.toNumber() /
+    ((task.values["V"] as Fraction).toNumber() / 1000),
   "laugen-bedarf": (task) => (task.values["k"] as Fraction).toNumber(),
   "saeure-konzentration": (task) => (task.values["cl"] as Fraction).toNumber(),
   "schwefelsaeure-volumen": (task) => (task.values["va"] as Fraction).toNumber(),

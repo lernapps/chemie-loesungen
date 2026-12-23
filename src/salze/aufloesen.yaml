@@ -83,13 +83,13 @@ blocks:
             sitzen sie abwechselnd im **Ionengitter**.
 
             Ein Wasser-Molekül ist ein **Dipol**: Die Seite mit dem O ist ein wenig negativ (δ−), die beiden H sind ein
-            wenig positiv (δ+). Gehe die vier Schritte durch. Welche Seite zeigt zu welchem Ion?
+            wenig positiv (δ+). Solche kleinen Ladungen heißen **Partialladungen**. Gehe die vier Schritte durch. Welche Seite zeigt zu welchem Ion?
           en: |
-            The charged particles are **ions**: sodium ions Na⁺ and chloride ions Cl⁻. They already sit in turns in
+            The charged particles are **ions**: sodium ions Na⁺ and chloride ions Cl⁻. They already alternate in
             an **ionic lattice** in solid table salt.
 
             A water molecule is a **dipole**: the side with the O is slightly negative (δ−), the two H are slightly
-            positive (δ+). Go through the four steps. Which side points to which ion?
+            positive (δ+). Such small charges are called **partial charges**. Go through the four steps. Which side points to which ion?
       - type: definition
         term: { de: "Ion", en: "Ion" }
         explanation:
@@ -99,7 +99,7 @@ blocks:
         term: { de: "Ionengitter", en: "Ionic lattice" }
         explanation:
           de: "In einem Ionengitter sitzen positive und negative Ionen abwechselnd an festen Plätzen."
-          en: "In an ionic lattice, positive and negative ions sit in turns in fixed places."
+          en: "In an ionic lattice, positive and negative ions alternate in fixed places."
       - type: definition
         term: { de: "Dipol", en: "Dipole" }
         explanation:
@@ -221,8 +221,8 @@ blocks:
       - type: matching
         id: ion-wasser
         text:
-          de: "Vier Teilchenbilder zeigen je ein Ion aus Li₂S oder MgF₂ in seiner Hydrathülle. Welches Ion ist es?"
-          en: "Four particle pictures each show one ion from Li₂S or MgF₂ in its hydration shell. Which ion is it?"
+          de: "Vier Beschreibungen zeigen je ein Ion aus Li₂S oder MgF₂ in seiner Hydrathülle. Welches Ion ist es jeweils?"
+          en: "Four descriptions each show one ion from Li₂S or MgF₂ in its hydration shell. Which ion is it in each case?"
         pairs:
           - left: { de: "Li₂S: H zeigen nach innen", en: "Li₂S: H point inwards" }
             right: { de: "S²⁻", en: "S²⁻" }
@@ -311,7 +311,7 @@ blocks:
       - type: single-choice
         id: benzin
         text:
-          de: "In Benzin löst sich Kochsalz fast nicht. Benzin-Moleküle haben fast keine Teilladungen. Warum bleibt der Kristall liegen?"
+          de: "In Benzin löst sich Kochsalz fast nicht. Benzin-Moleküle haben fast keine Partialladungen. Warum bleibt der Kristall liegen?"
           en: "Table salt hardly dissolves in petrol. Petrol molecules have almost no partial charges. Why does the crystal stay as it is?"
         options:
           - text:
@@ -319,7 +319,7 @@ blocks:
               en: "Hardly anything attracts the ions in the crystal, so they stay together."
             correct: true
             info:
-              de: "Ohne Teilladungen halten die Moleküle kein Ion fest genug, um es aus dem Gitter zu holen."
+              de: "Ohne Partialladungen halten die Moleküle kein Ion fest genug, um es aus dem Gitter zu holen."
               en: "Without partial charges the molecules cannot hold an ion well enough to take it out of the lattice."
           - text:
               de: "Festes Salz hat noch keine Ionen. Nur Wasser macht welche."

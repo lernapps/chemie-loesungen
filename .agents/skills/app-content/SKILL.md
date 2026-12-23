@@ -22,25 +22,27 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
     `ion-wasser`, `calciumchlorid`, `masse`, `benzin`, `eindampfen`.
   - `konzentration-von-loesungen`: Ich kann die Konzentration berechnen und eine Lösung bestimmter Konzentration
     herstellen. `salze/konzentration`: `welches-glas` (Einstieg), `abgiessen`, `aenderung-wirkung`,
-    `konzentration-berechnen`, `stoffmenge-berechnen`. `salze/loesung-herstellen`: `einwaage`, `ueber-den-strich`,
-    `teilprobe`, `verduennen-volumen`, `verduennen-schritte`.
+    `konzentration-berechnen`, `stoffmenge-berechnen`. `salze/loesung-herstellen`: `ueber-den-strich`,
+    `verduennen-schritte`, `entnahme-volumen` (Umkehrung nach V), `verduennen-volumen`, `einwaage`,
+    `ansetzen-und-verduennen` (schwerer Schluss des Kapitels).
 - Kapitel `saeure-base` („Säure trifft Lauge“):
   - `saeure-base-reaktion`: Ich kann eine Säure-Base-Reaktion als Übertragung von Protonen beschreiben.
-    `saeure-base/protonen`: `brom-base`, `ammoniak-rollen`, `schwefel-rest`, `uebergang-erkennen`, `freies-proton`.
+    `saeure-base/protonen`: `freies-proton`, `brom-base`, `ammoniak-rollen`, `schwefel-rest`, `uebergang-erkennen`.
   - `neutralisation`: Ich kann eine Neutralisation mit einer Reaktionsgleichung beschreiben.
     `saeure-base/neutralisation`: `salz-zuordnen`, `was-reagiert`, `laugen-bedarf`, `eindampfen`, `ungleiche-mengen`.
-    `saeure-base/titration` (Musterseite): `ionen-verlauf`, `teilchen-verlauf`, `umschlag`, `probe`,
-    `saeure-konzentration`, `schwefelsaeure-volumen`, `immer-neutral`.
+    `saeure-base/titration` (Musterseite): `ionen-verlauf`, `teilchen-verlauf`, `umschlag`, `immer-neutral`,
+    `probe`, `saeure-konzentration`, `schwefelsaeure-volumen`.
 - Wiederholungen (`recap`, nur ein `self-test`, keine Übungs-IDs, keine Glossarblöcke): `salze/das-brauchst-du`
   (`ionengitter`, `partialladungen-und-dipole`, `loeslichkeit`, `stoffmenge-und-molare-masse`),
   `saeure-base/das-brauchst-du` (`ionen-in-sauren-und-alkalischen-loesungen`, `reaktionsgleichung-aufstellen`).
-- Selbsteinschätzung (`selfAssessment` in `chapter.yaml`): je Kapitel 2 Schritte zu 3 Übungen, je Lernseite 2.
+- Selbsteinschätzung (`selfAssessment` in `chapter.yaml`): je Kapitel 2 Schritte, je Lernseite 2 Übungen, `loesung-herstellen` 3.
 
 ## Content structure
 
 - Jedes Kapitel beginnt mit einem Versuch (Beobachten vor Erklären), dann Teilchen, dann Formel.
 - Lernseite: Einstiegsaufgabe vor der Erklärung, Abschnitte mit gleichen IDs, letzter Abschnitt `uebung` mit
-  mindestens 4 gemischten Übungen, vom Wiedererkennen zum Anwenden.
+  mindestens 4 gemischten Übungen, vom Wiedererkennen zum Anwenden. Jedes Kapitel und jede Seite beginnt einfach (nicht
+  trivial) und endet schwieriger; die letzte Übung des Kapitels hat mehrere Schritte.
 - Anliegen: eine Lösung ansetzen; eine unbekannte Säure bestimmen. Keine erfundenen Figuren. Kapitelende: Rückblick.
 - Deutsch ist Ausgangssprache, Englisch vollständig (`{ de: …, en: … }`).
 

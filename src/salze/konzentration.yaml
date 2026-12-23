@@ -1,17 +1,17 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "Konzentration", en: "Concentration" }
 description:
-  de: "Wie stark ist eine Lösung? Du berechnest die Konzentration aus Stoffmenge und Volumen."
-  en: "How strong is a solution? You calculate the concentration from amount of substance and volume."
+  de: "Wie konzentriert ist eine Lösung? Du berechnest die Konzentration aus Stoffmenge und Volumen."
+  en: "How concentrated is a solution? You calculate the concentration from amount of substance and volume."
 competencies: [konzentration-von-loesungen]
 blocks:
   - type: text
     text:
       de: |
-        **Wie stark soll unsere Lösung sein?** „Ein bisschen Salz in Wasser“ reicht nicht, wenn jemand anderes genau
+        **Wie konzentriert soll unsere Lösung sein?** „Ein bisschen Salz in Wasser“ reicht nicht, wenn jemand anderes genau
         dieselbe Lösung herstellen soll. Dafür brauchst du eine Zahl.
       en: |
-        **How strong should our solution be?** “A bit of salt in water” is not enough if someone else is to make
+        **How concentrated should our solution be?** “A bit of salt in water” is not enough if someone else is to make
         exactly the same solution. For that you need a number.
   - type: section
     id: vergleichen
@@ -63,11 +63,11 @@ blocks:
         text:
           de: |
             Kochsalzlösung sieht immer farblos aus. Kupfersulfat-Lösung ist blau, deshalb siehst du hier am Regler,
-            wie stark sie ist. Ändere erst nur $n$, dann nur $V$. Sage vorher: Wird das Blau dunkler oder heller?
+            wie konzentriert sie ist. Ändere erst nur $n$, dann nur $V$. Sage vorher: Wird das Blau dunkler oder heller?
             Finde danach zwei verschiedene Einstellungen mit derselben Farbe. Was haben sie gemeinsam?
           en: |
             Table salt solution always looks colourless. Copper sulfate solution is blue, so on these sliders you can
-            see how strong it is. First change only $n$, then only $V$. Predict first: will the blue get darker or
+            see how concentrated it is. First change only $n$, then only $V$. Predict first: will the blue get darker or
             paler? Then find two different settings with the same colour. What do they have in common?
       - type: vue-component
         component: KonzentrationAnzeige
@@ -86,14 +86,14 @@ blocks:
             ghs09: { de: "Gefahrenzeichen Umwelt (GHS09)", en: "Hazard pictogram environment (GHS09)" }
             hinweis: { de: "Nicht zu Hause, nicht in den Abfluss.", en: "Not at home, not down the drain." }
             gefahr:
-              de: "Kupfersulfat-Lösung schadet Wasserlebewesen (GHS09). Ab etwa 0,12 mol/L kann sie die Augen schwer schädigen: Dann erscheint auch das Zeichen GHS05 (Ätzwirkung). Dünnere Lösungen können die Augen reizen."
-              en: "Copper sulfate solution harms aquatic life (GHS09). From about 0.12 mol/L it can seriously damage your eyes: then the GHS05 sign (corrosion) appears too. Thinner solutions can irritate your eyes."
+              de: "Kupfersulfat-Lösung schadet Wasserlebewesen (GHS09). Ab etwa 0,12 mol/L kann sie die Augen schwer schädigen: Dann erscheint auch das Zeichen GHS05 (Ätzwirkung). Stärker verdünnte Lösungen können die Augen reizen."
+              en: "Copper sulfate solution harms aquatic life (GHS09). From about 0.12 mol/L it can seriously damage your eyes: then the GHS05 sign (corrosion) appears too. More dilute solutions can irritate your eyes."
             quelle:
               de: "Quelle der Einstufung: Verordnung (EG) 1272/2008, Stand 01.09.2025"
               en: "Source of the classification: Regulation (EC) 1272/2008, as of 1 September 2025"
             datenblatt:
-              de: "Dünne Lösungen: Sicherheitsdatenblatt eines Herstellers (0,01 mol/L)"
-              en: "Thin solutions: a supplier's safety data sheet (0.01 mol/L, in German)"
+              de: "Verdünnte Lösungen: Sicherheitsdatenblatt eines Herstellers (0,01 mol/L)"
+              en: "Dilute solutions: a supplier's safety data sheet (0.01 mol/L, in German)"
             dezimal: { de: ",", en: "." }
         nojs:
           de: "Bild: Becherglas mit blauer Kupfersulfat-Lösung, zwei Regler für Stoffmenge und Volumen. Bei 0,04 mol in 200 mL ist c = n / V = 0,20 mol/L. Mehr Stoff bei gleichem Volumen macht die Lösung dunkler, mehr Volumen bei gleichem Stoff macht sie heller. Gefahrenzeichen GHS09 (Umwelt) bei jeder Einstellung, ab etwa 0,12 mol/L auch GHS05 (Ätzwirkung, schwere Augenschäden): nicht zu Hause, nicht in den Abfluss."
@@ -229,5 +229,5 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Jetzt kannst du sagen, wie stark eine Lösung sein soll: Du nennst die Stoffmenge je Liter. Als Nächstes stellst du so eine Lösung selbst her."
-              en: "Now you can say how strong a solution should be: you name the amount of substance per litre. Next you make such a solution yourself."
+              de: "Jetzt kannst du sagen, wie konzentriert eine Lösung sein soll: Du nennst die Stoffmenge je Liter. Als Nächstes stellst du so eine Lösung selbst her."
+              en: "Now you can say how concentrated a solution should be: you name the amount of substance per litre. Next you make such a solution yourself."

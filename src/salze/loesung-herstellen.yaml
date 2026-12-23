@@ -156,51 +156,6 @@ blocks:
     id: uebung
     title: { de: "Aufgaben", en: "Exercises" }
     blocks:
-      - type: generated
-        id: einwaage
-        given:
-          s: { pick: 1, from: { data: salze } }
-          c: { oneOf: [0.1, 0.2, 0.4, 0.5] }
-          V: { oneOf: [50, 100, 200, 500] }
-        where: ["s.anionenJeFormel == 1"]
-        task:
-          text:
-            de: "Du setzt {{V}} mL {{s.name}}-Lösung mit {{c}} mol/L an. Die molare Masse von {{s.formel}} ist {{s.masse}} g/mol. Wie viel Gramm wiegst du ab? Runde auf zwei Nachkommastellen."
-            en: "You make up {{V}} mL of {{s.name}} solution with {{c}} mol/L. The molar mass of {{s.formel}} is {{s.masse}} g/mol. How many grams do you weigh out? Round to two decimal places."
-        answer:
-          {
-            value: "round(c * V / 1000 * s.masse, 2)",
-            compare: { number: { decimals: 2, tolerance: 0.006, unit: { de: "g", en: "g" } } },
-          }
-        mistakes:
-          - value: "round(c * V * s.masse, 2)"
-            message:
-              {
-                de: "Das Volumen steht noch in mL. Rechne es zuerst in Liter um.",
-                en: "The volume is still in mL. Convert it to litres first.",
-              }
-          - value: "round(c * s.masse, 2)"
-            message:
-              {
-                de: "Das gilt für genau 1 L Lösung. Wie viel Liter setzt du an?",
-                en: "That holds for exactly 1 L of solution. How many litres are you making?",
-              }
-          - value: "round(c * V / 1000 / s.masse, 2)"
-            message:
-              {
-                de: "Du hast durch die molare Masse geteilt. Prüfe die Einheiten: mol mal g/mol ergibt g.",
-                en: "You divided by the molar mass. Check the units: mol times g/mol gives g.",
-              }
-        hint:
-          {
-            de: "Erst $n = c \\cdot V$ (in L), dann $m = n \\cdot M$.",
-            en: "First $n = c \\cdot V$ (in L), then $m = n \\cdot M$.",
-          }
-        steps:
-          - de: "Stoffmenge: $n = c \\cdot V$ mit {{c}} mol/L und {{V}} mL in Liter."
-            en: "Amount of substance: $n = c \\cdot V$ with {{c}} mol/L and {{V}} mL in litres."
-          - de: "Mal {{s.masse}} g/mol ergibt {{answer}} g."
-            en: "Times {{s.masse}} g/mol gives {{answer}} g."
       - type: single-choice
         id: ueber-den-strich
         text:
@@ -251,55 +206,6 @@ blocks:
             de: "Überlege, was im Kolben gelöst ist, auch oberhalb des Strichs.",
             en: "Think about what is dissolved in the flask, above the line too.",
           }
-      - type: true-false
-        id: teilprobe
-        text:
-          de: "Aus 250 mL Kochsalzlösung mit 0,20 mol/L füllst du 25 mL in ein Becherglas. Weil es zehnmal weniger ist, hat die Probe nur noch 0,020 mol/L."
-          en: "From 250 mL of table salt solution with 0.20 mol/L you pour 25 mL into a beaker. Because that is ten times less, the sample has only 0.020 mol/L."
-        answer: false
-        explanation:
-          de: "In der Probe ist zwar zehnmal weniger Stoffmenge, aber auch zehnmal weniger Volumen. Stoffmenge je Volumen bleibt gleich. Die Konzentration sinkt erst, wenn du Wasser zugibst."
-          en: "The sample holds ten times less substance, but also ten times less volume. Amount per volume stays the same. The concentration only drops when you add water."
-        hint:
-          {
-            de: "Vergleiche Stoffmenge und Volumen der Probe.",
-            en: "Compare the amount of substance and the volume of the sample.",
-          }
-      - type: generated
-        id: verduennen-volumen
-        given:
-          c1: { oneOf: [0.4, 0.5, 0.8, 1.0, 2.0] }
-          c2: { oneOf: [0.05, 0.1, 0.2, 0.25] }
-          v1: { oneOf: [10, 20, 25, 50] }
-        where: ["c1 / c2 >= 2", "decimals(c1 * v1 / c2) == 0", "c1 * v1 / c2 <= 1000"]
-        task:
-          text:
-            de: "Du verdünnst {{v1}} mL Lösung mit {{c1}} mol/L auf {{c2}} mol/L. Auf wie viele mL füllst du auf?"
-            en: "You dilute {{v1}} mL of solution with {{c1}} mol/L to {{c2}} mol/L. Up to how many mL do you fill it?"
-        answer: { value: "c1 * v1 / c2", compare: { number: { decimals: 0, unit: { de: "mL", en: "mL" } } } }
-        mistakes:
-          - value: "c1 * v1 / c2 - v1"
-            message:
-              {
-                de: "Das ist nur das Wasser, das dazukommt. Gefragt ist das Volumen der fertigen Lösung.",
-                en: "That is only the water you add. The question asks for the volume of the finished solution.",
-              }
-          - value: "c2 * v1 / c1"
-            message:
-              {
-                de: "Beim Verdünnen wird das Volumen größer. Prüfe, welche Konzentration oben steht.",
-                en: "Dilution makes the volume bigger. Check which concentration belongs on top.",
-              }
-        hint:
-          {
-            de: "Die Stoffmenge bleibt gleich: $c_1 \\cdot V_1 = c_2 \\cdot V_2$.",
-            en: "The amount stays the same: $c_1 \\cdot V_1 = c_2 \\cdot V_2$.",
-          }
-        steps:
-          - de: "Stoffmenge vorher: {{c1}} mol/L mal {{v1}} mL."
-            en: "Amount before: {{c1}} mol/L times {{v1}} mL."
-          - de: "Teile durch {{c2}} mol/L: {{answer}} mL."
-            en: "Divide by {{c2}} mol/L: {{answer}} mL."
       - type: single-choice
         id: verduennen-schritte
         text:
@@ -346,6 +252,168 @@ blocks:
           de: "Die 100 mL gelten für die fertige Lösung: erst bis zum Strich auffüllen, dann mischen."
           en: "The 100 mL refer to the finished solution: first fill up to the line, then mix."
         hint: { de: "Welches Volumen gilt am Strich?", en: "Which volume does the line stand for?" }
+      - type: generated
+        id: entnahme-volumen
+        given:
+          s: { pick: 1, from: { data: salze } }
+          n: { oneOf: [0.01, 0.02, 0.04, 0.05] }
+          c: { oneOf: [0.1, 0.2, 0.4, 0.5, 0.8] }
+        where: ["decimals(n * 1000 / c) == 0"]
+        task:
+          text:
+            de: "Du brauchst {{n}} mol {{s.name}} ({{s.formel}}). Im Regal steht eine Lösung mit {{c}} mol/L. Wie viele mL dieser Lösung entnimmst du?"
+            en: "You need {{n}} mol of {{s.name}} ({{s.formel}}). On the shelf there is a solution with {{c}} mol/L. How many mL of this solution do you take?"
+        answer: { value: "n * 1000 / c", compare: { number: { decimals: 0, unit: { de: "mL", en: "mL" } } } }
+        mistakes:
+          - value: "n / c"
+            message:
+              de: "Das ist das Volumen in Liter. Gefragt sind mL."
+              en: "That is the volume in litres. The question asks for mL."
+          - value: "n * c * 1000"
+            message:
+              de: "Du hast Stoffmenge und Konzentration malgenommen. Stelle c = n / V nach V um."
+              en: "You multiplied amount and concentration. Rearrange c = n / V for V."
+          - value: "n * 1000"
+            message:
+              de: "So viel wäre es bei genau 1 mol/L. Welche Konzentration hat deine Lösung?"
+              en: "That would be right for exactly 1 mol/L. What is the concentration of your solution?"
+        hint:
+          {
+            de: "Frage dich: Wie viel Stoffmenge steckt in 1 L? Welcher Teil davon reicht dir?",
+            en: "Ask yourself: what amount is in 1 L? Which part of it do you need?",
+          }
+        steps:
+          - de: "Stelle $c = \\frac{n}{V}$ um: $V = \\frac{n}{c}$, mit {{n}} mol und {{c}} mol/L."
+            en: "Rearrange $c = \\frac{n}{V}$: $V = \\frac{n}{c}$, with {{n}} mol and {{c}} mol/L."
+          - de: "Das ergibt Liter. Mal 1000: {{answer}} mL."
+            en: "This gives litres. Times 1000: {{answer}} mL."
+      - type: generated
+        id: verduennen-volumen
+        given:
+          c1: { oneOf: [0.4, 0.5, 0.8, 1.0, 2.0] }
+          c2: { oneOf: [0.05, 0.1, 0.2, 0.25] }
+          v1: { oneOf: [10, 20, 25, 50] }
+        where: ["c1 / c2 >= 2", "decimals(c1 * v1 / c2) == 0", "c1 * v1 / c2 <= 1000"]
+        task:
+          text:
+            de: "Du verdünnst {{v1}} mL Lösung mit {{c1}} mol/L auf {{c2}} mol/L. Auf wie viele mL füllst du auf?"
+            en: "You dilute {{v1}} mL of solution with {{c1}} mol/L to {{c2}} mol/L. Up to how many mL do you fill it?"
+        answer: { value: "c1 * v1 / c2", compare: { number: { decimals: 0, unit: { de: "mL", en: "mL" } } } }
+        mistakes:
+          - value: "c1 * v1 / c2 - v1"
+            message:
+              {
+                de: "Das ist nur das Wasser, das dazukommt. Gefragt ist das Volumen der fertigen Lösung.",
+                en: "That is only the water you add. The question asks for the volume of the finished solution.",
+              }
+          - value: "c2 * v1 / c1"
+            message:
+              {
+                de: "Beim Verdünnen wird das Volumen größer. Prüfe, welche Konzentration oben steht.",
+                en: "Dilution makes the volume bigger. Check which concentration belongs on top.",
+              }
+        hint:
+          {
+            de: "Die Stoffmenge bleibt gleich: $c_1 \\cdot V_1 = c_2 \\cdot V_2$.",
+            en: "The amount stays the same: $c_1 \\cdot V_1 = c_2 \\cdot V_2$.",
+          }
+        steps:
+          - de: "Stoffmenge vorher: {{c1}} mol/L mal {{v1}} mL."
+            en: "Amount before: {{c1}} mol/L times {{v1}} mL."
+          - de: "Teile durch {{c2}} mol/L: {{answer}} mL."
+            en: "Divide by {{c2}} mol/L: {{answer}} mL."
+      - type: generated
+        id: einwaage
+        given:
+          s: { pick: 1, from: { data: salze } }
+          c: { oneOf: [0.1, 0.2, 0.4, 0.5] }
+          V: { oneOf: [50, 100, 200, 500] }
+        where: ["s.anionenJeFormel == 1"]
+        task:
+          text:
+            de: "Du setzt {{V}} mL {{s.name}}-Lösung mit {{c}} mol/L an. Die molare Masse von {{s.formel}} ist {{s.masse}} g/mol. Wie viel Gramm wiegst du ab? Runde auf zwei Nachkommastellen."
+            en: "You make up {{V}} mL of {{s.name}} solution with {{c}} mol/L. The molar mass of {{s.formel}} is {{s.masse}} g/mol. How many grams do you weigh out? Round to two decimal places."
+        answer:
+          {
+            value: "round(c * V / 1000 * s.masse, 2)",
+            compare: { number: { decimals: 2, tolerance: 0.006, unit: { de: "g", en: "g" } } },
+          }
+        mistakes:
+          - value: "round(c * V * s.masse, 2)"
+            message:
+              {
+                de: "Das Volumen steht noch in mL. Rechne es zuerst in Liter um.",
+                en: "The volume is still in mL. Convert it to litres first.",
+              }
+          - value: "round(c * s.masse, 2)"
+            message:
+              {
+                de: "Das gilt für genau 1 L Lösung. Wie viel Liter setzt du an?",
+                en: "That holds for exactly 1 L of solution. How many litres are you making?",
+              }
+          - value: "round(c * V / 1000 / s.masse, 2)"
+            message:
+              {
+                de: "Du hast durch die molare Masse geteilt. Prüfe die Einheiten: mol mal g/mol ergibt g.",
+                en: "You divided by the molar mass. Check the units: mol times g/mol gives g.",
+              }
+        hint:
+          {
+            de: "Erst $n = c \\cdot V$ (in L), dann $m = n \\cdot M$.",
+            en: "First $n = c \\cdot V$ (in L), then $m = n \\cdot M$.",
+          }
+        steps:
+          - de: "Stoffmenge: $n = c \\cdot V$ mit {{c}} mol/L und {{V}} mL in Liter."
+            en: "Amount of substance: $n = c \\cdot V$ with {{c}} mol/L and {{V}} mL in litres."
+          - de: "Mal {{s.masse}} g/mol ergibt {{answer}} g."
+            en: "Times {{s.masse}} g/mol gives {{answer}} g."
+      - type: generated
+        id: ansetzen-und-verduennen
+        given:
+          s: { pick: 1, from: { data: salze } }
+          m: { oneOf: [2, 3, 4, 5, 6, 8, 10, 12] }
+          V: { oneOf: [100, 200, 250, 500] }
+          v1: { oneOf: [10, 20, 25, 50] }
+          v2: { oneOf: [100, 200, 250, 500] }
+        where: ["m * 1000 / (s.masse * V) <= 1", "v2 >= 4 * v1", "m * 1000 * v1 / (s.masse * V * v2) >= 0.01"]
+        task:
+          text:
+            de: "Du löst {{m}} g {{s.name}} ({{s.formel}}, molare Masse {{s.masse}} g/mol) und füllst auf {{V}} mL auf. Von dieser Lösung entnimmst du {{v1}} mL und füllst sie auf {{v2}} mL auf. Welche Konzentration hat die verdünnte Lösung? Runde erst am Ende, auf drei Nachkommastellen."
+            en: "You dissolve {{m}} g of {{s.name}} ({{s.formel}}, molar mass {{s.masse}} g/mol) and fill up to {{V}} mL. You take {{v1}} mL of this solution and fill it up to {{v2}} mL. What is the concentration of the diluted solution? Round only at the end, to three decimal places."
+        answer:
+          {
+            value: "round(m * 1000 * v1 / (s.masse * V * v2), 3)",
+            compare: { number: { decimals: 3, tolerance: 0.0006, unit: { de: "mol/L", en: "mol/L" } } },
+          }
+        mistakes:
+          - value: "round(m * 1000 / (s.masse * V), 3)"
+            message:
+              de: "Das ist die Konzentration vor dem Verdünnen. Was geschieht danach mit den entnommenen mL?"
+              en: "That is the concentration before diluting. What happens next to the mL you take?"
+          - value: "round(m * v1 / (s.masse * V * v2), 3)"
+            message:
+              de: "Prüfe die Einheiten: mol/L verlangt das Volumen in Liter."
+              en: "Check the units: mol/L needs the volume in litres."
+          - value: "round(m * 1000 * v1 / (V * v2), 3)"
+            message:
+              de: "Du hast mit Gramm weitergerechnet. Wie wird aus der Masse eine Stoffmenge?"
+              en: "You carried on with grams. How do you turn the mass into an amount of substance?"
+          - value: "round(m * 1000 * v2 / (s.masse * V * v1), 3)"
+            message:
+              de: "Beim Verdünnen sinkt die Konzentration. Prüfe, welches Volumen oben steht."
+              en: "Dilution lowers the concentration. Check which volume belongs on top."
+        hint:
+          {
+            de: "Drei Schritte: Stoffmenge aus der Masse, Konzentration der ersten Lösung, dann $c_1 \\cdot V_1 = c_2 \\cdot V_2$.",
+            en: "Three steps: amount from the mass, concentration of the first solution, then $c_1 \\cdot V_1 = c_2 \\cdot V_2$.",
+          }
+        steps:
+          - de: "Stoffmenge: $n = \\frac{m}{M}$ mit {{m}} g und {{s.masse}} g/mol."
+            en: "Amount of substance: $n = \\frac{m}{M}$ with {{m}} g and {{s.masse}} g/mol."
+          - de: "Erste Lösung: $c_1 = \\frac{n}{V}$ mit {{V}} mL in Liter."
+            en: "First solution: $c_1 = \\frac{n}{V}$ with {{V}} mL in litres."
+          - de: "Verdünnen: $c_1$ mal {{v1}} mL, geteilt durch {{v2}} mL: {{answer}} mol/L."
+            en: "Dilution: $c_1$ times {{v1}} mL, divided by {{v2}} mL: {{answer}} mol/L."
       - type: note
         title: { de: "Rückblick", en: "Looking back" }
         blocks:

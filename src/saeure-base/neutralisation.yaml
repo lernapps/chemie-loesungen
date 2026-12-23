@@ -9,18 +9,13 @@ blocks:
     text:
       de: |
         **Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Eine **Lauge** ist eine alkalische Lösung, zum Beispiel Natronlauge.
-        Stärkere Salzsäure und Natronlauge sind ätzend.
+        Höher konzentrierte Salzsäure und Natronlauge sind ätzend.
         Mischst du sie im richtigen Verhältnis, entsteht eine neutrale Lösung. Doch ist es dann nur
         noch Wasser?
       en: |
         **What is left when acid and alkali cancel out?** Here, an **alkali** means an alkaline solution, for example sodium hydroxide solution.
-        Stronger hydrochloric acid and sodium hydroxide solution are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
+        More concentrated hydrochloric acid and sodium hydroxide solution are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
         then just water?
-  - type: definition
-    term: { de: "Neutralisation", en: "Neutralisation" }
-    explanation:
-      de: "Bei einer Neutralisation geben Oxonium-Ionen H₃O⁺ je ein Proton an Hydroxid-Ionen OH⁻. Aus beiden wird Wasser."
-      en: "In a neutralisation, oxonium ions H₃O⁺ each give a proton to a hydroxide ion OH⁻. Both become water."
   - type: section
     id: versuch
     title: { de: "Versuch: mischen und eindampfen", en: "Experiment: mix and evaporate" }
@@ -154,6 +149,11 @@ blocks:
         explanation:
           de: "Ein Salz ist ein Stoff aus positiven und negativen Ionen."
           en: "A salt is a substance made of positive and negative ions."
+      - type: definition
+        term: { de: "Neutralisation", en: "Neutralisation" }
+        explanation:
+          de: "Bei einer Neutralisation geben Oxonium-Ionen H₃O⁺ je ein Proton an Hydroxid-Ionen OH⁻. Aus beiden wird Wasser."
+          en: "In a neutralisation, oxonium ions H₃O⁺ each give a proton to a hydroxide ion OH⁻. Both become water."
   - type: section
     id: gleichung
     title: { de: "Die Reaktionsgleichung", en: "The reaction equation" }
@@ -213,13 +213,15 @@ blocks:
         text:
           de: |
             Die Ladungen im Salz müssen sich aufheben. Eine **Formeleinheit** ist die kleinste Ionengruppe, die die
-            Formel angibt: Ca(OH)₂ sind ein Ca²⁺ und zwei OH⁻. Zähle deshalb, wie viele H₃O⁺ die Säure liefert und
+            Formel angibt: Ca(OH)₂ sind ein Ca²⁺ und zwei OH⁻. Manche Säuren geben mehr als ein Proton ab: Aus HCl
+            oder HNO₃ wird ein H₃O⁺, aus H₂SO₄ werden zwei. Zähle deshalb, wie viele H₃O⁺ die Säure liefert und
             wie viele OH⁻ die Lauge. Beide Zahlen müssen am Ende gleich sein:
 
             H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O
           en: |
             The charges in the salt must cancel out. A **formula unit** is the smallest group of ions that the formula
-            states: Ca(OH)₂ is one Ca²⁺ and two OH⁻. So count how many H₃O⁺ the acid provides and how many OH⁻ the
+            states: Ca(OH)₂ is one Ca²⁺ and two OH⁻. Some acids give away more than one proton: HCl or HNO₃
+            provides one H₃O⁺, H₂SO₄ provides two. So count how many H₃O⁺ the acid provides and how many OH⁻ the
             alkali provides. In the end both numbers must be equal:
 
             H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O
@@ -229,8 +231,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Neutral wird die Lösung nur, wenn genau gleich viele H₃O⁺ und OH⁻ zusammenkommen. Sonst bleibt eine Sorte übrig. Der **pH-Wert** sagt, wie sauer oder alkalisch eine Lösung ist. Schiebe den Regler und beobachte: die Farbe (Stoff) und das Verhältnis der Ionen (Teilchen)."
-          en: "The solution only turns neutral if exactly equal numbers of H₃O⁺ and OH⁻ meet. Otherwise one kind is left over. The **pH value** says how acidic or alkaline a solution is. Move the slider and watch: the colour (substance) and the ratio of the ions (particles)."
+          de: "Neutral wird die Lösung nur, wenn genau gleich viele H₃O⁺ und OH⁻ zusammenkommen. Sonst bleibt eine Sorte übrig. Der **pH-Wert** sagt, wie sauer oder alkalisch eine Lösung ist. Schiebe den Regler und beobachte: die Farbe (Stoff) und das Verhältnis der Ionen (Teilchen). Vergleiche auch die beiden Indikatoren, Universalindikator und Rotkohlsaft: Bei gleichem pH-Wert können sie verschiedene Farben haben. Eine Farbe sagt dir also erst etwas, wenn du den Indikator kennst."
+          en: "The solution only turns neutral if exactly equal numbers of H₃O⁺ and OH⁻ meet. Otherwise one kind is left over. The **pH value** says how acidic or alkaline a solution is. Move the slider and watch: the colour (substance) and the ratio of the ions (particles). Also compare the two indicators, universal indicator and red cabbage juice: at the same pH value they can show different colours. So a colour only tells you something if you know the indicator."
       - type: vue-component
         component: PhSkalaAnzeige
         props:
@@ -387,7 +389,7 @@ blocks:
       - type: single-choice
         id: ungleiche-mengen
         text:
-          de: "Du mischst Salpetersäure mit 0,020 mol HNO₃ und Kalilauge mit 0,030 mol KOH und gibst Universalindikator dazu. Welche Farbe erwartest du?"
+          de: "Du mischst Salpetersäure mit 0,020 mol HNO₃ und Kalilauge (Kaliumhydroxid-Lösung) mit 0,030 mol KOH und gibst Universalindikator dazu. Welche Farbe erwartest du?"
           en: "You mix nitric acid containing 0.020 mol HNO₃ with potassium hydroxide solution containing 0.030 mol KOH and add universal indicator. Which colour do you expect?"
         options:
           - text:

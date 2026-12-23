@@ -258,6 +258,16 @@ blocks:
     id: uebung
     title: { de: "Aufgaben", en: "Exercises" }
     blocks:
+      - type: true-false
+        id: freies-proton
+        text:
+          de: "In Salzsäure schwimmen viele einzelne H⁺ frei zwischen den Wasser-Molekülen."
+          en: "In hydrochloric acid many single H⁺ swim freely between the water molecules."
+        answer: false
+        explanation:
+          de: "Ein Proton bleibt nicht allein. Ein Wasser-Molekül nimmt es auf, und es entsteht ein Oxonium-Ion."
+          en: "A proton does not stay alone. A water molecule takes it up, and an oxonium ion forms."
+        hint: { de: "Wer nimmt das Proton von HCl auf?", en: "Which particle takes the proton from HCl?" }
       - type: single-choice
         id: brom-base
         text:
@@ -291,9 +301,12 @@ blocks:
           - { left: { de: "NH₃", en: "NH₃" }, right: { de: "nimmt ein Proton auf", en: "takes up a proton" } }
           - {
               left: { de: "NH₄⁺", en: "NH₄⁺" },
-              right: { de: "ist durch die Aufnahme entstanden", en: "formed by taking up" },
+              right: { de: "ist durch die Aufnahme entstanden", en: "formed when a proton is taken up" },
             }
-          - { left: { de: "Cl⁻", en: "Cl⁻" }, right: { de: "bleibt nach der Abgabe übrig", en: "left after giving" } }
+          - {
+              left: { de: "Cl⁻", en: "Cl⁻" },
+              right: { de: "bleibt nach der Abgabe übrig", en: "left after a proton is given away" },
+            }
         explanation:
           de: "Hier ist kein Wasser beteiligt, und trotzdem wandert ein Proton: von der Säure HCl zur Base NH₃."
           en: "No water is involved here, and still a proton moves: from the acid HCl to the base NH₃."
@@ -340,8 +353,8 @@ blocks:
       - type: multiple-choice
         id: uebergang-erkennen
         text:
-          de: "Bei welchen Vorgängen wandert ein Proton von einem Teilchen zu einem anderen?"
-          en: "In which of these does a proton move from one particle to another?"
+          de: "Bei welchen Vorgängen wandert ein Proton von einem Teilchen zu einem anderen? (e⁻ steht für ein Elektron.)"
+          en: "In which of these does a proton move from one particle to another? (e⁻ stands for an electron.)"
         options:
           - text: { de: "HNO₃ + H₂O → H₃O⁺ + NO₃⁻", en: "HNO₃ + H₂O → H₃O⁺ + NO₃⁻" }
             correct: true
@@ -363,16 +376,6 @@ blocks:
           de: "Bei einem Protonenübergang hat nachher ein Teilchen ein H weniger und ein anderes ein H mehr."
           en: "In a proton transfer one particle ends up with one H less and another with one H more."
         hint: { de: "Suche, wo ein H den Platz wechselt.", en: "Look for an H that changes its place." }
-      - type: true-false
-        id: freies-proton
-        text:
-          de: "In Salzsäure schwimmen viele einzelne H⁺ frei zwischen den Wasser-Molekülen."
-          en: "In hydrochloric acid many single H⁺ swim freely between the water molecules."
-        answer: false
-        explanation:
-          de: "Ein Proton bleibt nicht allein. Ein Wasser-Molekül nimmt es auf, und es entsteht ein Oxonium-Ion."
-          en: "A proton does not stay alone. A water molecule takes it up, and an oxonium ion forms."
-        hint: { de: "Wer nimmt das Proton von HCl auf?", en: "Which particle takes the proton from HCl?" }
       - type: note
         title: { de: "Rückblick", en: "Looking back" }
         blocks:
