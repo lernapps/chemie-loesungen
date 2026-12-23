@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 676" width="790" height="676" font-family="sans-serif">
+<title>Skizze Seitenaufbau</title>
+<rect width="790" height="676" fill="#fff"/>
+<text x="10" y="22" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">Seitenaufbau (schmaler Bildschirm, von oben nach unten); gestrichelt = fremde Komponente, bleibt leer</text>
+<rect x="10" y="36" width="185" height="310" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="18" y="54" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">das-brauchst-du</text>
+<text x="18" y="68" font-size="10" text-anchor="start" fill="#666" font-weight="normal">salze</text>
+<rect x="18" y="76" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="102" y="96" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Ziel und Anliegen</text>
+<rect x="18" y="113" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="102" y="133" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">4 Kurz-Wiederholungen</text>
+<rect x="18" y="150" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="102" y="170" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">2 Übungen</text>
+<rect x="205" y="36" width="185" height="310" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="213" y="54" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">aufloesen</text>
+<text x="213" y="68" font-size="10" text-anchor="start" fill="#666" font-weight="normal">salze</text>
+<rect x="213" y="76" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297" y="96" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Frage: Wo ist das Salz?</text>
+<rect x="213" y="113" width="169" height="32" rx="6" fill="none" stroke="#666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="297" y="133" font-size="10" text-anchor="middle" fill="#666" font-weight="normal">C-02 Versuch (Platz)</text>
+<rect x="213" y="150" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297" y="170" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Beobachtung</text>
+<rect x="213" y="187" width="169" height="32" rx="6" fill="#e8eef7" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297" y="207" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">AufloesenAnzeige</text>
+<rect x="213" y="224" width="169" height="32" rx="6" fill="none" stroke="#666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="297" y="244" font-size="10" text-anchor="middle" fill="#666" font-weight="normal">C-01 Lupe (Platz)</text>
+<rect x="213" y="261" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297" y="281" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Deutung + Formel</text>
+<rect x="213" y="298" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297" y="318" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">4 Übungen</text>
+<rect x="400" y="36" width="185" height="310" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="408" y="54" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">konzentration</text>
+<text x="408" y="68" font-size="10" text-anchor="start" fill="#666" font-weight="normal">salze</text>
+<rect x="408" y="76" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="492" y="96" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Frage: Welche ist stärker?</text>
+<rect x="408" y="113" width="169" height="32" rx="6" fill="#e8eef7" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="492" y="133" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">KonzentrationAnzeige</text>
+<rect x="408" y="150" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="492" y="170" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">c = n / V, Beispiel</text>
+<rect x="408" y="187" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="492" y="207" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Merke</text>
+<rect x="408" y="224" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="492" y="244" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">4 Übungen</text>
+<rect x="595" y="36" width="185" height="310" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="603" y="54" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">loesung-herstellen</text>
+<text x="603" y="68" font-size="10" text-anchor="start" fill="#666" font-weight="normal">salze</text>
+<rect x="603" y="76" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="96" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Auftrag: Lösung ansetzen</text>
+<rect x="603" y="113" width="169" height="32" rx="6" fill="#e8eef7" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="133" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Messkolben-Zeichnung</text>
+<rect x="603" y="150" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="170" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">m = c·V·M, Beispiel</text>
+<rect x="603" y="187" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="207" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Verdünnen</text>
+<rect x="603" y="224" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="244" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">4 Übungen</text>
+<rect x="603" y="261" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="281" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Rückblick Kapitel 1</text>
+<rect x="10" y="356" width="185" height="310" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="18" y="374" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">das-brauchst-du</text>
+<text x="18" y="388" font-size="10" text-anchor="start" fill="#666" font-weight="normal">saeure-base</text>
+<rect x="18" y="396" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="102" y="416" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Ziel und Anliegen</text>
+<rect x="18" y="433" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="102" y="453" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">2 Kurz-Wiederholungen</text>
+<rect x="18" y="470" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="102" y="490" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">2 Übungen</text>
+<rect x="205" y="356" width="185" height="310" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="213" y="374" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">protonen</text>
+<text x="213" y="388" font-size="10" text-anchor="start" fill="#666" font-weight="normal">saeure-base</text>
+<rect x="213" y="396" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297" y="416" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Frage: Was wird gelb/blau?</text>
+<rect x="213" y="433" width="169" height="32" rx="6" fill="none" stroke="#666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="297" y="453" font-size="10" text-anchor="middle" fill="#666" font-weight="normal">C-02 Versuch (Platz)</text>
+<rect x="213" y="470" width="169" height="32" rx="6" fill="none" stroke="#666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="297" y="490" font-size="10" text-anchor="middle" fill="#666" font-weight="normal">HCl + H₂O, C-06 (Platz)</text>
+<rect x="213" y="507" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297" y="527" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">H₃O⁺ + OH⁻</text>
+<rect x="213" y="544" width="169" height="32" rx="6" fill="none" stroke="#666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="297" y="564" font-size="10" text-anchor="middle" fill="#666" font-weight="normal">C-01 Lupe (Platz)</text>
+<rect x="213" y="581" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297" y="601" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">4 Übungen</text>
+<rect x="400" y="356" width="185" height="310" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="408" y="374" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">neutralisation</text>
+<text x="408" y="388" font-size="10" text-anchor="start" fill="#666" font-weight="normal">saeure-base</text>
+<rect x="408" y="396" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="492" y="416" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Frage: Säure + Lauge = ?</text>
+<rect x="408" y="433" width="169" height="32" rx="6" fill="none" stroke="#666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="492" y="453" font-size="10" text-anchor="middle" fill="#666" font-weight="normal">C-02 Eindampfen (Platz)</text>
+<rect x="408" y="470" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="492" y="490" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Gleichung in 2 Schritten</text>
+<rect x="408" y="507" width="169" height="32" rx="6" fill="none" stroke="#666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="492" y="527" font-size="10" text-anchor="middle" fill="#666" font-weight="normal">C-05 pH (Platz)</text>
+<rect x="408" y="544" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="492" y="564" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">4 Übungen</text>
+<rect x="595" y="356" width="185" height="310" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<text x="603" y="374" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">titration</text>
+<text x="603" y="388" font-size="10" text-anchor="start" fill="#666" font-weight="normal">saeure-base</text>
+<rect x="603" y="396" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="416" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Auftrag: unbekannte Säure</text>
+<rect x="603" y="433" width="169" height="32" rx="6" fill="#e8eef7" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="453" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">TitrationAnzeige</text>
+<rect x="603" y="470" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="490" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Ablesen und rechnen</text>
+<rect x="603" y="507" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="527" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Merke</text>
+<rect x="603" y="544" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="564" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">4 Übungen</text>
+<rect x="603" y="581" width="169" height="32" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="687" y="601" font-size="10" text-anchor="middle" fill="#1a1a1a" font-weight="normal">Rückblick Kapitel 2</text>
+</svg>

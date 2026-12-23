@@ -33,6 +33,14 @@ Säure-Base-Reaktion und Neutralisation als Protonenübergang (lernapps/apps#426
 - Eigene Komponenten: `TitrationAnzeige` (zuerst), dann `AufloesenAnzeige` (Ionen aus dem Kristall), dann
   `KonzentrationAnzeige` (guess: Regler n und V aus dem Issue; kein Block und kein C-0x kann das).
 - Gefärbte Lösung am Regler: Kupfersulfat, weil Kochsalzlösung farblos bleibt (guess).
+- Regler: n 0,02–0,10 mol, V 100–500 mL, also c ≤ 1,0 mol/L; Kupfersulfat löst sich nur bis etwa 1,27 mol/L (guess).
+- Indikator: Bromthymolblau (gelb, grün, blau), kein Phenolphthalein: Karz. 1B; RiSU 2023 erlaubt es nur als
+  Ausnahme in Tabelle 1 (Stoffe, die Lehrkräfte verwenden dürfen). Bromthymolblau ist nicht eingestuft (guess: Wahl).
+- Titration: 10,00 mL Salzsäure unbekannter Konzentration, Natronlauge 0,10 mol/L, Umschlag bei 12,00 mL
+  (c = 0,12 mol/L); 1 Kugel = 0,2 mmol. Die Lupe selbst ist C-01 (Platz bleibt leer), die Teilchenzahlen zeigt
+  `TitrationAnzeige` selbst (guess).
+- Hydrathülle: im Bild 4 Wasser-Moleküle je Ion, der Text nennt keine feste Zahl, weil die Quellen 4 bis 6 nennen (guess).
+- Keine erfundenen Figuren; je Kapitel ein Anliegen: eine Lösung ansetzen; eine unbekannte Säure bestimmen (guess).
 
 ## Notes
 
@@ -142,11 +150,11 @@ Fehlvorstellungen; Rückmeldung nennt Fehler und Weg, nie das Ergebnis.
 | Seite | Übungen | Fehlvorstellung / Fehler |
 |---|---|---|
 | `aufloesen` | `single-choice`, `multiple-choice`, `matching` (Ion ↔ Seite des Wasser-Moleküls), `ordering` (Ablauf) | Salz verschwindet; Salz schmilzt; NaCl-Moleküle |
-| `konzentration` | `generated` (c; n), `single-choice` (Verdünnen), `ordering` (Lösungen ohne Zahlen in den Optionen) | mehr Stoff = höhere c ohne V; mL nicht in L |
-| `loesung-herstellen` | `generated` (m; V beim Verdünnen), `ordering` (Schritte), `single-choice` | mit M geteilt statt mal; auf V Wasser zugegeben statt aufgefüllt |
+| `konzentration` | `generated` (c; n), `true-false` (Verdünnen), `matching` (Änderung ↔ Wirkung auf c) | mehr Stoff = höhere c ohne V; mL nicht in L |
+| `loesung-herstellen` | `generated` (m; V beim Verdünnen), `ordering` (Schritte, ohne Zahlen), `single-choice` | mit M geteilt statt mal; auf V Wasser zugegeben statt aufgefüllt |
 | `protonen` | `single-choice`, `matching` (Teilchen ↔ Rolle), `multiple-choice`, `true-false` | H⁺ frei im Wasser; Elektron statt Proton |
 | `neutralisation` | `generated` (Koeffizient), `matching` (Säure + Lauge ↔ Salz), `single-choice`, `multiple-choice` | Salz verschwindet; immer pH 7 |
-| `titration` | `generated` (c der Säure; V der Lauge), `single-choice` (Umschlag), `ordering` (Ablauf) | Volumenverhältnis statt Stoffmengen; 1:1 auch bei H₂SO₄ |
+| `titration` | `generated` (c der Säure; V der Lauge), `multiple-choice` (Umschlag deuten), `ordering` (Ablauf) | Volumenverhältnis statt Stoffmengen; 1:1 auch bei H₂SO₄ |
 
 - Regel des Epics: Generatoren liefern `naiv(task)`; ein Test über 67 Seeds: naiver Löser in ≥ 70 % falsch, keine
   feste Antwort in > 30 % richtig. Komponenten: in `<Name>.ts`/`.test.ts`. `generated`-Blöcke: `tests/naiv.test.ts` (guess).
@@ -159,9 +167,93 @@ Masse selbst (#421). Keine Klassenstufe in Texten, Titel, README, Katalog.
 
 ### Offen
 
-- `lernapps create` verlangt Phase `code`; dahin führen nur Checkpoints mit den Worten des Menschen
-  (`plan done --answer`). Der Koordinator muss das klären, ohne Antworten zu erfinden.
-- Fachquellen je Baustein noch nicht geöffnet (ungeprüft).
+- Freigabe: Nachtrag 1 der `regeln.md` (2026-12-23): Der Orchestrator genehmigt Recherche und Plan; erst nach
+  seiner Antwort abhaken und ihn als Genehmiger nennen. Zu zeigen: `.vibe/checkpoints.md`.
+- C-01 schaltet laut Steckbrief Szenen selbst. Ob es an `TitrationAnzeige` mitlaufen kann, ist offen (Erweiterung
+  oder eigene Szenen darunter); klären, wenn C-01 da ist.
+
+### Recherche (2026-12-23)
+
+Strang `chemie/chemische-reaktion` (Vorgabe Issue). Lernlandkarte `chemie.json`: 4 Bausteine, Richtstufe 9-10,
+`practisedBy` leer; Status der Karte: `draft`. Kapitel 1: `salze-loesen`, `konzentration-von-loesungen`; Kapitel 2:
+`saeure-base-reaktion`, `neutralisation`.
+
+Lehrpläne (nur Orientierung, die Karte gibt die Reihenfolge):
+- Geprüft, KMK Bildungsstandards Chemie MSA, i. d. F. 13.06.2024: S 2.8 Donator-Akzeptor-Vorgänge auf Teilchenebene,
+  S 3.2 stöchiometrisch korrekt. https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2024/2024_06_13-WeBiS_Chemie_MSA.pdf
+- Geprüft, Bayern LehrplanPLUS Gymnasium NTG: 9: Hydratation und Energie beim Lösen; 10: Protonenübergang,
+  Neutralisation als Übergang zwischen Oxonium- und Hydroxid-Ionen, Stoffmengenkonzentration berechnen und Lösungen
+  herstellen, Titration (auch mehrprotonige Säuren, ohne Titrationskurven), Indikatoren.
+  https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/chemie/ch-ntg und …/10/chemie/ch-ntg
+- Geprüft, Hessen Kerncurriculum Gymnasium: nur allgemein (Säuren, Laugen, Salze, Neutralisation,
+  Donator-Akzeptor). https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_chemie_gymnasium-1.pdf
+- Heute nicht geprüft, NRW Kernlehrplan 2019 (Server brach ab). Frühere Lektüre: lernapps/apps
+  `.vibe/research-chemie.md` (Kartenrecherche). https://lehrplannavigator.nrw.de/system/files/media/document/file/g9_ch_klp_3415_2019_06_23.pdf
+
+Fehlvorstellungen (Fachliteratur):
+- Gelesen (Kurzbericht RSC Education über Raviolo u. a., CERP 2021, 22, 486): etwa die Hälfte von 303
+  Studienanfängern ohne klaren Begriff von Konzentration; n und M verwechselt; umgekehrte Proportion schwer.
+  https://strathprints.strath.ac.uk/78801/7/Scott_EC_2021_What_is_difficult_about_concentration.pdf
+- Nur Titeldaten (Crossref) und Suchauszug, Volltext gesperrt (403), also ungeprüft:
+  Naah & Sanger, CERP 2012, 13, 186 (beim Lösen: neutrale Atome/Moleküle statt Ionen; „Wasser reagiert mit dem Salz“)
+  https://doi.org/10.1039/c2rp00015f · Sheppard, CERP 2006, 7, 32 (Neutralisation und Titration nicht mit der
+  Lösung verbunden) https://doi.org/10.1039/b5rp90014j · de Berg, CERP 2012, 13, 8 (Konzentration im Teilchenbild
+  schwerer als in Worten) https://doi.org/10.1039/c1rp90056k
+- Nur Suchauszug, ungeprüft: NRW-Fortbildung Ionenkonzept (Salz „verschwindet“; löst sich ohne Ionen oder ohne
+  Aufbrechen des Gitters) https://www.schulentwicklung.nrw.de/f/upload/fortbildung/Chemie/IonenSalze/Einfuehrung_Ionenkonzept.pdf
+- Aus `regeln.md` §3: Salz verschwindet beim Lösen.
+- Nicht geöffnet: Barke, Chemiedidaktik (Springer 2006); Kind, Beyond Appearances (RSC).
+
+Sicherheit (Versuche zeigt nur C-02, keine Anleitung zum Nachmachen):
+- Geprüft, RiSU (KMK, Stand 21.09.2023): Phenolphthalein Karz. 1B, Tabelle 1 (Lehrkräfte).
+  https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf
+- GESTIS selbst nicht lesbar (Seite braucht Skript). Über de.wikipedia, die GESTIS zitiert: Natriumhydroxid fest
+  H290 H314; Kupfersulfat-Pentahydrat H302 H318 H410; Bromthymolblau und Natriumchlorid ohne Einstufung.
+  https://de.wikipedia.org/wiki/Natriumhydroxid · https://de.wikipedia.org/wiki/Kupfersulfat ·
+  https://de.wikipedia.org/wiki/Bromthymolblau · GESTIS: https://gestis.dguv.de/data?name=001270 (NaOH)
+- Ungeprüft: Einstufung der verdünnten Lösungen (Salzsäure 0,12 mol/L und Natronlauge 0,10 mol/L vermutlich ohne
+  Haut-/Augengefahr; Kupfersulfatlösung bis 1 mol/L augengefährlich). Vor dem Versuch an GESTIS prüfen.
+
+Zahlen (nachgerechnet, Atommassen aus `daten/elemente.yaml`):
+- M(NaCl) = 58,44 g/mol; M(CuSO₄·5 H₂O) = 249,68 g/mol.
+- 0,20 mol/L · 0,250 L · 249,68 g/mol = 12,48 g ≈ 12,5 g.
+- Verdünnen: 100 mL mit 0,50 mol/L auf 0,10 mol/L: auffüllen auf 500 mL.
+- Titration: 12,00 mL · 0,10 mol/L = 1,2 mmol; in 10,00 mL Säure: 0,12 mol/L. 1 Tropfen davor/danach (11,95/12,05 mL)
+  pH etwa 3,6 / 10,4, also gelb / blau. Salz am Ende: 1,2 mmol · 58,44 = 70 mg NaCl.
+- Ladung in der Lupe: H₃O⁺ + Na⁺ = Cl⁻ + OH⁻ in jedem Stand (6/0/6/0, 3/3/6/0, 0/6/6/0, 0/7/6/1).
+
+### Vorwissen, Weg und Umfang
+
+Je Seite nicht geübtes Vorwissen: `aufloesen`: Ionengitter, Dipole, Löslichkeit (recap); `konzentration`,
+`loesung-herstellen`: Stoffmenge, molare Masse (recap), L ↔ mL (im Beispiel); `protonen`: Ionen in sauren und
+alkalischen Lösungen, Reaktionsgleichung (recap); `neutralisation`, `titration`: nur Seiten dieser App und die recaps.
+
+Weg je Baustein (selbst herleiten, nicht ablesen):
+- `salze-loesen`: Ladungen ordnen die Wasser-Moleküle zu, Formel aus dem Bild; fängt „verschwindet“, „schmilzt“,
+  „NaCl-Molekül“.
+- `konzentration-von-loesungen`: am Regler vergleichen, dann c = n / V; fängt „mehr Stoff = stärker“, mL statt L,
+  M mit n verwechselt, Wasser zugeben statt auffüllen.
+- `saeure-base-reaktion`: H zählen vorher/nachher (wer gibt, wer nimmt); fängt Elektron statt Proton, H⁺ frei.
+- `neutralisation`: Zuschauer-Ionen streichen, Gleichung bauen; fängt „Salz verschwindet“, „immer neutral“,
+  „1 : 1 auch bei H₂SO₄“.
+
+Umfang: 2 Kapitel, 6 Lernseiten, 2 Wiederholungen; Deutsch und Englisch. Drin: Kochsalz und wenige weitere Salze in
+Übungen; starke einprotonige Säuren, H₂SO₄ nur in der Gleichung und Rechnung (Bayern 10 nennt mehrprotonige).
+Draußen: pH als Zahl und Zustand (#424), starke/schwache Säuren, Titrationskurven, Lösungswärme (#427),
+Gitter und Dipole selbst (#422), Stoffmenge selbst (#421), Fällung.
+
+### Interviewthemen (nichts davon hat der Mensch hier beantwortet; „Answers“ bleibt leer)
+
+| Thema | Stand |
+|---|---|
+| Ziel, Sprachen | Issue #426, `regeln.md` §2 |
+| Lernende | Richtstufe 9-10 laut Issue; Vorwissen aus den `requires` der Karte |
+| Vorbild, Schwerpunkt | Didaktik des Issues: Becherglas mit Teilchen-Lupe, virtuelle Titration |
+| Hürden | `regeln.md` §3, Literatur oben |
+| Inhalt, Umfang | alles aus Quellen von uns; alle 4 Bausteine in Fassung 1 (`regeln.md` §1) |
+| Aussehen | vom Archetyp fest |
+| Begriffe | `regeln.md` §2 Schreibweisen |
+| Finden | Lösen von Salzen, Konzentration mol/L, Neutralisation, Titration (guess) |
 
 ## Explore
 
@@ -243,11 +335,50 @@ Masse selbst (#421). Keine Klassenstufe in Texten, Titel, README, Katalog.
 
 ### Content method
 
-Entwurf, Einzelheiten in „Notes“ (Seitenschnitt, Bilder, Übungen). Noch offen: Skizzen in `.vibe/sketches/`, eine
-Engagement-Zeile je Seite.
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Lernende sehen in jedem Kapitel zuerst den Versuch (C-02), dann die Teilchen, dann die Formel. Jedes Bild trägt die
+Marke Stoff, Teilchen oder Formel. Geübt wird nur mit Blöcken; die Komponenten zeigen. Skizzen: `.vibe/sketches/`
+(`titration.svg`, `aufloesen.svg`, `konzentration.svg`, `loesung-herstellen.svg`, `seiten.svg`).
+
+Bilder und was Lernende damit tun:
+- `TitrationAnzeige`: Du gibst Lauge zu, erst in Schritten von 2 mL, nahe am Ziel tropfenweise. Du beobachtest Farbe
+  und Teilchenzahlen und merkst: Bei jeder Kugel Lauge verschwindet ein H₃O⁺, Na⁺ und Cl⁻ bleiben. Am Umschlag liest
+  du das Volumen ab und rechnest danach die Konzentration.
+- `AufloesenAnzeige`: Du gehst 4 Schritte durch und vergleichst, welche Seite des Wasser-Moleküls zu welchem Ion
+  zeigt. Die Zahl der Ionen bleibt gleich: Nichts verschwindet.
+- `KonzentrationAnzeige`: Du änderst n und V einzeln und sagst voraus, ob die Farbe dunkler wird.
+- Messkolben-Zeichnung: Die vier Schritte sind die Vorlage für die Reihenfolge-Übung mit anderen Werten.
+- C-01, C-02, C-05, C-06: nur Platz, bis sie kopiert sind.
+
+Muster je Baustein (Kompetenzart, was fest ist, was wechselt, Beispiel, Daten):
+- Lösen: „Ion und Wasser zuordnen“ (erklären/zuordnen). Fest: Ion ↔ Seite des Moleküls; wechselt: Salz (KCl, MgCl₂,
+  CaCl₂). Beispiel: „Zu K⁺ zeigt …“. Daten: `src/data/salze.yaml`.
+- Konzentration: „Rechnen mit Fehlerdiagnose“. Fest: c = n / V, m = c · V · M, Rundung auf 2 Stellen; wechselt: Salz,
+  n, V, c. Meldungen: mL nicht umgerechnet, mal statt geteilt, n mit m verwechselt. Daten: `salze.yaml`.
+- Säure-Base: „Wer gibt, wer nimmt“. Fest: vor/nach der Übergabe; wechselt: Paar (HCl/H₂O, H₃O⁺/OH⁻, H₂O/NH₃).
+- Neutralisation: „Gleichung bauen“. Fest: Säure + Lauge → Salz + Wasser; wechselt: Säure, Lauge, Koeffizient.
+  Daten: `src/data/reaktionen.yaml`.
+- Titration: „Auswerten“. Fest: n(Säure) = n(Lauge) · Faktor; wechselt: Volumina, c, ein- oder zweiprotonig; `naiv`
+  rechnet mit dem Volumenverhältnis und immer 1 : 1.
+
+Je Seite (Einstieg · Wechsel · Belohnung · Anliegen):
+- `salze/das-brauchst-du`: „Was liegt im Salzkristall?“ · lesen, prüfen · bereit fürs Lösen · Lösung ansetzen.
+- `salze/aufloesen`: „Wo ist das Salz hin?“ · Versuch, Bild, zuordnen · du erklärst es mit Ionen · Was schwimmt in
+  unserer Lösung?
+- `salze/konzentration`: „Welche blaue Lösung enthält mehr in jedem Liter?“ · regeln, rechnen, zuordnen · du liest
+  Farbe und Zahl · Wie stark soll unsere Lösung sein?
+- `salze/loesung-herstellen`: „Wie viel wiegst du ab?“ · Zeichnung, rechnen, ordnen · deine Ansetz-Anleitung;
+  Rückblick · Die Lösung steht im Regal.
+- `saeure-base/das-brauchst-du`: „Welches Ion macht eine Lösung sauer?“ · wie oben · bereit · unbekannte Säure.
+- `saeure-base/protonen`: „Wer gibt etwas ab?“ · Versuch, Übergabe, zuordnen · du erkennst Geber und Nehmer · Was
+  passiert, wenn Lauge dazukommt?
+- `saeure-base/neutralisation`: „Was bleibt nach dem Eindampfen?“ · Versuch, Gleichung, Übung · du schreibst die
+  Gleichung · Wie viel Lauge braucht unsere Säure?
+- `saeure-base/titration`: „Wann genau hörst du auf?“ · zugeben, ablesen, rechnen · du bestimmst die Konzentration;
+  Rückblick · Anliegen gelöst.
+
+Was die App nicht kann: kein echtes Experimentieren, kein freies Schreiben von Gleichungen oder Erklärungen (nur
+Auswahl, Zuordnen, Zahlen); Teilchenbilder sind Modelle ohne Maßstab; die vielen Wasser-Moleküle fehlen in der
+Titration; vier Bilder bleiben leer, bis die fremden Komponenten da sind.
 
 ## Code
 
@@ -267,12 +398,20 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Pattern page `saeure-base/titration` with `TitrationAnzeige` (component, logic, test, nojs), app.yaml, chapter saeure-base and 4 exercises: shows burette, indicator colour, particle counts, slots C-01 and C-05 (sketch titration.svg).
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Chapter salze: page `salze/aufloesen` with `AufloesenAnzeige` and 4 exercises: shows how water pulls ions out of the crystal, slots C-02 and C-01.
+- [ ] Page `salze/konzentration` with `KonzentrationAnzeige` and 4 exercises: shows colour and c = n / V for sliders n and V.
+- [ ] Page `salze/loesung-herstellen` with the volumetric flask drawing and 4 exercises: shows making and diluting a solution; chapter look back.
+- [ ] Page `saeure-base/protonen` with 4 exercises: shows proton donor and acceptor, slots C-02, C-06 and C-01.
+- [ ] Page `saeure-base/neutralisation` with 4 exercises: shows the equation and the dissolved salt, slots C-02 and C-05.
+- [ ] Both recap pages `das-brauchst-du` with at most 2 exercises each: repeats the prerequisites of each chapter.
+- [ ] Test `tests/naiv.test.ts` over 67 seeds for all generators: shows that the naive solver fails in at least 70 %.
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
