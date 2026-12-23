@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Konzentration", en: "Concentration" }
+competencies: [konzentration-von-loesungen]
+blocks:
+  - type: section
+    id: uebung
+    title: { de: "Aufgaben", en: "Exercises" }
+    blocks:
+      - type: generated
+        id: platzhalter
+        given:
+          s: { pick: 1, from: { data: salze } }
+          n: { oneOf: [0.02, 0.04, 0.06] }
+          V: { oneOf: [0.2, 0.4] }
+        task:
+          text:
+            de: "{{s.name}}: {{n}} mol in {{V}} L Lösung. Wie groß ist die Konzentration in mol/L?"
+            en: "{{s.name}}: {{n}} mol in {{V}} L of solution. What is the concentration in mol/L?"
+        answer: { value: "n / V", compare: { number: { decimals: 2 } } }

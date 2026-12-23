@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: chemie-loesungen, first version
@@ -45,6 +45,7 @@ Säure-Base-Reaktion und Neutralisation als Protonenübergang (lernapps/apps#426
   `TitrationAnzeige` selbst (guess).
 - Hydrathülle: im Bild 4 Wasser-Moleküle je Ion, der Text nennt keine feste Zahl, weil die Quellen 4 bis 6 nennen (guess).
 - Keine erfundenen Figuren; je Kapitel ein Anliegen: eine Lösung ansetzen; eine unbekannte Säure bestimmen (guess).
+- Kein `scope`: Die App hat weder `open-task` noch Material eines Creators (`structure.md`, „`scope`“).
 
 ## Notes
 
@@ -180,10 +181,10 @@ Jedes Bild trägt die Ebenen-Marke Stoff, Teilchen oder Formel. Jedes Kapitel be
 
 Auf der Seite bleibt die Stelle leer (kein Ersatzbild); hier abhaken, wenn kopiert. `konzepte/komponenten/` ist noch leer.
 
-- [ ] C-01 `TeilchenAnzeige` (#418) mit Modell `ion` (#420): `aufloesen`, `protonen`, `neutralisation`
-- [ ] C-02 `VersuchAnzeige` (#418): `aufloesen`, `protonen`, `neutralisation`
-- [ ] C-05 `PhSkalaAnzeige` (#424): `neutralisation`, `titration`
-- [ ] C-06 `UebergabeAnzeige` (#425): `protonen`
+- [x] C-01 `TeilchenAnzeige` kopiert, Modell `ion` (#420) fehlt: Stellen in `aufloesen`, `protonen`, `neutralisation` bleiben leer
+- [ ] C-02 `VersuchAnzeige` (#418): Commit am Format-Check gesperrt, siehe `.vibe/komponenten-stand.md`
+- [x] C-05 `PhSkalaAnzeige` (#424): `neutralisation`, `titration`
+- [x] C-06 `UebergabeAnzeige` (#425): `protonen`
 
 ### Übungen
 
@@ -450,10 +451,10 @@ Titration; vier Bilder bleiben leer, bis die fremden Komponenten da sind.
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Pattern page `saeure-base/titration` with `TitrationAnzeige` (component, logic, test, nojs), app.yaml, chapter saeure-base and 4 exercises: shows burette, indicator colour, particle counts, slots C-01 and C-05 (sketch titration.svg).
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

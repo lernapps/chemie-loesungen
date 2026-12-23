@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-Stand: geplant, noch keine Seite gebaut (`src/` hält den Platzhalter von `lernapps create`). Beim Bauen ersetzt jede
+Stand: Gerüst steht, jede Seite ist noch ein Platzhalter. Beim Bauen ersetzt jede
 Seite hier „geplant“ durch Datei und Übungs-IDs. Plan mit Recherche und Auflagen: `.vibe/plans/01-chemie-loesungen.md`.
 Vorgaben: `git show origin/vorgaben:konzepte/epic/regeln.md` und `…:konzepte/epic/issues/426.md` (Branch nie mergen).
 
@@ -47,7 +47,25 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
 - Konzentration c in mol/L, molare Masse M in g/mol; nicht „Molarität“. „Wasser-Molekül“ für das Teilchen.
 - Atommassen aus `daten/elemente.yaml` (Branch `vorgaben`), Rundung in der Aufgabe nennen. Zahlenfelder lesen Komma,
   „+6“, „−2“ und eine Einheit.
-- Glossar: Block `definition` beim ersten Vorkommen, jeder Begriff einmal.
+- Glossar: Block `definition`, jeder Begriff genau einmal, nur auf der Seite dieser Tabelle. Andere Seiten erklären den
+  Begriff beim ersten Vorkommen kurz im Text, ohne Block. `/glossar/` entsteht von selbst.
+
+| Seite | Begriffe im Glossar |
+|---|---|
+| `salze/das-brauchst-du` | Ion, Ionengitter, Dipol, Stoffmenge, molare Masse, Salz |
+| `salze/aufloesen` | Lösung, Hydrathülle |
+| `salze/konzentration` | Konzentration |
+| `salze/loesung-herstellen` | Messkolben, Verdünnen |
+| `saeure-base/das-brauchst-du` | Oxonium-Ion, Hydroxid-Ion, saure Lösung, alkalische Lösung, Ausgangsstoffe (Edukte), Produkte |
+| `saeure-base/protonen` | Proton, Säure, Base, Säure-Base-Reaktion, Indikator |
+| `saeure-base/neutralisation` | Neutralisation |
+| `saeure-base/titration` | Titration |
+
+- Gemeinsame Dateien (`app.yaml`, beide `chapter.yaml`, `src/data/salze.yaml`) ändern Seiten-Agenten nicht.
+  `salze.yaml`: `name`, `formel`, `masse`, `kation`, `kationName`, `kationenJeFormel`, `anion`, `anionName`,
+  `anionenJeFormel`. Die Platzhalter in `konzentration` (nutzt `salze`) und `neutralisation` (nutzt `indikatoren`)
+  zeigen die Einbindung: Beide Datendateien müssen benutzt bleiben, sonst scheitert der Build.
+- Fremde Komponenten: Einbindung und Lücken in `.vibe/komponenten-stand.md`.
 
 ## Exercise patterns
 

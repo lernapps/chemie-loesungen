@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Das brauchst du hier", en: "What you need here" }
+recap: [chemie/ionengitter, chemie/partialladungen-und-dipole, chemie/loeslichkeit, chemie/stoffmenge-und-molare-masse]
+blocks:
+  - type: text
+    text:
+      de: "Ionengitter, Partialladungen und Dipole, Löslichkeit in Wasser, Stoffmenge und molare Masse."
+      en: "Ionic lattices, Partial charges and dipoles, Solubility in water, Amount of substance and molar mass."

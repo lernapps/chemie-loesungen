@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Das brauchst du hier", en: "What you need here" }
+recap: [chemie/ionen-in-sauren-und-alkalischen-loesungen, chemie/reaktionsgleichung-aufstellen]
+blocks:
+  - type: text
+    text:
+      de: "Ionen in sauren und alkalischen Lösungen, Reaktionsgleichungen aufstellen."
+      en: "Ions in acidic and alkaline solutions, Balancing chemical equations."

@@ -1,10 +1,9 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: chemie/chemische-reaktion
+title: { de: "Salze, Säuren und Laugen in Wasser", en: "Salts, acids and alkalis in water" }
+intro:
+  de: "Wohin verschwindet Salz im Wasser, und was geschieht, wenn Säure auf Lauge trifft? Du setzt eine Lösung an und bestimmst, wie viel Säure in einer unbekannten Probe steckt."
+  en: "Where does salt go in water, and what happens when an acid meets an alkali? You make up a solution and find out how much acid is in an unknown sample."
+languages: [de, en]
+chapters: [salze, saeure-base]

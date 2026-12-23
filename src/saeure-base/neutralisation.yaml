@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Neutralisation", en: "Neutralisation" }
+competencies: [neutralisation]
+blocks:
+  - type: section
+    id: uebung
+    title: { de: "Aufgaben", en: "Exercises" }
+    blocks:
+      - type: vue-component
+        component: PhSkalaAnzeige
+        props:
+          indikatoren: { data: indikatoren }
+          wert: 7
+          texte:
+            regler: { de: pH-Wert, en: pH value }
+            sauer: { de: sauer, en: acidic }
+            neutral: { de: neutral, en: neutral }
+            alkalisch: { de: alkalisch, en: alkaline }
+            satz: { de: "pH {ph}: Die Lösung ist {bereich}.", en: "pH {ph}: the solution is {bereich}." }
+            ionenNeutral:
+              { de: "Gleich viele Oxonium- und Hydroxid-Ionen.", en: "Equal numbers of oxonium and hydroxide ions." }
+            ionenSauer: { de: "Mehr Oxonium- als Hydroxid-Ionen.", en: "More oxonium than hydroxide ions." }
+            ionenAlkalisch: { de: "Mehr Hydroxid- als Oxonium-Ionen.", en: "More hydroxide than oxonium ions." }
+            stoffe: { de: Stoffe, en: Substances }
+            punkt: { de: "pH {von}", en: "pH {von}" }
+            spanne: { de: "pH {von} bis {bis}", en: "pH {von} to {bis}" }
+            quelle: { de: Quelle, en: Source }
+            dezimal: { de: ",", en: "." }
+        nojs:
+          de: "Bild: pH-Skala von 0 bis 14. Universalindikator ist bei pH 7 grün, darunter gelb bis rot, darüber blau bis violett."
+          en: "Picture: pH scale from 0 to 14. Universal indicator is green at pH 7, yellow to red below, blue to violet above."
+      - type: true-false
+        id: platzhalter
+        text: { de: "Diese Seite ist noch in Arbeit.", en: "This page is still being written." }
+        answer: true
+        explanation: { de: "Platzhalter.", en: "Placeholder." }

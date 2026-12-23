@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Ein Salz löst sich", en: "A salt dissolves" }
+competencies: [salze-loesen]
+blocks:
+  - type: section
+    id: uebung
+    title: { de: "Aufgaben", en: "Exercises" }
+    blocks:
+      - type: true-false
+        id: platzhalter
+        text: { de: "Diese Seite ist noch in Arbeit.", en: "This page is still being written." }
+        answer: true
+        explanation: { de: "Platzhalter.", en: "Placeholder." }
