@@ -1,19 +1,230 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "Konzentration", en: "Concentration" }
+description:
+  de: "Wie stark ist eine Lösung? Du berechnest die Konzentration aus Stoffmenge und Volumen."
+  en: "How strong is a solution? You calculate the concentration from amount of substance and volume."
 competencies: [konzentration-von-loesungen]
 blocks:
+  - type: text
+    text:
+      de: |
+        **Wie stark soll unsere Lösung sein?** „Ein bisschen Salz in Wasser“ reicht nicht, wenn jemand anderes genau
+        dieselbe Lösung herstellen soll. Dafür brauchst du eine Zahl.
+      en: |
+        **How strong should our solution be?** “A bit of salt in water” is not enough if someone else is to make
+        exactly the same solution. For that you need a number.
+  - type: section
+    id: vergleichen
+    title: { de: "Welches Glas?", en: "Which glass?" }
+    blocks:
+      - type: single-choice
+        id: welches-glas
+        text:
+          de: "Glas A: 0,12 mol Kochsalz in 600 mL Lösung. Glas B: 0,03 mol Kochsalz in 50 mL Lösung. Welches Glas enthält in jedem Liter mehr Kochsalz? (mol zählt die Stoffmenge, also wie viele Teilchen da sind.)"
+          en: "Glass A: 0.12 mol of table salt in 600 mL of solution. Glass B: 0.03 mol of table salt in 50 mL of solution. Which glass holds more table salt in each litre? (mol counts the amount of substance, that is, how many particles there are.)"
+        options:
+          - text: { de: "Glas A, denn darin ist mehr Kochsalz.", en: "Glass A, because it holds more table salt." }
+            correct: false
+            info:
+              de: "A hat insgesamt mehr. Gefragt ist aber, wie viel auf jeden Liter kommt: Das Volumen zählt mit."
+              en: "A holds more in total. But the question is how much there is per litre: the volume counts too."
+          - text:
+              {
+                de: "Glas B, denn auf sein kleines Volumen kommt viel Kochsalz.",
+                en: "Glass B, because there is a lot of table salt for its small volume.",
+              }
+            correct: true
+            info: { de: "Du hast die Stoffmenge auf das Volumen bezogen.", en: "You related the amount to the volume." }
+          - text:
+              {
+                de: "Beide gleich viel, denn es ist derselbe Stoff.",
+                en: "Both the same, because it is the same substance.",
+              }
+            correct: false
+            info:
+              de: "Derselbe Stoff kann viel oder wenig Wasser um sich haben. Rechne beide auf 1 L hoch."
+              en: "The same substance can have much or little water around it. Scale both up to 1 L."
+        explanation:
+          de: "Entscheidend ist nicht die Menge im ganzen Glas, sondern die Menge in jedem Liter. Sie hängt von Stoffmenge und Volumen ab."
+          en: "What matters is not the amount in the whole glass but the amount in each litre. It depends on amount and volume."
+        hint:
+          de: "Wie viel Kochsalz wäre es, wenn jedes Glas genau 1 L Lösung derselben Art enthielte?"
+          en: "How much table salt would there be if each glass held exactly 1 L of the same solution?"
+  - type: definition
+    term: { de: "Konzentration", en: "Concentration" }
+    explanation:
+      de: "Die Konzentration $c$ (genauer: Stoffmengenkonzentration) sagt, welche Stoffmenge $n$ in jedem Liter Lösung steckt: $c = \\frac{n}{V}$. $V$ ist das Volumen der ganzen Lösung. Die Einheit ist mol/L."
+      en: "The concentration $c$ (more exactly: amount concentration) tells you which amount of substance $n$ is in each litre of solution: $c = \\frac{n}{V}$. $V$ is the volume of the whole solution. The unit is mol/L."
+  - type: section
+    id: versuch
+    title: { de: "Stelle n und V ein", en: "Set n and V" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Kochsalzlösung sieht immer farblos aus. Kupfersulfat-Lösung ist blau, deshalb siehst du hier am Regler,
+            wie stark sie ist. Ändere erst nur $n$, dann nur $V$. Sage vorher: Wird das Blau dunkler oder heller?
+            Finde danach zwei verschiedene Einstellungen mit derselben Farbe. Was haben sie gemeinsam?
+          en: |
+            Table salt solution always looks colourless. Copper sulfate solution is blue, so on these sliders you can
+            see how strong it is. First change only $n$, then only $V$. Predict first: will the blue get darker or
+            paler? Then find two different settings with the same colour. What do they have in common?
+      - type: vue-component
+        component: KonzentrationAnzeige
+        props:
+          texte:
+            stoff: { de: Stoff, en: Substance }
+            formel: { de: Formel, en: Formula }
+            loesung: { de: "Kupfersulfat-Lösung", en: "Copper sulfate solution" }
+            n: { de: "Stoffmenge n", en: "Amount of substance n" }
+            v: { de: "Volumen V der Lösung", en: "Volume V of the solution" }
+            farbe: { de: "Die Lösung ist {farbe}.", en: "The solution is {farbe}." }
+            hell: { de: hellblau, en: pale blue }
+            mittel: { de: mittelblau, en: medium blue }
+            dunkel: { de: dunkelblau, en: dark blue }
+            ghs05: { de: "Gefahrenzeichen Ätzwirkung (GHS05)", en: "Hazard pictogram corrosion (GHS05)" }
+            ghs09: { de: "Gefahrenzeichen Umwelt (GHS09)", en: "Hazard pictogram environment (GHS09)" }
+            hinweis: { de: "Nicht zu Hause, nicht in den Abfluss.", en: "Not at home, not down the drain." }
+            gefahr:
+              de: "Kupfersulfat-Lösung schadet Wasserlebewesen. Stärkere Lösungen an diesem Regler können die Augen schwer schädigen, dünne reizen sie."
+              en: "Copper sulfate solution harms aquatic life. The stronger solutions on these sliders can seriously damage your eyes, thin ones irritate them."
+            quelle:
+              de: "Quelle der Einstufung: Verordnung (EU) 2016/1179"
+              en: "Source of the classification: Regulation (EU) 2016/1179"
+            dezimal: { de: ",", en: "." }
+        nojs:
+          de: "Bild: Becherglas mit blauer Kupfersulfat-Lösung, zwei Regler für Stoffmenge und Volumen. Bei 0,04 mol in 200 mL ist c = n / V = 0,20 mol/L. Mehr Stoff bei gleichem Volumen macht die Lösung dunkler, mehr Volumen bei gleichem Stoff macht sie heller. Gefahrenzeichen GHS05 (Ätzwirkung) und GHS09 (Umwelt): nicht zu Hause, nicht in den Abfluss."
+          en: "Picture: a beaker of blue copper sulfate solution and two sliders for amount of substance and volume. With 0.04 mol in 200 mL, c = n / V = 0.20 mol/L. More substance in the same volume makes the solution darker, more volume with the same substance makes it paler. Hazard pictograms GHS05 (corrosion) and GHS09 (environment): not at home, not down the drain."
+  - type: section
+    id: rechnen
+    title: { de: "Rechne c aus", en: "Calculate c" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Das Volumen muss in Liter stehen, weil die Einheit mol **pro Liter** ist: 1000 mL sind 1 L.
+            Stellst du die Formel um, bekommst du die Stoffmenge: $n = c \cdot V$.
+          en: |
+            The volume has to be in litres, because the unit is mol **per litre**: 1000 mL are 1 L.
+            Rearrange the formula and you get the amount of substance: $n = c \cdot V$.
+      - type: example
+        title: { de: "Beispiel", en: "Example" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                In 750 mL Lösung sind 0,15 mol Kaliumchlorid gelöst.
+
+                $V = 750\ \text{mL} = 0{,}750\ \text{L}$
+
+                $c = \frac{n}{V} = \frac{0{,}15\ \text{mol}}{0{,}750\ \text{L}} = 0{,}20\ \text{mol/L}$
+              en: |
+                750 mL of solution contain 0.15 mol of dissolved potassium chloride.
+
+                $V = 750\ \text{mL} = 0.750\ \text{L}$
+
+                $c = \frac{n}{V} = \frac{0.15\ \text{mol}}{0.750\ \text{L}} = 0.20\ \text{mol/L}$
   - type: section
     id: uebung
     title: { de: "Aufgaben", en: "Exercises" }
     blocks:
+      - type: true-false
+        id: abgiessen
+        text:
+          de: "Du gießt die Hälfte einer Kochsalzlösung in ein zweites Glas. Im zweiten Glas ist die Konzentration nur halb so groß wie vorher."
+          en: "You pour half of a table salt solution into a second glass. In the second glass the concentration is only half as large as before."
+        answer: false
+        explanation:
+          de: "Mit der Lösung wandert auch das Salz mit: Stoffmenge und Volumen halbieren sich beide. Ihr Verhältnis bleibt gleich."
+          en: "The salt moves along with the solution: amount and volume are both halved. Their ratio stays the same."
+        hint: { de: "Was passiert mit n, was mit V?", en: "What happens to n, and what to V?" }
+      - type: matching
+        id: aenderung-wirkung
+        text:
+          de: "Was geschieht jeweils mit der Konzentration?"
+          en: "What happens to the concentration in each case?"
+        pairs:
+          - left: { de: "Wasser dazu: V doppelt", en: "add water: V doubles" }
+            right: { de: "c halb so groß", en: "c half as large" }
+          - left: { de: "n doppelt, V gleich", en: "n doubles, V same" }
+            right: { de: "c doppelt so groß", en: "c twice as large" }
+          - left: { de: "n und V doppelt", en: "n and V double" }
+            right: { de: "c bleibt gleich", en: "c stays the same" }
+          - left: { de: "n doppelt, V halb", en: "n doubles, V halves" }
+            right: { de: "c viermal so groß", en: "c four times as large" }
+        explanation:
+          de: "In $c = \\frac{n}{V}$ steht $n$ oben und $V$ unten. Mehr Stoff erhöht c, mehr Lösung senkt c."
+          en: "In $c = \\frac{n}{V}$, $n$ is on top and $V$ below. More substance raises c, more solution lowers it."
+        hint:
+          {
+            de: "Setze für n und V kleine Zahlen ein und vergleiche.",
+            en: "Put small numbers in for n and V and compare.",
+          }
       - type: generated
-        id: platzhalter
+        id: konzentration-berechnen
         given:
           s: { pick: 1, from: { data: salze } }
-          n: { oneOf: [0.02, 0.04, 0.06] }
-          V: { oneOf: [0.2, 0.4] }
+          n: { oneOf: [0.02, 0.03, 0.04, 0.05, 0.06, 0.08, 0.12, 0.15] }
+          V: { oneOf: [50, 100, 150, 200, 250, 300, 400, 500] }
+        where: ["decimals(n * 1000 / V) <= 2", "n * 1000 != V", "n * 1000 / V <= 2"]
         task:
           text:
-            de: "{{s.name}}: {{n}} mol in {{V}} L Lösung. Wie groß ist die Konzentration in mol/L?"
-            en: "{{s.name}}: {{n}} mol in {{V}} L of solution. What is the concentration in mol/L?"
-        answer: { value: "n / V", compare: { number: { decimals: 2 } } }
+            de: "Du löst {{n}} mol {{s.name}} ({{s.formel}}) und erhältst {{V}} mL Lösung. Wie groß ist die Konzentration? Gib zwei Nachkommastellen an."
+            en: "You dissolve {{n}} mol of {{s.name}} ({{s.formel}}) and get {{V}} mL of solution. What is the concentration? Give two decimal places."
+        answer:
+          value: "n * 1000 / V"
+          compare: { number: { decimals: 2, tolerance: 0.001, unit: { de: "mol/L", en: "mol/L" } } }
+        mistakes:
+          - value: "n / V"
+            message:
+              de: "Du hast mit mL gerechnet. Die Einheit mol/L verlangt das Volumen in Liter."
+              en: "You calculated with mL. The unit mol/L needs the volume in litres."
+          - value: "V / (1000 * n)"
+            message:
+              de: "Du hast Volumen durch Stoffmenge geteilt. c sagt, wie viel Stoff auf jeden Liter kommt."
+              en: "You divided volume by amount. c tells you how much substance there is per litre."
+        hint: { de: "Rechne zuerst das Volumen in Liter um.", en: "First convert the volume to litres." }
+        steps:
+          - de: "Rechne {{V}} mL in Liter um: durch 1000 teilen."
+            en: "Convert {{V}} mL to litres: divide by 1000."
+          - de: "$c = \\frac{n}{V}$: {{n}} mol durch dieses Volumen ergibt {{answer}} mol/L."
+            en: "$c = \\frac{n}{V}$: {{n}} mol divided by this volume gives {{answer}} mol/L."
+      - type: generated
+        id: stoffmenge-berechnen
+        given:
+          s: { pick: 1, from: { data: salze } }
+          c: { oneOf: [0.1, 0.2, 0.4, 0.5, 0.8] }
+          V: { oneOf: [50, 100, 200, 250, 300, 400, 500] }
+        task:
+          text:
+            de: "Du brauchst {{V}} mL {{s.name}}-Lösung mit {{c}} mol/L. Welche Stoffmenge {{s.formel}} muss darin gelöst sein? Gib höchstens drei Nachkommastellen an."
+            en: "You need {{V}} mL of {{s.name}} solution with {{c}} mol/L. Which amount of {{s.formel}} has to be dissolved in it? Give at most three decimal places."
+        answer:
+          value: "c * V / 1000"
+          compare: { number: { decimals: 3, tolerance: 0.0001, unit: { de: "mol", en: "mol" } } }
+        mistakes:
+          - value: "c * V"
+            message:
+              de: "Du hast mit mL gerechnet. Rechne das Volumen zuerst in Liter um."
+              en: "You calculated with mL. Convert the volume to litres first."
+          - value: "c * 1000 / V"
+            message:
+              de: "Du hast geteilt. Stelle c = n / V nach n um: Was steht dann zwischen c und V?"
+              en: "You divided. Rearrange c = n / V for n: what stands between c and V then?"
+        hint:
+          {
+            de: "In jedem Liter stecken c mol. Wie viele Liter hast du?",
+            en: "Each litre holds c mol. How many litres do you have?",
+          }
+        steps:
+          - de: "Rechne {{V}} mL in Liter um: durch 1000 teilen."
+            en: "Convert {{V}} mL to litres: divide by 1000."
+          - de: "$n = c \\cdot V$: {{c}} mol/L mal dieses Volumen ergibt {{answer}} mol."
+            en: "$n = c \\cdot V$: {{c}} mol/L times this volume gives {{answer}} mol."
+      - type: note
+        title: { de: "Rückblick", en: "Looking back" }
+        blocks:
+          - type: text
+            text:
+              de: "Jetzt kannst du sagen, wie stark eine Lösung sein soll: Du nennst die Stoffmenge je Liter. Als Nächstes stellst du so eine Lösung selbst her."
+              en: "Now you can say how strong a solution should be: you name the amount of substance per litre. Next you make such a solution yourself."

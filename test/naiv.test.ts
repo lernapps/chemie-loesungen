@@ -10,6 +10,8 @@ import type { Fraction } from "../node_modules/@lernapps/app-templates/runtime/e
 export const naiv: Record<string, (task: Task) => number> = {
   "saeure-konzentration": (task) => (task.values["cl"] as Fraction).toNumber(),
   "schwefelsaeure-volumen": (task) => (task.values["va"] as Fraction).toNumber(),
+  "konzentration-berechnen": (task) => (task.values["n"] as Fraction).toNumber(),
+  "stoffmenge-berechnen": (task) => (task.values["c"] as Fraction).toNumber(),
 };
 
 type Block = { type: string; id?: string; blocks?: readonly Block[] };
