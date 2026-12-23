@@ -1,0 +1,31 @@
+# Block für src/salze/aufloesen.yaml (in `blocks`, z. B. in einem `section`-Block vor `uebung`).
+- type: vue-component
+  component: AufloesenAnzeige
+  props:
+    texte:
+      ebene: { de: Teilchen, en: Particles }
+      schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+      zurueck: { de: Zurück, en: Back }
+      weiter: { de: Nächster Schritt, en: Next step }
+      bild:
+        de: "Teilchenbild: Natrium-Ionen, Chlorid-Ionen und Wasser-Moleküle. Was geschieht, steht im Satz darunter."
+        en: "Particle picture: sodium ions, chloride ions and water molecules. The sentence below says what happens."
+      zaehlung: { de: "Im Bild: {na} Na⁺ und {cl} Cl⁻", en: "In the picture: {na} Na⁺ and {cl} Cl⁻" }
+      wasser:
+        de: "Wasser-Molekül: großes O (rot, δ−), zwei kleine H (weiß, δ+)."
+        en: "Water molecule: large O (red, δ−), two small H (white, δ+)."
+      modell:
+        de: "Das Bild ist ein Modell: In Wirklichkeit sind es viel mehr Wasser-Moleküle, und alles ist räumlich."
+        en: "The picture is a model: in reality there are far more water molecules, and everything is three-dimensional."
+    saetze:
+      - de: "Der Kristall liegt im Wasser. In seinem Gitter wechseln sich Natrium-Ionen (Na⁺) und Chlorid-Ionen (Cl⁻) ab."
+        en: "The crystal is in water. In its lattice, sodium ions (Na⁺) and chloride ions (Cl⁻) alternate."
+      - de: "Wasser-Moleküle am Kristall drehen sich, weil sich entgegengesetzte Ladungen anziehen: Das O zeigt zum Na⁺, ein H zum Cl⁻."
+        en: "Water molecules at the crystal turn, because opposite charges attract: the O points to Na⁺, an H points to Cl⁻."
+      - de: "Ionen an den Ecken gehen zuerst, weil sie die wenigsten Nachbarn haben. Wasser-Moleküle ziehen sie heraus und umhüllen sie."
+        en: "Ions at the corners leave first, because they have the fewest neighbours. Water molecules pull them out and surround them."
+      - de: "Der Kristall ist gelöst. Jedes Ion bewegt sich einzeln in einer Hülle aus Wasser-Molekülen. Kein Ion ist verschwunden."
+        en: "The crystal has dissolved. Each ion moves on its own in a shell of water molecules. No ion has disappeared."
+  nojs:
+    de: "Bild in 4 Schritten: Ein Kristall aus Na⁺ und Cl⁻ liegt im Wasser. Wasser-Moleküle drehen ihr O zum Na⁺ und ein H zum Cl⁻, lösen zuerst die Ionen an den Ecken heraus und umhüllen am Ende jedes Ion einzeln. Kein Ion verschwindet."
+    en: "Picture in 4 steps: a crystal of Na⁺ and Cl⁻ is in water. Water molecules turn their O to Na⁺ and an H to Cl⁻, pull out the ions at the corners first and in the end surround each ion on its own. No ion disappears."
