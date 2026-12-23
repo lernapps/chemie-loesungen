@@ -1,12 +1,12 @@
-// Chemistry of TitrationAnzeige, without Vue: 10,00 mL hydrochloric acid (0,12 mol/L) are titrated with sodium
+// Chemistry of TitrationAnzeige, without Vue: 10,00 mL hydrochloric acid (0,124 mol/L) are titrated with sodium
 // hydroxide solution (0,10 mol/L), indicator bromothymol blue. Amounts are whole µmol, volumes whole 0,01 mL, so
 // that one hundredth of a millilitre of lye is exactly one µmol and nothing is lost in floating point.
-// Safety data: skin, eyes and airways are below the limits of Regulation (EC) 1272/2008, Annex VI (HCl about 0,44 %:
-// index 017-002-01-X; NaOH about 0,40 %: index 011-002-00-6). Open: H290 (corrosive to metals) for HCl 0,12 mol/L. The
+// Safety data: skin, eyes and airways are below the limits of Regulation (EC) 1272/2008, Annex VI (HCl about 0,45 %:
+// index 017-002-01-X; NaOH about 0,40 %: index 011-002-00-6). Open: H290 (corrosive to metals) for HCl 0,124 mol/L. The
 // component claims no classification.
 
-/** Acid in the beaker: 10,00 mL · 0,12 mol/L. */
-export const SAEURE = 1200;
+/** Acid in the beaker: 10,00 mL · 0,124 mol/L. */
+export const SAEURE = 1240;
 export const PROBE = 1000;
 /** One ball in the magnifier stands for 0,2 mmol. */
 export const KUGEL = 200;

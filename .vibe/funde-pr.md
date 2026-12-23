@@ -20,3 +20,13 @@
 - Umschlagbereich Bromthymolblau (6,0 bis 7,6) und Indikator-Farbwörter nicht neu belegt.
 - Eindampfen von Calciumchlorid-Lösung: „CaCl₂ bleibt zurück“ ist eine Vereinfachung (wasserhaltiges Salz).
 - Lizenzseiten der Piktogramme auf Wikimedia Commons nicht selbst geöffnet.
+
+## Prüfung als Kind (2026-12-23): an Vorlage und kopierten Komponenten
+
+- `ordering`: nach falschem und dann richtigem Prüfen bleibt an einem Eintrag × und „(am falschen Platz)“, obwohl
+  „Richtig!“ erscheint.
+- `number`: „Gib zwei Nachkommastellen an“, die Lösung zeigt „0,1 mol/L“ bzw. „0,4 mol“.
+- `number`/`generated`: fast richtige oder falsch gerundete Eingaben bekommen nur den allgemeinen Verweis.
+- C-01 `TeilchenAnzeige`: Die Ladung ist ein Kreis in Atomgröße (OH⁻ wirkt wie drei Teilchen, Legende zeigt zwei);
+  Hydrat-Wasser klebt ohne Abstand an den Ionen. In der App nur im Begleittext erklärt.
+- C-05 `PhSkalaAnzeige`: keine Ebenenmarke (Stoff/Teilchen). In der App nur im Begleittext genannt.

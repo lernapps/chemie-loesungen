@@ -45,8 +45,9 @@ blocks:
       de: |
         **Stoffmenge und molare Masse.** Teilchen sind zu klein zum Abzählen. Die **Stoffmenge** $n$ zählt sie in großen
         Paketen: 1 mol sind $6{,}02 \cdot 10^{23}$ Teilchen. Die **molare Masse** $M$ ist die Masse von 1 mol in g/mol.
-        Du addierst dafür die Atommassen aus der Formel. Für Wasser H₂O: $M = 2 \cdot 1{,}008 + 16{,}00 \approx
-        18{,}02\ \text{g/mol}$. Die Masse ist dann $m = n \cdot M$, also wiegen 0,50 mol Wasser etwa 9,01 g.
+        Du addierst dafür die Atommassen aus der Formel. Für Wasser H₂O:
+        $M = 2 \cdot 1{,}008 + 16{,}00 \approx 18{,}02\ \text{g/mol}$.
+        Die Masse ist dann $m = n \cdot M$, also wiegen 0,50 mol Wasser etwa 9,01 g.
       en: |
         **Amount of substance and molar mass.** Particles are too small to count one by one. The **amount of substance**
         $n$ counts them in large packs: 1 mol is $6.02 \cdot 10^{23}$ particles. The **molar mass** $M$ is the mass of

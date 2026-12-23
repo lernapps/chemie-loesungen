@@ -79,17 +79,32 @@ blocks:
       - type: text
         text:
           de: |
-            Die geladenen Teilchen heißen **Ionen**. Schon im festen Kochsalz sitzen sie, abwechselnd im **Ionengitter**
-            geordnet: Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻.
+            Die geladenen Teilchen sind **Ionen**: Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Schon im festen Kochsalz
+            sitzen sie abwechselnd im **Ionengitter**.
 
             Ein Wasser-Molekül ist ein **Dipol**: Die Seite mit dem O ist ein wenig negativ (δ−), die beiden H sind ein
             wenig positiv (δ+). Gehe die vier Schritte durch. Welche Seite zeigt zu welchem Ion?
           en: |
-            The charged particles are called **ions**. They are already in solid table salt, arranged in turns in an
-            **ionic lattice**: sodium ions Na⁺ and chloride ions Cl⁻.
+            The charged particles are **ions**: sodium ions Na⁺ and chloride ions Cl⁻. They already sit in turns in
+            an **ionic lattice** in solid table salt.
 
             A water molecule is a **dipole**: the side with the O is slightly negative (δ−), the two H are slightly
             positive (δ+). Go through the four steps. Which side points to which ion?
+      - type: definition
+        term: { de: "Ion", en: "Ion" }
+        explanation:
+          de: "Ein Ion ist ein elektrisch geladenes Teilchen, positiv oder negativ."
+          en: "An ion is an electrically charged particle, positive or negative."
+      - type: definition
+        term: { de: "Ionengitter", en: "Ionic lattice" }
+        explanation:
+          de: "In einem Ionengitter sitzen positive und negative Ionen abwechselnd an festen Plätzen."
+          en: "In an ionic lattice, positive and negative ions sit in turns in fixed places."
+      - type: definition
+        term: { de: "Dipol", en: "Dipole" }
+        explanation:
+          de: "Ein Dipol ist ein Molekül mit einer etwas negativen und einer etwas positiven Seite."
+          en: "A dipole is a molecule with a slightly negative and a slightly positive side."
       - type: vue-component
         component: AufloesenAnzeige
         props:
@@ -206,23 +221,23 @@ blocks:
       - type: matching
         id: ion-wasser
         text:
-          de: "Jetzt Kaliumbromid KBr, ein anderes Salz aus K⁺ und Br⁻. Was passt zusammen?"
-          en: "Now potassium bromide KBr, another salt made of K⁺ and Br⁻. What goes together?"
+          de: "Vier Teilchenbilder zeigen je ein Ion aus Li₂S oder MgF₂ in seiner Hydrathülle. Welches Ion ist es?"
+          en: "Four particle pictures each show one ion from Li₂S or MgF₂ in its hydration shell. Which ion is it?"
         pairs:
-          - left: { de: "K⁺ in der Lösung", en: "K⁺ in the solution" }
-            right: { de: "O zeigt zum Ion", en: "O points to the ion" }
-          - left: { de: "Br⁻ in der Lösung", en: "Br⁻ in the solution" }
-            right: { de: "ein H zeigt zum Ion", en: "an H points to the ion" }
-          - left: { de: "festes KBr", en: "solid KBr" }
-            right: { de: "Ionen an festen Plätzen", en: "ions in fixed places" }
-          - left: { de: "gelöstes KBr", en: "dissolved KBr" }
-            right: { de: "Ionen bewegen sich einzeln", en: "ions move on their own" }
+          - left: { de: "Li₂S: H zeigen nach innen", en: "Li₂S: H point inwards" }
+            right: { de: "S²⁻", en: "S²⁻" }
+          - left: { de: "Li₂S: O zeigen nach innen", en: "Li₂S: O point inwards" }
+            right: { de: "Li⁺", en: "Li⁺" }
+          - left: { de: "MgF₂: H zeigen nach innen", en: "MgF₂: H point inwards" }
+            right: { de: "F⁻", en: "F⁻" }
+          - left: { de: "MgF₂: O zeigen nach innen", en: "MgF₂: O point inwards" }
+            right: { de: "Mg²⁺", en: "Mg²⁺" }
         explanation:
-          de: "Entgegengesetzte Ladungen ziehen sich an. Erst in der Lösung können sich die Ionen bewegen."
-          en: "Opposite charges attract. Only in the solution can the ions move."
+          de: "Die etwas positiven H zeigen zu negativen Ionen, das etwas negative O zu positiven. Metalle bilden hier die positiven Ionen."
+          en: "The slightly positive H point to negative ions, the slightly negative O to positive ones. Here the metals form the positive ions."
         hint:
-          de: "Überlege für jedes Ion: Welche Teilladung muss zu ihm zeigen?"
-          en: "For each ion, think: which partial charge has to point to it?"
+          de: "Überlege zuerst, welche Ladung das Ion in der Mitte haben muss."
+          en: "First think about which charge the ion in the middle must have."
       - type: multiple-choice
         id: calciumchlorid
         text:
@@ -259,29 +274,37 @@ blocks:
       - type: single-choice
         id: masse
         text:
-          de: "Du löst 3,0 g Kaliumbromid in 50,0 g Wasser. Nichts spritzt heraus, nichts verdampft. Wie viel wiegt die Lösung (ohne Glas)?"
-          en: "You dissolve 3.0 g of potassium bromide in 50.0 g of water. Nothing splashes out, nothing evaporates. What does the solution weigh (without the glass)?"
+          de: "Du löst 3,0 g Kaliumbromid in 50,0 g Wasser. Die Waage zeigt für die Lösung (ohne Glas) 53,0 g. Welche Begründung stimmt?"
+          en: "You dissolve 3.0 g of potassium bromide in 50.0 g of water. The balance shows 53.0 g for the solution (without the glass). Which reason is right?"
         options:
-          - text: { de: "50,0 g", en: "50.0 g" }
+          - text:
+              de: "Das Salz ist zu Wasser geworden, und das wiegt gleich viel."
+              en: "The salt has turned into water, which weighs the same."
             correct: false
             info:
-              de: "Das Salz ist nicht mehr zu sehen. Aber sind seine Ionen weg?"
-              en: "You cannot see the salt any more. But are its ions gone?"
-          - text: { de: "Etwas zwischen 50,0 g und 53,0 g", en: "Something between 50.0 g and 53.0 g" }
-            correct: false
-            info:
-              de: "Auch in einer Hülle aus Wasser behält jedes Ion seine ganze Masse."
-              en: "Even inside a shell of water each ion keeps its whole mass."
-          - text: { de: "53,0 g", en: "53.0 g" }
+              de: "Denk an den Leitfähigkeitsversuch: Welche Teilchen sind noch in der Lösung?"
+              en: "Think of the conductivity experiment: which particles are still in the solution?"
+          - text:
+              de: "Alle Ionen und Wasser-Moleküle sind noch da, nur anders verteilt."
+              en: "All ions and water molecules are still there, just spread differently."
             correct: true
             info:
-              de: "Alle Ionen und alle Wasser-Moleküle sind noch da."
-              en: "All the ions and all the water molecules are still there."
-          - text: { de: "Weniger als 50,0 g", en: "Less than 50.0 g" }
+              de: "Kein Teilchen ist dazugekommen oder verschwunden."
+              en: "No particle has been added or lost."
+          - text:
+              de: "Die Ionen sind verschwunden, aber ihre Masse bleibt im Wasser zurück."
+              en: "The ions have gone, but their mass stays behind in the water."
             correct: false
             info:
-              de: "Beim Lösen wird kein Teilchen verbraucht."
-              en: "No particle is used up in dissolving."
+              de: "Kann es Masse ohne Teilchen geben?"
+              en: "Can there be mass without particles?"
+          - text:
+              de: "Die Ionen stecken jetzt in den Wasser-Molekülen."
+              en: "The ions are now inside the water molecules."
+            correct: false
+            info:
+              de: "Sieh dir im letzten Schritt des Teilchenbilds an, wo die Wasser-Moleküle sind."
+              en: "Look at where the water molecules are in the last step of the particle picture."
         explanation:
           de: "Beim Lösen werden Teilchen nur anders verteilt. Deshalb ändert sich die Gesamtmasse nicht."
           en: "Dissolving only spreads particles out differently. So the total mass does not change."

@@ -19,8 +19,13 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Das ist ein **Indikator**: ein Farbstoff, der sauer (gelb), neutral (grün) und alkalisch (blau) anzeigt. Dazu kommt nach und nach **Natronlauge**. Diesen Versuch machst du nicht zu Hause."
-          en: "The beaker holds hydrochloric acid with a little **bromothymol blue**. This is an **indicator**: a dye that shows acidic (yellow), neutral (green) and alkaline (blue). **Sodium hydroxide solution** is added little by little. Do not do this experiment at home."
+          de: "Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Dieser **Indikator** zeigt sauer (gelb), neutral (grün) und alkalisch (blau) an. Dazu kommt nach und nach **Natronlauge**. Diesen Versuch machst du nicht zu Hause."
+          en: "The beaker holds hydrochloric acid with a little **bromothymol blue**. This **indicator** shows acidic (yellow), neutral (green) and alkaline (blue). **Sodium hydroxide solution** is added little by little. Do not do this experiment at home."
+      - type: definition
+        term: { de: "Indikator", en: "Indicator" }
+        explanation:
+          de: "Ein Indikator ist ein Farbstoff, dessen Farbe zeigt, ob eine Lösung sauer, neutral oder alkalisch ist."
+          en: "An indicator is a dye whose colour shows whether a solution is acidic, neutral or alkaline."
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -111,6 +116,11 @@ blocks:
           de: "Links gibt ein HCl-Molekül ein H⁺ ab, rechts nimmt ein Wasser-Molekül es auf: HCl + H₂O → H₃O⁺ + Cl⁻."
           en: "On the left an HCl molecule gives away an H⁺, on the right a water molecule takes it: HCl + H₂O → H₃O⁺ + Cl⁻."
       - type: definition
+        term: { de: "Oxonium-Ion", en: "Oxonium ion" }
+        explanation:
+          de: "Das Oxonium-Ion H₃O⁺ ist ein Wasser-Molekül mit einem H⁺ mehr. Es macht eine Lösung sauer."
+          en: "The oxonium ion H₃O⁺ is a water molecule with one H⁺ more. It makes a solution acidic."
+      - type: definition
         term: { de: "Proton", en: "Proton" }
         explanation:
           de: "Ein H⁺ ist der Kern eines Wasserstoff-Atoms ohne sein Elektron, also ein **Proton**. Es wandert direkt von einem Teilchen zum anderen. Allein schwimmt es nicht im Wasser."
@@ -137,6 +147,11 @@ blocks:
           en: |
             Sodium hydroxide solution holds sodium ions Na⁺ and **hydroxide ions** OH⁻. When it goes into hydrochloric
             acid, H₃O⁺ and OH⁻ meet. Again a proton moves.
+      - type: definition
+        term: { de: "Hydroxid-Ion", en: "Hydroxide ion" }
+        explanation:
+          de: "Das Hydroxid-Ion OH⁻ ist ein negativ geladenes Teilchen aus einem O und einem H. Es macht eine Lösung alkalisch."
+          en: "The hydroxide ion OH⁻ is a negatively charged particle made of one O and one H. It makes a solution alkaline."
       - type: vue-component
         component: UebergabeAnzeige
         props:
@@ -176,8 +191,8 @@ blocks:
           en: "On the left an oxonium ion (H₃O⁺) gives away a proton, on the right a hydroxide ion (OH⁻) takes it: H₃O⁺ + OH⁻ → 2 H₂O."
       - type: text
         text:
-          de: "Na⁺ und Cl⁻ geben und nehmen nichts. Sie bleiben gelöst. Vergleiche die Teilchen vorher und nachher. Die Wasser-Moleküle, die schon vorher da waren, sind nicht gezeichnet."
-          en: "Na⁺ and Cl⁻ neither give nor take anything. They stay dissolved. Compare the particles before and after. The water molecules that were there already are not drawn."
+          de: "Na⁺ und Cl⁻ geben und nehmen nichts. Sie bleiben gelöst. Vergleiche die Teilchen vorher und nachher. Die Wasser-Moleküle, die schon vorher da waren, sind nicht gezeichnet. Ein kleiner Kreis mit + oder − ist kein Teilchen, er zeigt die Ladung. Wasser-Moleküle, die dicht an Na⁺ und Cl⁻ liegen, bilden deren Hydrathülle: Sie sind nicht mit ihnen verbunden."
+          en: "Na⁺ and Cl⁻ neither give nor take anything. They stay dissolved. Compare the particles before and after. The water molecules that were there already are not drawn. A small circle with + or − is not a particle, it shows the charge. Water molecules close to Na⁺ and Cl⁻ form their hydration shell: they are not bonded to them."
       - type: vue-component
         component: TeilchenAnzeige
         props:
@@ -293,8 +308,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Mit dem Proton geht eine positive Ladung weg.",
-                en: "A positive charge leaves together with the proton.",
+                de: "Vergleiche die Ladungen vorher und nachher: Was nimmt das Proton mit?",
+                en: "Compare the charges before and after: what does the proton take with it?",
               }
           - text: { de: "HSO₄⁻", en: "HSO₄⁻" }
             correct: true

@@ -8,13 +8,14 @@ blocks:
   - type: text
     text:
       de: |
-        **Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Stärkere Salzsäure und Natronlauge sind ätzend.
+        **Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Eine **Lauge** ist eine alkalische Lösung, zum Beispiel Natronlauge.
+        Stärkere Salzsäure und Natronlauge sind ätzend.
         Mischst du sie im richtigen Verhältnis, entsteht eine neutrale Lösung. Doch ist es dann nur
-        noch Wasser? Eine **Lauge** ist eine alkalische Lösung.
+        noch Wasser?
       en: |
-        **What is left when acid and alkali cancel out?** Stronger hydrochloric acid and sodium hydroxide solution
-        are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
-        then just water? Here, an **alkali** means an alkaline solution.
+        **What is left when acid and alkali cancel out?** Here, an **alkali** means an alkaline solution, for example sodium hydroxide solution.
+        Stronger hydrochloric acid and sodium hydroxide solution are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
+        then just water?
   - type: definition
     term: { de: "Neutralisation", en: "Neutralisation" }
     explanation:
@@ -85,8 +86,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Salzsäure enthält H₃O⁺ und Cl⁻, Natronlauge enthält Na⁺ und OH⁻. Schalte zwischen vorher und nachher um und vergleiche: Welche Teilchen sind noch da?"
-          en: "Hydrochloric acid contains H₃O⁺ and Cl⁻, sodium hydroxide solution contains Na⁺ and OH⁻. Switch between before and after and compare: which particles are still there?"
+          de: "Salzsäure enthält H₃O⁺ und Cl⁻, Natronlauge enthält Na⁺ und OH⁻. Schalte zwischen vorher und nachher um und vergleiche: Welche Teilchen sind noch da? Ein kleiner Kreis mit + oder − ist kein Teilchen, er zeigt die Ladung."
+          en: "Hydrochloric acid contains H₃O⁺ and Cl⁻, sodium hydroxide solution contains Na⁺ and OH⁻. Switch between before and after and compare: which particles are still there? A small circle with + or − is not a particle, it shows the charge."
       - type: vue-component
         component: TeilchenAnzeige
         props:
@@ -138,16 +139,21 @@ blocks:
               name: { de: nachher, en: after }
               anordnung: geloest
               satz:
-                de: "Nach dem Mischen: Aus den H₃O⁺ und OH⁻ sind 6 Wasser-Moleküle geworden, die an den Ionen liegen. Na⁺ und Cl⁻ sind unverändert."
-                en: "After mixing: the H₃O⁺ and OH⁻ have become 6 water molecules, which sit next to the ions. Na⁺ and Cl⁻ are unchanged."
+                de: "Nach dem Mischen: Aus den H₃O⁺ und OH⁻ sind 6 Wasser-Moleküle geworden. Sie umgeben die Ionen als Hydrathülle, ohne mit ihnen verbunden zu sein. Na⁺ und Cl⁻ sind unverändert."
+                en: "After mixing: the H₃O⁺ and OH⁻ have become 6 water molecules. They surround the ions as a hydration shell without being bonded to them. Na⁺ and Cl⁻ are unchanged."
               teilchen: [{ art: na, anzahl: 3 }, { art: cl, anzahl: 3 }, { art: wasser, anzahl: 6 }]
         nojs:
           de: "Bild: Vorher sind H₃O⁺, Cl⁻, Na⁺ und OH⁻ gelöst. Nachher sind aus H₃O⁺ und OH⁻ Wasser-Moleküle geworden, Na⁺ und Cl⁻ sind noch da."
           en: "Picture: before, H₃O⁺, Cl⁻, Na⁺ and OH⁻ are dissolved. After, H₃O⁺ and OH⁻ have become water molecules, Na⁺ and Cl⁻ are still there."
       - type: text
         text:
-          de: "Na⁺ und Cl⁻ reagieren nicht, sie bleiben gelöst. Erst beim Eindampfen lagern sie sich zum festen **Salz** zusammen, einem Stoff aus Ionen. Das Salz ist also nie verschwunden."
-          en: "Na⁺ and Cl⁻ do not react, they stay dissolved. Only when you evaporate the water do they join into the solid **salt**, a substance made of ions. So the salt never disappeared."
+          de: "Na⁺ und Cl⁻ reagieren nicht, sie bleiben gelöst. Erst beim Eindampfen lagern sie sich zum festen **Salz** zusammen. Das Salz ist also nie verschwunden."
+          en: "Na⁺ and Cl⁻ do not react, they stay dissolved. Only when you evaporate the water do they join into the solid **salt**. So the salt never disappeared."
+      - type: definition
+        term: { de: "Salz", en: "Salt" }
+        explanation:
+          de: "Ein Salz ist ein Stoff aus positiven und negativen Ionen."
+          en: "A salt is a substance made of positive and negative ions."
   - type: section
     id: gleichung
     title: { de: "Die Reaktionsgleichung", en: "The reaction equation" }
@@ -223,8 +229,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Neutral wird die Lösung nur, wenn genau gleich viele H₃O⁺ und OH⁻ zusammenkommen. Sonst bleibt eine Sorte übrig. Der **pH-Wert** sagt, wie sauer oder alkalisch eine Lösung ist. Schiebe den Regler und beobachte Farbe und Ionen."
-          en: "The solution only turns neutral if exactly equal numbers of H₃O⁺ and OH⁻ meet. Otherwise one kind is left over. The **pH value** says how acidic or alkaline a solution is. Move the slider and watch colour and ions."
+          de: "Neutral wird die Lösung nur, wenn genau gleich viele H₃O⁺ und OH⁻ zusammenkommen. Sonst bleibt eine Sorte übrig. Der **pH-Wert** sagt, wie sauer oder alkalisch eine Lösung ist. Schiebe den Regler und beobachte: die Farbe (Stoff) und das Verhältnis der Ionen (Teilchen)."
+          en: "The solution only turns neutral if exactly equal numbers of H₃O⁺ and OH⁻ meet. Otherwise one kind is left over. The **pH value** says how acidic or alkaline a solution is. Move the slider and watch: the colour (substance) and the ratio of the ions (particles)."
       - type: vue-component
         component: PhSkalaAnzeige
         props:
@@ -253,64 +259,70 @@ blocks:
     id: uebung
     title: { de: "Aufgaben", en: "Exercises" }
     blocks:
-      - type: matching
+      - type: multiple-choice
         id: salz-zuordnen
-        text: { de: "Welches Salz entsteht? Ordne zu.", en: "Which salt forms? Match them." }
-        pairs:
-          - {
-              left: { de: "Salpetersäure + Kaliumhydroxid", en: "nitric acid + potassium hydroxide" },
-              right: { de: "KNO₃", en: "KNO₃" },
-            }
-          - {
-              left: { de: "Schwefelsäure + Natriumhydroxid", en: "sulfuric acid + sodium hydroxide" },
-              right: { de: "Na₂SO₄", en: "Na₂SO₄" },
-            }
-          - {
-              left: { de: "Salzsäure + Calciumhydroxid", en: "hydrochloric acid + calcium hydroxide" },
-              right: { de: "CaCl₂", en: "CaCl₂" },
-            }
-          - {
-              left: { de: "Salpetersäure + Calciumhydroxid", en: "nitric acid + calcium hydroxide" },
-              right: { de: "Ca(NO₃)₂", en: "Ca(NO₃)₂" },
-            }
+        text:
+          de: "Bei welchen Neutralisationen passt die Formel des Salzes?"
+          en: "For which neutralisations is the formula of the salt right?"
+        options:
+          - text: { de: "Salzsäure + Calciumhydroxid: CaCl", en: "hydrochloric acid + calcium hydroxide: CaCl" }
+            correct: false
+            info:
+              de: "Vergleiche die Ladungen von Ca²⁺ und Cl⁻."
+              en: "Compare the charges of Ca²⁺ and Cl⁻."
+          - text: { de: "Schwefelsäure + Natriumhydroxid: Na₂SO₄", en: "sulfuric acid + sodium hydroxide: Na₂SO₄" }
+            correct: true
+            info:
+              de: "Vergleiche die Ladungen von Na⁺ und SO₄²⁻."
+              en: "Compare the charges of Na⁺ and SO₄²⁻."
+          - text: { de: "Salpetersäure + Kaliumhydroxid: K₂NO₃", en: "nitric acid + potassium hydroxide: K₂NO₃" }
+            correct: false
+            info:
+              de: "Vergleiche die Ladungen von K⁺ und NO₃⁻."
+              en: "Compare the charges of K⁺ and NO₃⁻."
+          - text: { de: "Schwefelsäure + Calciumhydroxid: CaSO₄", en: "sulfuric acid + calcium hydroxide: CaSO₄" }
+            correct: true
+            info:
+              de: "Vergleiche die Ladungen von Ca²⁺ und SO₄²⁻."
+              en: "Compare the charges of Ca²⁺ and SO₄²⁻."
         explanation:
           de: "Das positive Ion kommt aus der Lauge, das negative aus der Säure. Die Ladungen heben sich auf."
           en: "The positive ion comes from the alkali, the negative one from the acid. The charges cancel out."
         hint:
           {
-            de: "Lies in der Tabelle nach, welches Ion jede Seite mitbringt.",
-            en: "Look up in the table which ion each side brings.",
+            de: "Die Ladungen im Salz müssen zusammen null ergeben.",
+            en: "The charges in the salt must add up to zero.",
           }
       - type: single-choice
         id: was-reagiert
         text:
-          de: "Du gibst Kalilauge (Kaliumhydroxid-Lösung) zu Salpetersäure. Welche Gleichung zeigt, was wirklich reagiert?"
-          en: "You add potassium hydroxide solution to nitric acid. Which equation shows what really reacts?"
+          de: "Du neutralisierst Calciumhydroxid-Lösung vollständig mit Salpetersäure. Welche Reaktionsgleichung stimmt?"
+          en: "You neutralise calcium hydroxide solution completely with nitric acid. Which reaction equation is right?"
         options:
-          - text: { de: "H₃O⁺ + OH⁻ → 2 H₂O", en: "H₃O⁺ + OH⁻ → 2 H₂O" }
+          - text: { de: "HNO₃ + Ca(OH)₂ → CaNO₃ + 2 H₂O", en: "HNO₃ + Ca(OH)₂ → CaNO₃ + 2 H₂O" }
+            correct: false
+            info:
+              de: "Zähle die Ladungen im Salz und die Atome auf beiden Seiten."
+              en: "Count the charges in the salt and the atoms on both sides."
+          - text: { de: "2 HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2 H₂O", en: "2 HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2 H₂O" }
             correct: true
-            info: { de: "Nur das Proton wechselt den Platz.", en: "Only the proton moves." }
-          - text: { de: "K⁺ + NO₃⁻ → KNO₃", en: "K⁺ + NO₃⁻ → KNO₃" }
-            correct: false
-            info: { de: "Diese Ionen bleiben in der Lösung getrennt.", en: "These ions stay apart in the solution." }
-          - text: { de: "H₃O⁺ + NO₃⁻ → HNO₃ + H₂O", en: "H₃O⁺ + NO₃⁻ → HNO₃ + H₂O" }
+            info:
+              de: "Protonen, OH⁻ und Ladungen passen zusammen."
+              en: "Protons, OH⁻ and charges match."
+          - text: { de: "2 HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + H₂O", en: "2 HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + H₂O" }
             correct: false
             info:
-              {
-                de: "Die Säure gibt ihr Proton ab, sie holt es nicht zurück.",
-                en: "The acid gives its proton away, it does not take it back.",
-              }
-          - text: { de: "K⁺ + OH⁻ → KOH", en: "K⁺ + OH⁻ → KOH" }
+              de: "Zähle die H und O auf beiden Seiten."
+              en: "Count the H and O on both sides."
+          - text: { de: "HNO₃ + CaOH → CaNO₃ + H₂O", en: "HNO₃ + CaOH → CaNO₃ + H₂O" }
             correct: false
             info:
-              {
-                de: "Die Lauge liefert OH⁻, das verbraucht wird. K⁺ reagiert nicht.",
-                en: "The alkali provides OH⁻, which is used up. K⁺ does not react.",
-              }
+              de: "Prüfe die Formel der Lauge: Welche Ladung hat das Calcium-Ion?"
+              en: "Check the formula of the alkali: what charge does the calcium ion have?"
         explanation:
-          de: "Bei jeder dieser Neutralisationen reagieren H₃O⁺ und OH⁻. Die anderen Ionen schauen nur zu."
-          en: "In each of these neutralisations H₃O⁺ and OH⁻ react. The other ions only look on."
-        hint: { de: "Welche Teilchen sind nachher nicht mehr da?", en: "Which particles are gone afterwards?" }
+          de: "Ein Ca(OH)₂ bringt zwei OH⁻ mit. Dafür braucht es zwei H₃O⁺, also zwei HNO₃."
+          en: "One Ca(OH)₂ brings two OH⁻. That takes two H₃O⁺, so two HNO₃."
+        hint: { de: "Zähle zuerst die OH⁻ der Lauge.", en: "First count the OH⁻ of the alkali." }
       - type: generated
         id: laugen-bedarf
         given:

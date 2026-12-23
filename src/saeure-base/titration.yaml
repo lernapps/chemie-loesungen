@@ -18,8 +18,8 @@ blocks:
   - type: definition
     term: { de: "Titration", en: "Titration" }
     explanation:
-      de: "Bei einer Titration gibst du zu einer Probe nach und nach eine Lösung bekannter Konzentration, bis ein Indikator umschlägt. Ein **Indikator** ist ein Farbstoff, dessen Farbe zeigt, ob eine Lösung sauer, neutral oder alkalisch ist."
-      en: "In a titration you add a solution of known concentration to a sample, little by little, until an indicator changes colour. An **indicator** is a dye whose colour shows whether a solution is acidic, neutral or alkaline."
+      de: "Bei einer Titration gibst du zu einer Probe nach und nach eine Lösung bekannter Konzentration, bis ein **Indikator** umschlägt, ein Farbstoff, der seine Farbe wechselt."
+      en: "In a titration you add a solution of known concentration to a sample, little by little, until an **indicator**, a dye, changes colour."
   - type: section
     id: versuch
     title: { de: "Titriere selbst", en: "Titrate it yourself" }
@@ -27,13 +27,18 @@ blocks:
       - type: text
         text:
           de: |
-            Die **Bürette** ist ein Glasrohr mit Hahn, an dem du das zugegebene Volumen abliest. Gib Lauge zu und
+            Die Lauge steht in einer **Bürette**. Gib Lauge zu und
             entscheide selbst, wann du den Hahn zudrehst. Beobachte dabei: Wann wechselt die Farbe? Welche Ionen
             werden weniger, welche mehr? Merke dir das Volumen am Umschlag.
           en: |
-            The **burette** is a glass tube with a tap, on which you read the volume you have added. Add alkali and
+            The alkali is in a **burette**. Add alkali and
             decide for yourself when to close the tap. Watch: when does the colour change? Which ions become fewer,
             which become more? Remember the volume at the colour change.
+      - type: definition
+        term: { de: "Bürette", en: "Burette" }
+        explanation:
+          de: "Eine Bürette ist ein Glasrohr mit Hahn und Skala. An ihr liest du das zugegebene Volumen ab."
+          en: "A burette is a glass tube with a tap and a scale. On it you read the volume you have added."
       - type: vue-component
         component: TitrationAnzeige
         props:
@@ -66,8 +71,8 @@ blocks:
                 de: "Teilchen-Lupe: Jede Kugel steht für gleich viele Ionen. Eine blasse Kugel ist angebrochen, also weniger als eine ganze. Wasser-Moleküle sind nicht gezeichnet.",
                 en: "Particle magnifier: each ball stands for the same number of ions. A pale ball is a broken one, so less than a whole ball. Water molecules are not drawn.",
               }
-            teil: { de: "{n} und 1 angebrochene", en: "{n} and 1 part ball" }
-            nurTeil: { de: "1 angebrochene", en: "1 part ball" }
+            teil: { de: "{n} und 1 angebrochene Kugel", en: "{n} and 1 part ball" }
+            nurTeil: { de: "1 angebrochene Kugel", en: "1 part ball" }
             start:
               {
                 de: "Noch keine Lauge: In der Lösung sind H₃O⁺ und Cl⁻.",
@@ -110,8 +115,8 @@ blocks:
               }
             dezimal: { de: ",", en: "." }
         nojs:
-          de: "Virtuelle Titration (Schutzbrille, nicht zu Hause): 10,00 mL Salzsäure mit Bromthymolblau. Du gibst Natronlauge (0,10 mol/L) zu. Bis 11,95 mL bleibt die Lösung gelb, bei 12,00 mL ist sie grün, ab 12,05 mL blau. Jedes OH⁻ reagiert mit einem H₃O⁺ zu Wasser; Na⁺ und Cl⁻ bleiben gelöst."
-          en: "Virtual titration (safety goggles, not at home): 10.00 mL hydrochloric acid with bromothymol blue. You add sodium hydroxide solution (0.10 mol/L). Up to 11.95 mL the solution stays yellow, at 12.00 mL it is green, from 12.05 mL on blue. Each OH⁻ reacts with an H₃O⁺ to water; Na⁺ and Cl⁻ stay dissolved."
+          de: "Virtuelle Titration (Schutzbrille, nicht zu Hause): 10,00 mL Salzsäure mit Bromthymolblau. Du gibst Natronlauge (0,10 mol/L) zu. Bis 12,35 mL bleibt die Lösung gelb, bei 12,40 mL ist sie grün, ab 12,45 mL blau. Jedes OH⁻ reagiert mit einem H₃O⁺ zu Wasser; Na⁺ und Cl⁻ bleiben gelöst."
+          en: "Virtual titration (safety goggles, not at home): 10.00 mL hydrochloric acid with bromothymol blue. You add sodium hydroxide solution (0.10 mol/L). Up to 12.35 mL the solution stays yellow, at 12.40 mL it is green, from 12.45 mL on blue. Each OH⁻ reacts with an H₃O⁺ to water; Na⁺ and Cl⁻ stay dissolved."
       - type: text
         text:
           de: |
@@ -195,21 +200,20 @@ blocks:
       - type: ordering
         id: teilchen-verlauf
         text:
-          de: "Du gibst Lauge zu, bis über den Umschlag hinaus. Was gilt nacheinander in der Lösung?"
-          en: "You add alkali until you are past the end point. What is true in the solution, one after the other?"
+          de: "Du gibst Lauge zu, bis über den Umschlag hinaus. Ordne: Welche Ionen sind nacheinander in der Lösung?"
+          en: "You add alkali until you are past the end point. Put in order: which ions are in the solution, one after the other?"
         items:
-          - { de: "Es gibt noch gar kein Na⁺.", en: "There is no Na⁺ at all yet." }
-          - { de: "Es gibt schon Na⁺, aber noch mehr H₃O⁺.", en: "There is some Na⁺, but still more H₃O⁺." }
-          - { de: "Es gibt noch H₃O⁺, aber weniger als Na⁺.", en: "There is still H₃O⁺, but less than Na⁺." }
-          - { de: "Na⁺ und Cl⁻ sind gleich viele.", en: "There are equal numbers of Na⁺ and Cl⁻." }
-          - { de: "Es gibt mehr Na⁺ als Cl⁻.", en: "There is more Na⁺ than Cl⁻." }
+          - { de: "H₃O⁺, Cl⁻", en: "H₃O⁺, Cl⁻" }
+          - { de: "Na⁺, H₃O⁺, Cl⁻", en: "Na⁺, H₃O⁺, Cl⁻" }
+          - { de: "Cl⁻, Na⁺", en: "Cl⁻, Na⁺" }
+          - { de: "Cl⁻, OH⁻, Na⁺", en: "Cl⁻, OH⁻, Na⁺" }
         explanation:
-          de: "Na⁺ kommt aus der Lauge, Cl⁻ bleibt gleich."
-          en: "Na⁺ comes only from the alkali. Cl⁻ stays the same."
+          de: "Na⁺ kommt mit der Lauge dazu, H₃O⁺ wird verbraucht, erst danach bleibt OH⁻ übrig. Cl⁻ bleibt immer."
+          en: "Na⁺ arrives with the alkali, H₃O⁺ is used up, only then is OH⁻ left over. Cl⁻ always stays."
         hint:
           {
-            de: "Überlege, woher Na⁺ kommt und was Cl⁻ macht.",
-            en: "Think about where Na⁺ comes from and what Cl⁻ does.",
+            de: "Überlege, was mit jedem Ion passiert, wenn Lauge dazukommt.",
+            en: "Think about what happens to each ion when alkali is added.",
           }
       - type: multiple-choice
         id: umschlag
@@ -260,23 +264,29 @@ blocks:
       - type: number
         id: probe
         text:
-          de: "Titriere oben deine Probe bis zum Umschlag (10,00 mL Salzsäure, Natronlauge 0,10 mol/L). Welche Konzentration hat die Säure? Gib zwei Nachkommastellen an."
-          en: "Titrate your sample above to the end point (10.00 mL hydrochloric acid, sodium hydroxide solution 0.10 mol/L). What is the concentration of the acid? Give two decimal places."
-        answer: 0.12
-        tolerance: 0.001
+          de: "Titriere oben deine Probe bis zum Umschlag (10,00 mL Salzsäure, Natronlauge 0,10 mol/L). Welche Konzentration hat die Säure? Gib drei Nachkommastellen an."
+          en: "Titrate your sample above to the end point (10.00 mL hydrochloric acid, sodium hydroxide solution 0.10 mol/L). What is the concentration of the acid? Give three decimal places."
+        answer: 0.124
+        tolerance: 0.0002
         unit: { de: "mol/L", en: "mol/L" }
         mistakes:
-          - answer: 1.2
+          - answer: 1.24
             message:
               {
                 de: "Das ist die Stoffmenge in mmol. Teile noch durch das Volumen der Säure.",
                 en: "That is the amount in mmol. Still divide by the volume of the acid.",
               }
-          - answer: 0.083
+          - answer: 0.081
             message:
               {
                 de: "Du hast die Volumina vertauscht. Die Stoffmenge kommt von der Lauge.",
                 en: "You swapped the volumes. The amount of substance comes from the alkali.",
+              }
+          - answer: 0.12
+            message:
+              {
+                de: "Lies das Volumen auf zwei Nachkommastellen ab und runde erst am Ende auf drei.",
+                en: "Read the volume to two decimal places and round only at the end, to three.",
               }
         hint: { de: "Berechne zuerst die Stoffmenge der Lauge.", en: "First calculate the amount of alkali." }
         explanation:

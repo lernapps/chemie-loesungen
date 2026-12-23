@@ -300,21 +300,52 @@ blocks:
             en: "Amount before: {{c1}} mol/L times {{v1}} mL."
           - de: "Teile durch {{c2}} mol/L: {{answer}} mL."
             en: "Divide by {{c2}} mol/L: {{answer}} mL."
-      - type: ordering
+      - type: single-choice
         id: verduennen-schritte
         text:
-          de: "Du willst aus einer konzentrierten Lösung genau eine verdünnte im Messkolben herstellen. Ordne die Schritte."
-          en: "You want to make an exact dilute solution from a concentrated one in a volumetric flask. Put the steps in order."
-        items:
-          - { de: "Volumen berechnen", en: "Calculate volume" }
-          - { de: "Abmessen", en: "Measure out" }
-          - { de: "In den Kolben", en: "Into the flask" }
-          - { de: "Bis zum Strich", en: "Up to the line" }
-          - { de: "Umdrehen", en: "Turn over" }
+          de: "Du sollst 20 mL einer Lösung genau auf 100 mL verdünnen. Du hast einen 100-mL-Messkolben. Welches Vorgehen passt?"
+          en: "You are to dilute 20 mL of a solution to exactly 100 mL. You have a 100 mL volumetric flask. Which procedure works?"
+        options:
+          - text:
+              {
+                de: "100 mL Wasser in den Kolben, dann die 20 mL Lösung dazu.",
+                en: "Put 100 mL of water into the flask, then add the 20 mL of solution.",
+              }
+            correct: false
+            info:
+              de: "Wie viel Flüssigkeit steht dann im Kolben?"
+              en: "How much liquid is in the flask then?"
+          - text:
+              {
+                de: "20 mL Lösung in den Kolben, Wasser bis zum Strich, Stopfen drauf, umdrehen.",
+                en: "Put 20 mL of solution into the flask, add water to the line, stopper it, turn it over.",
+              }
+            correct: true
+            info:
+              de: "Das Volumen stimmt, und danach ist die Lösung überall gleich."
+              en: "The volume is right, and then the solution is the same everywhere."
+          - text:
+              {
+                de: "20 mL Lösung in den Kolben, umdrehen, dann Wasser bis zum Strich und stehen lassen.",
+                en: "Put 20 mL of solution into the flask, turn it over, then add water to the line and leave it.",
+              }
+            correct: false
+            info:
+              de: "Ist die Lösung nach dem Auffüllen überall gleich?"
+              en: "Is the solution the same everywhere after filling up?"
+          - text:
+              {
+                de: "20 mL Lösung in den Kolben, 100 mL Wasser dazu, umdrehen.",
+                en: "Put 20 mL of solution into the flask, add 100 mL of water, turn it over.",
+              }
+            correct: false
+            info:
+              de: "Die 100 mL gelten für die fertige Lösung. Was ergibt sich hier?"
+              en: "The 100 mL refer to the finished solution. What do you get here?"
         explanation:
-          de: "Erst rechnen, dann abmessen und umfüllen. Aufgefüllt wird zum Schluss bis zum Strich, gemischt wird danach."
-          en: "Calculate first, then measure and transfer. Fill up to the line at the end and mix afterwards."
-        hint: { de: "Gemischt wird erst, wenn das Volumen stimmt.", en: "Mix only once the volume is right." }
+          de: "Die 100 mL gelten für die fertige Lösung: erst bis zum Strich auffüllen, dann mischen."
+          en: "The 100 mL refer to the finished solution: first fill up to the line, then mix."
+        hint: { de: "Welches Volumen gilt am Strich?", en: "Which volume does the line stand for?" }
       - type: note
         title: { de: "Rückblick", en: "Looking back" }
         blocks:
