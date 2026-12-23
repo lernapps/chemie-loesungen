@@ -101,9 +101,9 @@ Das Bild ist ein flaches Modell: Ein echtes Gitter ist räumlich.
 
 ### Aufgabe ion-wasser
 
-- Aufgabe: Vier Beschreibungen zeigen je ein Ion aus Li₂S oder MgF₂ in seiner Hydrathülle. Welches Ion ist es jeweils?
+- Aufgabe: Vier Beschreibungen zeigen je ein Ion aus LiBr oder MgCl₂ in seiner Hydrathülle. Welches Ion ist es jeweils?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Li₂S: H zeigen nach innen – S²⁻; Li₂S: O zeigen nach innen – Li⁺; MgF₂: H zeigen nach innen – F⁻; MgF₂: O zeigen nach innen – Mg²⁺
+- Lösung: LiBr: H zeigen nach innen – Br⁻; LiBr: O zeigen nach innen – Li⁺; MgCl₂: H zeigen nach innen – Cl⁻; MgCl₂: O zeigen nach innen – Mg²⁺
 - Erklärung: Die etwas positiven H zeigen zu negativen Ionen, das etwas negative O zu positiven. Metalle bilden hier die positiven Ionen.
 - Tipp der App: Überlege zuerst, welche Ladung das Ion in der Mitte haben muss.
 - Link: [../?via=tutor#ion-wasser](../?via=tutor#ion-wasser)

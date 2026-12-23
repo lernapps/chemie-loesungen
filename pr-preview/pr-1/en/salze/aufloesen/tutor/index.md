@@ -101,9 +101,9 @@ The picture is a flat model: a real lattice is three-dimensional.
 
 ### Exercise ion-wasser
 
-- Task: Four descriptions each show one ion from Li₂S or MgF₂ in its hydration shell. Which ion is it in each case?
+- Task: Four descriptions each show one ion from LiBr or MgCl₂ in its hydration shell. Which ion is it in each case?
 - Answer format: match each item on the left with one on the right
-- Solution: Li₂S: H point inwards – S²⁻; Li₂S: O point inwards – Li⁺; MgF₂: H point inwards – F⁻; MgF₂: O point inwards – Mg²⁺
+- Solution: LiBr: H point inwards – Br⁻; LiBr: O point inwards – Li⁺; MgCl₂: H point inwards – Cl⁻; MgCl₂: O point inwards – Mg²⁺
 - Explanation: The slightly positive H point to negative ions, the slightly negative O to positive ones. Here the metals form the positive ions.
 - The app's hint: First think about which charge the ion in the middle must have.
 - Link: [../?via=tutor#ion-wasser](../?via=tutor#ion-wasser)

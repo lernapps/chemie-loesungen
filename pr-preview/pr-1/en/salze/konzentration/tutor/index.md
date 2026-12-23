@@ -48,15 +48,16 @@ exactly the same solution. For that you need a number.
 
 - Exercise `welches-glas` (below)
 
-- **Concentration**: The concentration $c$ (more exactly: amount concentration) tells you which amount of substance $n$ is in each litre of solution: $c = \frac{n}{V}$. $V$ is the volume of the whole solution. The unit is mol/L.
-
 ### Set n and V
 
 Table salt solution always looks colourless. Copper sulfate solution is blue, so on these sliders you can
-see how concentrated it is. First change only $n$, then only $V$. Predict first: will the blue get darker or
+see how concentrated it is. First change only the amount of substance $n$, then only the volume $V$. Predict first: will the blue get darker or
 paler? Then find two different settings with the same colour. What do they have in common?
+Open the formula only once you have a guess.
 
 Interactive: Picture: a beaker of blue copper sulfate solution and two sliders for amount of substance and volume. With 0.04 mol in 200 mL, c = n / V = 0.20 mol/L. More substance in the same volume makes the solution darker, more volume with the same substance makes it paler. Hazard pictogram GHS09 (environment) at every setting, from about 0.12 mol/L also GHS05 (corrosion, serious eye damage): not at home, not down the drain.
+
+- **Concentration**: The concentration $c$ (more exactly: amount concentration) tells you which amount of substance $n$ is in each litre of solution: $c = \frac{n}{V}$. $V$ is the volume of the whole solution. The unit is mol/L.
 
 ### Calculate c
 

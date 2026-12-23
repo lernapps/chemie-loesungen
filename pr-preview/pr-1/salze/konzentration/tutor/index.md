@@ -48,15 +48,16 @@ dieselbe Lösung herstellen soll. Dafür brauchst du eine Zahl.
 
 - Aufgabe `welches-glas` (unten)
 
-- **Konzentration**: Die Konzentration $c$ (genauer: Stoffmengenkonzentration) sagt, welche Stoffmenge $n$ in jedem Liter Lösung steckt: $c = \frac{n}{V}$. $V$ ist das Volumen der ganzen Lösung. Die Einheit ist mol/L.
-
 ### Stelle n und V ein
 
 Kochsalzlösung sieht immer farblos aus. Kupfersulfat-Lösung ist blau, deshalb siehst du hier am Regler,
-wie konzentriert sie ist. Ändere erst nur $n$, dann nur $V$. Sage vorher: Wird das Blau dunkler oder heller?
+wie konzentriert sie ist. Ändere erst nur die Stoffmenge $n$, dann nur das Volumen $V$. Sage vorher: Wird das Blau dunkler oder heller?
 Finde danach zwei verschiedene Einstellungen mit derselben Farbe. Was haben sie gemeinsam?
+Öffne die Formel erst, wenn du eine Vermutung hast.
 
 Interaktiv: Bild: Becherglas mit blauer Kupfersulfat-Lösung, zwei Regler für Stoffmenge und Volumen. Bei 0,04 mol in 200 mL ist c = n / V = 0,20 mol/L. Mehr Stoff bei gleichem Volumen macht die Lösung dunkler, mehr Volumen bei gleichem Stoff macht sie heller. Gefahrenzeichen GHS09 (Umwelt) bei jeder Einstellung, ab etwa 0,12 mol/L auch GHS05 (Ätzwirkung, schwere Augenschäden): nicht zu Hause, nicht in den Abfluss.
+
+- **Konzentration**: Die Konzentration $c$ (genauer: Stoffmengenkonzentration) sagt, welche Stoffmenge $n$ in jedem Liter Lösung steckt: $c = \frac{n}{V}$. $V$ ist das Volumen der ganzen Lösung. Die Einheit ist mol/L.
 
 ### Rechne c aus
 
