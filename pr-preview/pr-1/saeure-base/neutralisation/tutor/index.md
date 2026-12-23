@@ -41,14 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Säure und Lauge heben sich auf: Du beschreibst die Neutralisation mit Gleichungen und findest heraus, welches Salz entsteht.
 
-**Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Eine **Lauge** ist eine alkalische Lösung, zum Beispiel Natronlauge.
-Höher konzentrierte Salzsäure und Natronlauge sind ätzend.
-Mischst du sie im richtigen Verhältnis, entsteht eine neutrale Lösung. Doch ist es dann nur
-noch Wasser?
+Im Labor hebt eine Lauge die Wirkung einer Säure genau auf. **Ist die Mischung dann nur noch Wasser?**
 
 ### Versuch: mischen und eindampfen
 
-Im Versuch kommt zu Salzsäure genau so viel Natronlauge, dass gleich viel Säure wie Lauge da ist. Geh die Schritte durch und achte darauf, was am Ende im Becherglas liegt. Den Versuch machst du nicht zu Hause.
+Eine **Lauge** ist eine alkalische Lösung, zum Beispiel Natronlauge. Im Versuch kommt zu Salzsäure genau so viel Natronlauge, dass gleich viel Säure wie Lauge da ist. Geh die Schritte durch und achte darauf, was am Ende im Becherglas liegt. Höher konzentrierte Salzsäure und Natronlauge sind ätzend. Den Versuch machst du nicht zu Hause.
 
 Interaktiv: Bild: Salzsäure mit Universalindikator ist rot. Mit gleich viel Natronlauge wird sie grün. Dampft man die Mischung ohne Farbstoff ein, bleibt weißes Kochsalz zurück. Schutzbrille tragen.
 

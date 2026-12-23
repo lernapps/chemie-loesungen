@@ -41,12 +41,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 In an acid-base reaction a proton moves from one particle to another.
 
-**Yellow, green, blue: what happened there?** An acid and an alkali come together, and the colour changes.
-First look at what you can see. Then find out which particle gives something to another one.
+Vinegar tastes sour because it contains an acid. **What happens in the laboratory when its opponent joins it?**
 
 ### The experiment
 
-The beaker holds hydrochloric acid with a little **bromothymol blue**. This **indicator** shows acidic (yellow), neutral (green) and alkaline (blue). **Sodium hydroxide solution** is added little by little. Do not do this experiment at home.
+The beaker holds hydrochloric acid with a little **bromothymol blue**. This **indicator** shows acidic (yellow), neutral (green) and alkaline (blue). The opponent of an acid is an **alkali**. Here **sodium hydroxide solution** is added little by little. Do not do this experiment at home.
 
 - **Indicator**: An indicator is a dye whose colour shows whether a solution is acidic, neutral or alkaline.
 

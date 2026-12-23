@@ -41,12 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bei einer Säure-Base-Reaktion wandert ein Proton von einem Teilchen zum anderen.
 
-**Gelb, grün, blau: Was ist da passiert?** Eine Säure und eine Lauge kommen zusammen, und die Farbe wechselt.
-Sieh dir zuerst an, was man sehen kann. Danach schaust du, welches Teilchen einem anderen etwas gibt.
+Essig schmeckt sauer, denn er enthält eine Säure. **Was passiert im Labor, wenn ihr Gegenspieler dazukommt?**
 
 ### Der Versuch
 
-Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Dieser **Indikator** zeigt sauer (gelb), neutral (grün) und alkalisch (blau) an. Dazu kommt nach und nach **Natronlauge**. Diesen Versuch machst du nicht zu Hause.
+Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Dieser **Indikator** zeigt sauer (gelb), neutral (grün) und alkalisch (blau) an. Der Gegenspieler der Säure heißt **Lauge**. Hier kommt nach und nach **Natronlauge** dazu. Diesen Versuch machst du nicht zu Hause.
 
 - **Indikator**: Ein Indikator ist ein Farbstoff, dessen Farbe zeigt, ob eine Lösung sauer, neutral oder alkalisch ist.
 

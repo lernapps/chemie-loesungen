@@ -41,11 +41,13 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 You calculate how much table salt to weigh, make up a solution in a volumetric flask and dilute it.
 
-**How much do you weigh out?** You need 250 mL of table salt solution with a concentration of 0.20 mol/L.
-Table salt is sodium chloride, NaCl. The **concentration** tells you which amount of substance is in each litre of
-solution.
+In the laboratory you need 250 mL of salt solution with 0.20 mol of salt per litre. **How many grams of salt do
+you weigh out for it?**
 
 ### From concentration to mass
+
+Your salt is table salt, that is sodium chloride, NaCl. The value 0.20 mol/L is the **concentration** of the
+solution. It tells you which amount of substance is in each litre of solution.
 
 A balance does not measure an amount of substance in mol, it measures a mass in grams. So you calculate in two
 steps. The **molar mass** $M$ tells you how many grams 1 mol of a substance weighs. For NaCl you add the

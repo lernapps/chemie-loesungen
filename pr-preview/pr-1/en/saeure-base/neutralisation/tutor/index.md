@@ -41,13 +41,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Acid and alkali cancel out: you describe neutralisation with equations and find out which salt forms.
 
-**What is left when acid and alkali cancel out?** Here, an **alkali** means an alkaline solution, for example sodium hydroxide solution.
-More concentrated hydrochloric acid and sodium hydroxide solution are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
-then just water?
+In the laboratory, an alkali exactly cancels out the effect of an acid. **Is the mixture then just water?**
 
 ### Experiment: mix and evaporate
 
-In the experiment, sodium hydroxide solution is added to hydrochloric acid until there is as much alkali as acid. Go through the steps and watch what is in the beaker at the end. Do not do this experiment at home.
+Here, an **alkali** means an alkaline solution, for example sodium hydroxide solution. In the experiment, sodium hydroxide solution is added to hydrochloric acid until there is as much alkali as acid. Go through the steps and watch what is in the beaker at the end. More concentrated hydrochloric acid and sodium hydroxide solution are corrosive. Do not do this experiment at home.
 
 Interactive: Picture: hydrochloric acid with universal indicator is red. With as much sodium hydroxide solution it turns green. If you evaporate the mixture without dye, white table salt is left. Wear safety goggles.
 

@@ -41,14 +41,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wohin verschwindet Salz im Wasser? Wasser-Moleküle holen die Ionen einzeln aus dem Kristall.
 
-**Wo ist das Salz hin?** Du rührst Kochsalz (Natriumchlorid) in Wasser. Bald siehst du nichts mehr davon.
-Ist es weg? Und was schwimmt dann in unserer Lösung?
+Salz kennst du vom Kochen. Stell dir vor, du untersuchst es in einem Raum für Versuche.
+So ein Raum heißt Labor. Dort rührst du Salz in Wasser, und bald siehst du nichts mehr.
+**Ist das Salz weg, oder steckt es noch darin?**
 
 - **Lösung**: In einer Lösung ist ein Stoff in so kleinen Teilchen gleichmäßig in einer Flüssigkeit verteilt, dass du sie nicht sehen kannst. Die Lösung sieht klar aus.
 
 ### Beobachte den Versuch
 
-Zwei Stäbe und eine Lampe prüfen, ob eine Flüssigkeit Strom leitet. Leuchtet die Lampe, fließt Strom. Achte darauf, wann das geschieht.
+Du nimmst Kochsalz. In der Chemie heißt es Natriumchlorid. Zwei Stäbe und eine Lampe prüfen, ob eine Flüssigkeit Strom leitet. Leuchtet die Lampe, fließt Strom. Achte darauf, wann das geschieht.
 
 Interaktiv: Bild in 3 Schritten: Zwei Stäbe mit einer Lampe stecken in reinem Wasser, die Lampe bleibt aus. Kochsalz sinkt auf den Boden, und die Lampe beginnt zu leuchten. Nach dem Rühren ist das Salz nicht mehr zu sehen, die Lampe leuchtet weiter.
 

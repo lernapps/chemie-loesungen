@@ -41,8 +41,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How concentrated is a solution? You calculate the concentration from amount of substance and volume.
 
-**How concentrated should our solution be?** “A bit of salt in water” is not enough if someone else is to make
-exactly the same solution. For that you need a number.
+In the laboratory you stir salt into water and get a solution. **How do you tell others to make exactly the same
+one?**
 
 ### Which glass?
 

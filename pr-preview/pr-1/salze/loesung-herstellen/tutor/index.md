@@ -41,10 +41,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du berechnest, wie viel Kochsalz du abwiegst, setzt eine Lösung im Messkolben an und verdünnst sie.
 
-**Wie viel wiegst du ab?** Du brauchst 250 mL Kochsalzlösung mit der Konzentration 0,20 mol/L.
-Kochsalz ist Natriumchlorid, NaCl. Die **Konzentration** sagt, wie viel Stoffmenge in jedem Liter Lösung steckt.
+Im Labor brauchst du 250 mL Salzlösung mit 0,20 mol Salz je Liter. **Wie viel Gramm Salz wiegst du dafür
+ab?**
 
 ### Von der Konzentration zur Masse
+
+Dein Salz ist Kochsalz, also Natriumchlorid, NaCl. Die Angabe 0,20 mol/L ist die **Konzentration** der Lösung.
+Sie sagt, welche Stoffmenge in jedem Liter Lösung steckt.
 
 Eine Waage misst keine Stoffmenge in mol, sondern eine Masse in Gramm. Deshalb rechnest du in zwei Schritten.
 Die **molare Masse** $M$ sagt, wie viel Gramm 1 mol eines Stoffes wiegt. Für NaCl addierst du die Werte für

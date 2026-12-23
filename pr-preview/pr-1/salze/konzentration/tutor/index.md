@@ -41,8 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie konzentriert ist eine Lösung? Du berechnest die Konzentration aus Stoffmenge und Volumen.
 
-**Wie konzentriert soll unsere Lösung sein?** „Ein bisschen Salz in Wasser“ reicht nicht, wenn jemand anderes genau
-dieselbe Lösung herstellen soll. Dafür brauchst du eine Zahl.
+Im Labor rührst du Salz in Wasser und erhältst eine Lösung. **Wie sagst du anderen, wie sie genau dieselbe
+herstellen?**
 
 ### Welches Glas?
 

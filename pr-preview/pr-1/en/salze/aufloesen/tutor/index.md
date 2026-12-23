@@ -41,14 +41,14 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Where does salt go in water? Water molecules take the ions out of the crystal one by one.
 
-**Where has the salt gone?** You stir table salt (sodium chloride) into water. Soon you see nothing of it.
-Is it gone? And what is floating in our solution then?
+You know salt from cooking. Imagine you study it in a room for experiments. Such a room is called a laboratory.
+There you stir salt into water, and soon you see nothing. **Is the salt gone, or is it still in there?**
 
 - **Solution**: In a solution a substance is spread evenly through a liquid in particles so small that you cannot see them. The solution looks clear.
 
 ### Watch the experiment
 
-Two rods and a lamp test whether a liquid conducts electricity. If the lamp lights up, a current flows. Watch when that happens.
+You use table salt. In chemistry it is called sodium chloride. Two rods and a lamp test whether a liquid conducts electricity. If the lamp lights up, a current flows. Watch when that happens.
 
 Interactive: Picture in 3 steps: two rods with a lamp are in pure water, the lamp stays off. Table salt sinks to the bottom, and the lamp starts to light up. After stirring you cannot see the salt any more, and the lamp stays on.
 

@@ -41,14 +41,14 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Use a titration to find out how much acid is in an unknown sample.
 
-**When exactly do you stop?** A beaker holds hydrochloric acid, but nobody knows how concentrated it is.
-You add sodium hydroxide solution until the two have used each other up exactly. From the volume of alkali you
-then calculate the concentration of the acid.
+In the laboratory there is hydrochloric acid, but nobody knows how much acid is in it.
+You add sodium hydroxide solution little by little: **when exactly do you stop?**
 
 - **Titration**: In a titration you add a solution of known concentration to a sample, little by little, until an **indicator**, a dye, changes colour.
 
 ### Titrate it yourself
 
+The sodium hydroxide solution cancels out the acid. You know how much of it is in each litre.
 The alkali is in a **burette**. Add alkali and
 decide for yourself when to close the tap. Watch: when does the colour change? Which ions become fewer,
 which become more? Remember the volume at the colour change.
