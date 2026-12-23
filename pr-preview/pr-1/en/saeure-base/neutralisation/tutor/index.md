@@ -39,7 +39,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Neutralisation”
 
-Acid and alkali cancel out: you describe neutralisation with equations and find out which salt forms.
+Is a mixture of acid and alkali just water? You check it and write chemical equations.
 
 An alkali is the counterpart of an acid: it cancels out the acid. In the laboratory you put the two together.
 **Is the mixture then just water?**

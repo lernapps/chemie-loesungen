@@ -39,10 +39,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “A salt dissolves”
 
-Where does salt go in water? Water molecules take the ions out of the crystal one by one.
+Where does salt go in water? You look at what the water molecules do to the crystal.
 
-Imagine you work in such a laboratory. You stir salt into water. Soon you see nothing. **Is the salt gone, or is
-it still in there?**
+Chemistry often happens in a laboratory. Imagine you work in one and stir salt into water.
+Soon you see nothing. **Is the salt gone, or is it still in there?**
 
 - **Solution**: In a solution a substance is spread evenly through a liquid in particles so small that you cannot see them. The solution looks clear.
 

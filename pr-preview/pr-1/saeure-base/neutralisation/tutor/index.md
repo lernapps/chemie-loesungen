@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Neutralisation“
 
-Säure und Lauge heben sich auf: Du beschreibst die Neutralisation mit Gleichungen und findest heraus, welches Salz entsteht.
+Ist eine Mischung aus Säure und Lauge nur noch Wasser? Du prüfst es und schreibst Reaktionsgleichungen.
 
 Eine Lauge ist das Gegenstück zu einer Säure: Sie hebt die Säure auf. Im Labor gibst du beides zusammen.
 **Ist die Mischung dann nur noch Wasser?**

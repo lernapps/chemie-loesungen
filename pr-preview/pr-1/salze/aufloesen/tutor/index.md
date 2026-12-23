@@ -39,10 +39,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Ein Salz löst sich“
 
-Wohin verschwindet Salz im Wasser? Wasser-Moleküle holen die Ionen einzeln aus dem Kristall.
+Wohin verschwindet Salz im Wasser? Du siehst nach, was die Wasser-Moleküle mit dem Kristall machen.
 
-Stell dir vor, du arbeitest in so einem Labor. Du rührst Salz in Wasser. Bald siehst du nichts mehr.
-**Ist das Salz weg, oder steckt es noch darin?**
+Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest in einem und rührst Salz
+in Wasser. Bald siehst du nichts mehr. **Ist das Salz weg, oder steckt es noch darin?**
 
 - **Lösung**: In einer Lösung ist ein Stoff in so kleinen Teilchen gleichmäßig in einer Flüssigkeit verteilt, dass du sie nicht sehen kannst. Die Lösung sieht klar aus.
 

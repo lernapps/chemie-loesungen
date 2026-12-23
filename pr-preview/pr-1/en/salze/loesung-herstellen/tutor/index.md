@@ -41,7 +41,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 You calculate how much table salt to weigh, make up a solution in a volumetric flask and dilute it.
 
-In the laboratory you need a salt solution. Each litre must hold an exact amount of salt.
+You are mixing a salt solution to a recipe. Each litre must hold an exact amount of salt.
 **How many grams of salt do you weigh out for it?**
 
 ### From concentration to mass

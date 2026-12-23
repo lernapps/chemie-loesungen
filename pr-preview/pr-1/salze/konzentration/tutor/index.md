@@ -39,10 +39,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Konzentration“
 
-Wie konzentriert ist eine Lösung? Du berechnest die Konzentration aus Stoffmenge und Volumen.
+Wie konzentriert ist eine Lösung? Du vergleichst Lösungen und rechnest nach.
 
-Im Labor rührst du Salz in Wasser und erhältst eine Lösung. **Wie sagst du anderen, wie sie genau dieselbe
-herstellen?**
+In einem Glas Salzwasser kann wenig Salz stecken oder viel. So eine Mischung heißt Lösung.
+**Wie sagst du anderen, wie sie genau dieselbe herstellen?**
 
 ### Welches Glas?
 

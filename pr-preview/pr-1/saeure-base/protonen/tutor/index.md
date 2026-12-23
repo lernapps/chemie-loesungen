@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Protonen wandern“
 
-Bei einer Säure-Base-Reaktion wandert ein Proton von einem Teilchen zum anderen.
+Was passiert, wenn eine Säure auf ihr Gegenstück trifft? Du verfolgst, was die Teilchen dabei tun.
 
 Essig schmeckt sauer, weil er eine Säure enthält. Im Labor gibst du zu einer Säure ihr Gegenstück.
 **Was passiert dann?**

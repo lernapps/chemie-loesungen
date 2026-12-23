@@ -41,8 +41,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Use a titration to find out how much acid is in an unknown sample.
 
-In the laboratory there is hydrochloric acid. Nobody knows how much acid is in it. Sodium hydroxide solution
-cancels out acid. You add it little by little. **When exactly do you stop?**
+On the laboratory bench stands a bottle of hydrochloric acid. Nobody knows how much acid is in
+it. Sodium hydroxide solution cancels out acid. You add it little by little. **When exactly do you stop?**
 
 - **Titration**: In a titration you add a solution of known concentration to a sample, little by little, until an **indicator**, a dye, changes colour.
 

@@ -39,10 +39,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Concentration”
 
-How concentrated is a solution? You calculate the concentration from amount of substance and volume.
+How concentrated is a solution? You compare solutions and do the calculations.
 
-In the laboratory you stir salt into water and get a solution. **How do you tell others to make exactly the same
-one?**
+A glass of salt water can hold a little salt or a lot. Such a mixture is called a solution.
+**How do you tell others to make exactly the same one?**
 
 ### Which glass?
 

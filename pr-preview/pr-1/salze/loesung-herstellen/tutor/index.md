@@ -41,8 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du berechnest, wie viel Kochsalz du abwiegst, setzt eine Lösung im Messkolben an und verdünnst sie.
 
-Im Labor brauchst du eine Salzlösung. In jedem Liter soll eine genau festgelegte Menge Salz stecken.
-**Wie viel Gramm Salz wiegst du dafür ab?**
+Nach Rezept mischst du eine Salzlösung. In jedem Liter soll eine genau festgelegte Menge Salz
+stecken. **Wie viel Gramm Salz wiegst du dafür ab?**
 
 ### Von der Konzentration zur Masse
 

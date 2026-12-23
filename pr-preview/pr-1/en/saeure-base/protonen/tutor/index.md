@@ -39,7 +39,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Protons on the move”
 
-In an acid-base reaction a proton moves from one particle to another.
+What happens when an acid meets its counterpart? You follow what the particles do.
 
 Vinegar tastes sour because it contains an acid. In the laboratory you take an acid and add its counterpart.
 **What happens then?**
