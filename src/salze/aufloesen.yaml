@@ -8,12 +8,11 @@ blocks:
   - type: text
     text:
       de: |
-        Salz kennst du vom Kochen. Stell dir vor, du untersuchst es in einem Raum für Versuche.
-        So ein Raum heißt Labor. Dort rührst du Salz in Wasser, und bald siehst du nichts mehr.
+        Stell dir vor, du arbeitest in so einem Labor. Du rührst Salz in Wasser. Bald siehst du nichts mehr.
         **Ist das Salz weg, oder steckt es noch darin?**
       en: |
-        You know salt from cooking. Imagine you study it in a room for experiments. Such a room is called a laboratory.
-        There you stir salt into water, and soon you see nothing. **Is the salt gone, or is it still in there?**
+        Imagine you work in such a laboratory. You stir salt into water. Soon you see nothing. **Is the salt gone, or is
+        it still in there?**
   - type: definition
     term: { de: "Lösung", en: "Solution" }
     explanation:

@@ -8,11 +8,11 @@ blocks:
   - type: text
     text:
       de: |
-        Im Labor brauchst du 250 mL Salzlösung mit 0,20 mol Salz je Liter. **Wie viel Gramm Salz wiegst du dafür
-        ab?**
+        Im Labor brauchst du eine Salzlösung. In jedem Liter soll eine genau festgelegte Menge Salz stecken.
+        **Wie viel Gramm Salz wiegst du dafür ab?**
       en: |
-        In the laboratory you need 250 mL of salt solution with 0.20 mol of salt per litre. **How many grams of salt do
-        you weigh out for it?**
+        In the laboratory you need a salt solution. Each litre must hold an exact amount of salt.
+        **How many grams of salt do you weigh out for it?**
   - type: section
     id: masse
     title: { de: "Von der Konzentration zur Masse", en: "From concentration to mass" }
@@ -20,6 +20,9 @@ blocks:
       - type: text
         text:
           de: |
+            Du brauchst 250 mL Lösung. Jeder Liter soll 0,20 mol Salz enthalten. Mol zählt die Stoffmenge, also wie viele
+            Teilchen da sind.
+
             Dein Salz ist Kochsalz, also Natriumchlorid, NaCl. Die Angabe 0,20 mol/L ist die **Konzentration** der Lösung.
             Sie sagt, welche Stoffmenge in jedem Liter Lösung steckt.
 
@@ -30,6 +33,9 @@ blocks:
             1. Stoffmenge: $n = c \cdot V$. Das Volumen $V$ setzt du in Litern ein: $250\ \text{mL} = 0{,}250\ \text{L}$.
             2. Masse: $m = n \cdot M$
           en: |
+            You need 250 mL of solution. Each litre must contain 0.20 mol of salt. Mol counts the amount of substance, that
+            is, how many particles there are.
+
             Your salt is table salt, that is sodium chloride, NaCl. The value 0.20 mol/L is the **concentration** of the
             solution. It tells you which amount of substance is in each litre of solution.
 

@@ -8,9 +8,11 @@ blocks:
   - type: text
     text:
       de: |
-        Im Labor hebt eine Lauge die Wirkung einer Säure genau auf. **Ist die Mischung dann nur noch Wasser?**
+        Eine Lauge ist das Gegenstück zu einer Säure: Sie hebt die Säure auf. Im Labor gibst du beides zusammen.
+        **Ist die Mischung dann nur noch Wasser?**
       en: |
-        In the laboratory, an alkali exactly cancels out the effect of an acid. **Is the mixture then just water?**
+        An alkali is the counterpart of an acid: it cancels out the acid. In the laboratory you put the two together.
+        **Is the mixture then just water?**
   - type: section
     id: versuch
     title: { de: "Versuch: mischen und eindampfen", en: "Experiment: mix and evaporate" }

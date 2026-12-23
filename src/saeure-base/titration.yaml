@@ -8,11 +8,11 @@ blocks:
   - type: text
     text:
       de: |
-        Im Labor steht Salzsäure, aber niemand weiß, wie viel Säure darin steckt.
-        Du gibst nach und nach Natronlauge dazu: **Wann genau hörst du auf?**
+        Im Labor steht Salzsäure. Niemand weiß, wie viel Säure darin steckt. Natronlauge hebt Säure auf.
+        Du gibst sie nach und nach dazu. **Wann genau hörst du auf?**
       en: |
-        In the laboratory there is hydrochloric acid, but nobody knows how much acid is in it.
-        You add sodium hydroxide solution little by little: **when exactly do you stop?**
+        In the laboratory there is hydrochloric acid. Nobody knows how much acid is in it. Sodium hydroxide solution
+        cancels out acid. You add it little by little. **When exactly do you stop?**
   - type: definition
     term: { de: "Titration", en: "Titration" }
     explanation:
@@ -25,12 +25,12 @@ blocks:
       - type: text
         text:
           de: |
-            Die Natronlauge hebt die Säure auf. Du weißt, wie viel davon in jedem Liter steckt.
+            Von der Natronlauge weißt du, wie viel davon in jedem Liter steckt.
             Die Lauge steht in einer **Bürette**. Gib Lauge zu und
             entscheide selbst, wann du den Hahn zudrehst. Beobachte dabei: Wann wechselt die Farbe? Welche Ionen
             werden weniger, welche mehr? Merke dir das Volumen am Umschlag.
           en: |
-            The sodium hydroxide solution cancels out the acid. You know how much of it is in each litre.
+            For the sodium hydroxide solution, you know how much of it is in each litre.
             The alkali is in a **burette**. Add alkali and
             decide for yourself when to close the tap. Watch: when does the colour change? Which ions become fewer,
             which become more? Remember the volume at the colour change.

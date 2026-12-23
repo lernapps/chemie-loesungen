@@ -3,7 +3,7 @@ format: 2
 strand: chemie/chemische-reaktion
 title: { de: "Salze, Säuren und Laugen in Wasser", en: "Salts, acids and alkalis in water" }
 intro:
-  de: "Salz kennst du aus der Küche, Säure vom Zitronensaft. Was geschieht mit solchen Stoffen in Wasser? Im Labor findest du es heraus und mischst Salzwasser nach Rezept. Am Ende bestimmst du, wie viel Säure in einer Probe steckt."
-  en: "You know salt from the kitchen and acid from lemon juice. What happens to such substances in water? In the laboratory you find out and mix salt water to a recipe. In the end you determine how much acid is in a sample."
+  de: "Salz kennst du aus der Küche, Säure vom Zitronensaft. Was geschieht mit solchen Stoffen in Wasser? Chemie findet oft im Labor statt. Das ist ein Raum für Versuche. Dort findest du es heraus und mischst Salzwasser nach Rezept. Am Ende bestimmst du, wie viel Säure in einer Probe steckt."
+  en: "You know salt from the kitchen and acid from lemon juice. What happens to such substances in water? Chemistry often happens in a laboratory. That is a room for experiments. There you find out and mix salt water to a recipe. In the end you determine how much acid is in a sample."
 languages: [de, en]
 chapters: [salze, saeure-base]

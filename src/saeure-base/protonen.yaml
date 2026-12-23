@@ -8,17 +8,19 @@ blocks:
   - type: text
     text:
       de: |
-        Essig schmeckt sauer, denn er enthält eine Säure. **Was passiert im Labor, wenn ihr Gegenspieler dazukommt?**
+        Essig schmeckt sauer, weil er eine Säure enthält. Im Labor gibst du zu einer Säure ihr Gegenstück.
+        **Was passiert dann?**
       en: |
-        Vinegar tastes sour because it contains an acid. **What happens in the laboratory when its opponent joins it?**
+        Vinegar tastes sour because it contains an acid. In the laboratory you take an acid and add its counterpart.
+        **What happens then?**
   - type: section
     id: versuch
     title: { de: "Der Versuch", en: "The experiment" }
     blocks:
       - type: text
         text:
-          de: "Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Dieser **Indikator** zeigt sauer (gelb), neutral (grün) und alkalisch (blau) an. Der Gegenspieler der Säure heißt **Lauge**. Hier kommt nach und nach **Natronlauge** dazu. Diesen Versuch machst du nicht zu Hause."
-          en: "The beaker holds hydrochloric acid with a little **bromothymol blue**. This **indicator** shows acidic (yellow), neutral (green) and alkaline (blue). The opponent of an acid is an **alkali**. Here **sodium hydroxide solution** is added little by little. Do not do this experiment at home."
+          de: "Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Dieser **Indikator** zeigt sauer (gelb), neutral (grün) und alkalisch (blau) an. Das Gegenstück zur Säure heißt **Lauge**. Hier kommt nach und nach **Natronlauge** dazu. Diesen Versuch machst du nicht zu Hause."
+          en: "The beaker holds hydrochloric acid with a little **bromothymol blue**. This **indicator** shows acidic (yellow), neutral (green) and alkaline (blue). The counterpart of an acid is an **alkali**. Here **sodium hydroxide solution** is added little by little. Do not do this experiment at home."
       - type: definition
         term: { de: "Indikator", en: "Indicator" }
         explanation:
