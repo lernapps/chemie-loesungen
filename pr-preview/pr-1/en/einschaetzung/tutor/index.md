@@ -44,15 +44,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “What you need here”
 - “A salt dissolves” · Tasks A1, A2
 - “Concentration” · Tasks A3, A4
-- “Making a solution” · Tasks A5, A6
+- “Making a solution” · Tasks A5, A6, A7
 
 ### Chapter “Acid meets alkali”
 
 - self-assessment of the chapter
 - “What you need here”
-- “Protons on the move” · Tasks A7, A8
-- “Neutralisation” · Tasks A9, A10
-- “Titration” · Tasks A11, A12
+- “Protons on the move” · Tasks A8, A9
+- “Neutralisation” · Tasks A10, A11
+- “Titration” · Tasks A12, A13
 
 ## The tasks of this self-assessment
 
@@ -60,11 +60,12 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A2: exercise calciumchlorid of the page “A salt dissolves” (always the same task, on its page too: right may be remembered)
 - A3: exercise aenderung-wirkung of the page “Concentration” (always the same task, on its page too: right may be remembered)
 - A4: exercise konzentration-berechnen of the page “Concentration”
-- A5: exercise einwaage of the page “Making a solution”
-- A6: exercise verduennen-volumen of the page “Making a solution”
-- A7: exercise ammoniak-rollen of the page “Protons on the move” (always the same task, on its page too: right may be remembered)
-- A8: exercise uebergang-erkennen of the page “Protons on the move” (always the same task, on its page too: right may be remembered)
-- A9: exercise was-reagiert of the page “Neutralisation” (always the same task, on its page too: right may be remembered)
-- A10: exercise laugen-bedarf of the page “Neutralisation”
-- A11: exercise saeure-konzentration of the page “Titration”
-- A12: exercise schwefelsaeure-volumen of the page “Titration”
+- A5: exercise verduennen-volumen of the page “Making a solution”
+- A6: exercise einwaage of the page “Making a solution”
+- A7: exercise ansetzen-und-verduennen of the page “Making a solution”
+- A8: exercise ammoniak-rollen of the page “Protons on the move” (always the same task, on its page too: right may be remembered)
+- A9: exercise uebergang-erkennen of the page “Protons on the move” (always the same task, on its page too: right may be remembered)
+- A10: exercise was-reagiert of the page “Neutralisation” (always the same task, on its page too: right may be remembered)
+- A11: exercise laugen-bedarf of the page “Neutralisation”
+- A12: exercise saeure-konzentration of the page “Titration”
+- A13: exercise schwefelsaeure-volumen of the page “Titration”

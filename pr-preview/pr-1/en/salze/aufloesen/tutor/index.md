@@ -56,15 +56,15 @@ A current only flows through a liquid if charged particles move in it. So the sa
 
 ### What the water molecules do
 
-The charged particles are **ions**: sodium ions Na⁺ and chloride ions Cl⁻. They already sit in turns in
+The charged particles are **ions**: sodium ions Na⁺ and chloride ions Cl⁻. They already alternate in
 an **ionic lattice** in solid table salt.
 
 A water molecule is a **dipole**: the side with the O is slightly negative (δ−), the two H are slightly
-positive (δ+). Go through the four steps. Which side points to which ion?
+positive (δ+). Such small charges are called **partial charges**. Go through the four steps. Which side points to which ion?
 
 - **Ion**: An ion is an electrically charged particle, positive or negative.
 
-- **Ionic lattice**: In an ionic lattice, positive and negative ions sit in turns in fixed places.
+- **Ionic lattice**: In an ionic lattice, positive and negative ions alternate in fixed places.
 
 - **Dipole**: A dipole is a molecule with a slightly negative and a slightly positive side.
 
@@ -101,7 +101,7 @@ The picture is a flat model: a real lattice is three-dimensional.
 
 ### Exercise ion-wasser
 
-- Task: Four particle pictures each show one ion from Li₂S or MgF₂ in its hydration shell. Which ion is it?
+- Task: Four descriptions each show one ion from Li₂S or MgF₂ in its hydration shell. Which ion is it in each case?
 - Answer format: match each item on the left with one on the right
 - Solution: Li₂S: H point inwards – S²⁻; Li₂S: O point inwards – Li⁺; MgF₂: H point inwards – F⁻; MgF₂: O point inwards – Mg²⁺
 - Explanation: The slightly positive H point to negative ions, the slightly negative O to positive ones. Here the metals form the positive ions.

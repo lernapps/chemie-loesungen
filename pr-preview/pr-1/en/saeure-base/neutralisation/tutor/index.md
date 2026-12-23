@@ -42,10 +42,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 Acid and alkali cancel out: you describe neutralisation with equations and find out which salt forms.
 
 **What is left when acid and alkali cancel out?** Here, an **alkali** means an alkaline solution, for example sodium hydroxide solution.
-Stronger hydrochloric acid and sodium hydroxide solution are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
+More concentrated hydrochloric acid and sodium hydroxide solution are corrosive. Mix them in the right ratio and you get a neutral solution. But is it
 then just water?
-
-- **Neutralisation**: In a neutralisation, oxonium ions H₃O⁺ each give a proton to a hydroxide ion OH⁻. Both become water.
 
 ### Experiment: mix and evaporate
 
@@ -62,6 +60,8 @@ Interactive: Picture: before, H₃O⁺, Cl⁻, Na⁺ and OH⁻ are dissolved. Af
 Na⁺ and Cl⁻ do not react, they stay dissolved. Only when you evaporate the water do they join into the solid **salt**. So the salt never disappeared.
 
 - **Salt**: A salt is a substance made of positive and negative ions.
+
+- **Neutralisation**: In a neutralisation, oxonium ions H₃O⁺ each give a proton to a hydroxide ion OH⁻. Both become water.
 
 ### The reaction equation
 
@@ -80,14 +80,15 @@ Acids, alkalis and their ions:
 - calcium hydroxide Ca(OH)₂ | Ca²⁺ | calcium …
 
 The charges in the salt must cancel out. A **formula unit** is the smallest group of ions that the formula
-states: Ca(OH)₂ is one Ca²⁺ and two OH⁻. So count how many H₃O⁺ the acid provides and how many OH⁻ the
+states: Ca(OH)₂ is one Ca²⁺ and two OH⁻. Some acids give away more than one proton: HCl or HNO₃
+provides one H₃O⁺, H₂SO₄ provides two. So count how many H₃O⁺ the acid provides and how many OH⁻ the
 alkali provides. In the end both numbers must be equal:
 
 H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O
 
 ### Is the result always neutral?
 
-The solution only turns neutral if exactly equal numbers of H₃O⁺ and OH⁻ meet. Otherwise one kind is left over. The **pH value** says how acidic or alkaline a solution is. Move the slider and watch: the colour (substance) and the ratio of the ions (particles).
+The solution only turns neutral if exactly equal numbers of H₃O⁺ and OH⁻ meet. Otherwise one kind is left over. The **pH value** says how acidic or alkaline a solution is. Move the slider and watch: the colour (substance) and the ratio of the ions (particles). Also compare the two indicators, universal indicator and red cabbage juice: at the same pH value they can show different colours. So a colour only tells you something if you know the indicator.
 
 Interactive: Picture: pH scale from 0 to 14. Universal indicator is green at pH 7, yellow to red below, blue to violet above.
 

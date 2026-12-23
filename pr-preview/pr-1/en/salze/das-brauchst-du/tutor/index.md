@@ -40,7 +40,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/chemie/c/ionengitter/, https://lernapps.net/apps/map/chemie/c/partialladungen-und-dipole/, https://lernapps.net/apps/map/chemie/c/loeslichkeit/, https://lernapps.net/apps/map/chemie/c/stoffmenge-und-molare-masse/
 
 **Ionic lattices.** An **ion** is an electrically charged particle, for example Na⁺ (positive) or Cl⁻
-(negative). Opposite charges attract, like charges repel. So the ions of a solid salt sit in turns in fixed
+(negative). Opposite charges attract, like charges repel. So the ions of a solid salt alternate in fixed
 places: in an ionic lattice. The formula NaCl gives the ratio: there is one Cl⁻ for each Na⁺.
 
 **Partial charges and dipoles.** In a molecule, electrons hold the atoms together. If one atom pulls harder on

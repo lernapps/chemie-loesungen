@@ -39,9 +39,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Concentration”
 
-How strong is a solution? You calculate the concentration from amount of substance and volume.
+How concentrated is a solution? You calculate the concentration from amount of substance and volume.
 
-**How strong should our solution be?** “A bit of salt in water” is not enough if someone else is to make
+**How concentrated should our solution be?** “A bit of salt in water” is not enough if someone else is to make
 exactly the same solution. For that you need a number.
 
 ### Which glass?
@@ -53,7 +53,7 @@ exactly the same solution. For that you need a number.
 ### Set n and V
 
 Table salt solution always looks colourless. Copper sulfate solution is blue, so on these sliders you can
-see how strong it is. First change only $n$, then only $V$. Predict first: will the blue get darker or
+see how concentrated it is. First change only $n$, then only $V$. Predict first: will the blue get darker or
 paler? Then find two different settings with the same colour. What do they have in common?
 
 Interactive: Picture: a beaker of blue copper sulfate solution and two sliders for amount of substance and volume. With 0.04 mol in 200 mL, c = n / V = 0.20 mol/L. More substance in the same volume makes the solution darker, more volume with the same substance makes it paler. Hazard pictogram GHS09 (environment) at every setting, from about 0.12 mol/L also GHS05 (corrosion, serious eye damage): not at home, not down the drain.
@@ -83,7 +83,7 @@ $c = \frac{n}{V} = \frac{0.15\ \text{mol}}{0.750\ \text{L}} = 0.20\ \text{mol/L}
 
 **Remember: Looking back**
 
-Now you can say how strong a solution should be: you name the amount of substance per litre. Next you make such a solution yourself.
+Now you can say how concentrated a solution should be: you name the amount of substance per litre. Next you make such a solution yourself.
 
 ### Exercise welches-glas
 

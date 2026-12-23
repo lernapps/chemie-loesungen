@@ -44,7 +44,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧saeure-base/titration/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"chemie-loesungen","page":{"id":"titration","title":"Titration","exercises":[{"id":"ionen-verlauf","section":"uebung","numbered":false},{"id":"teilchen-verlauf","section":"uebung","numbered":false},{"id":"umschlag","section":"uebung","numbered":false},{"id":"probe","section":"uebung","numbered":false},{"id":"saeure-konzentration","section":"uebung","numbered":true},{"id":"schwefelsaeure-volumen","section":"uebung","numbered":true},{"id":"immer-neutral","section":"uebung","numbered":false}],"sections":["versuch","rechnen","uebung"]},"tutor":"saeure-base/titration/tutor/","markdown":"saeure-base/titration/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧saeure-base/titration/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"chemie-loesungen","page":{"id":"titration","title":"Titration","exercises":[{"id":"ionen-verlauf","section":"uebung","numbered":false},{"id":"teilchen-verlauf","section":"uebung","numbered":false},{"id":"umschlag","section":"uebung","numbered":false},{"id":"immer-neutral","section":"uebung","numbered":false},{"id":"probe","section":"uebung","numbered":false},{"id":"saeure-konzentration","section":"uebung","numbered":true},{"id":"schwefelsaeure-volumen","section":"uebung","numbered":true}],"sections":["versuch","rechnen","uebung"]},"tutor":"saeure-base/titration/tutor/","markdown":"saeure-base/titration/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -210,7 +210,32 @@ Rechne in drei Schritten:</p>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"umschlag","text":"Zwei Gläser enthalten gleich viel Volumen Salzsäure. Mit derselben Natronlauge braucht Glas B doppelt so viel Lauge wie Glas A. Was stimmt am Umschlag?","explanation":"Mehr Lauge heißt: mehr Säure und mehr gelöstes Kochsalz.","links":[],"hint":"Folge den Ionen: Woher kommt jedes?","type":"multiple-choice","options":[{"text":"In Glas B sind doppelt so viele Na⁺ wie in Glas A.","correct":true,"info":"Jedes Na⁺ kommt aus der Lauge."},{"text":"In Glas B waren am Anfang doppelt so viele H₃O⁺.","correct":true,"info":"Für jedes H₃O⁺ braucht es ein OH⁻."},{"text":"Glas B ist saurer als Glas A, weil seine Säure konzentrierter war.","correct":false,"info":"Am Umschlag ist in keinem Glas H₃O⁺ aus der Säure übrig."},{"text":"Dampfst du Glas B ein, bleibt nichts zurück, weil sich Säure und Lauge aufgebraucht haben.","correct":false,"info":"Aufgebraucht sind nur H₃O⁺ und OH⁻. Na⁺ und Cl⁻ sind noch da."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="60473a2a" data-block-type="number" data-block-order="14">
+<div class="explainer-block" data-block="uebung/4" data-block-id="ca75b167" data-block-type="true-false" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="immer-neutral">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-immer-neutral" data-id="immer-neutral" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7.</legend>
+<label class="question-option"><input type="radio" name="frage-immer-neutral" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-immer-neutral" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"immer-neutral","text":"Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7.","explanation":"Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer.","links":[],"hint":"Vergleiche die Stoffmengen, nicht die Volumina.","type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="60473a2a" data-block-type="number" data-block-order="15">
 <div class="explainer-exercise explainer-question" id="probe">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-probe" data-id="probe" data-type="number">
@@ -234,7 +259,7 @@ Rechne in drei Schritten:</p>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"probe","text":"Titriere oben deine Probe bis zum Umschlag (10,00 mL Salzsäure, Natronlauge 0,10 mol/L). Welche Konzentration hat die Säure? Gib drei Nachkommastellen an.","explanation":"Stoffmenge der Lauge durch Volumen der Säure.","links":[],"hint":"Berechne zuerst die Stoffmenge der Lauge.","type":"number","answer":0.124,"tolerance":0.0002,"unit":"mol/L","mistakes":[{"answer":1.24,"message":"Das ist die Stoffmenge in mmol. Teile noch durch das Volumen der Säure."},{"answer":0.081,"message":"Du hast die Volumina vertauscht. Die Stoffmenge kommt von der Lauge."},{"answer":0.12,"message":"Lies das Volumen auf zwei Nachkommastellen ab und runde erst am Ende auf drei."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/5" data-block-id="c0b50bbb" data-block-type="generated" data-block-order="15">
+<div class="explainer-block" data-block="uebung/6" data-block-id="c0b50bbb" data-block-type="generated" data-block-order="16">
 <div class="explainer-exercise explainer-generated" id="saeure-konzentration">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="explainer-live" hidden></div>
@@ -245,7 +270,7 @@ Rechne in drei Schritten:</p>
 <script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"saeure-konzentration","given":{"cl":{"oneOf":[0.1,0.2,0.5]},"vl":{"int":[8,30]},"va":{"oneOf":[10,20,25]}},"where":["vl != va","decimals(cl * vl / va) \u003c= 2"],"task":{"text":{"de":"{{va}} mL Salzsäure brauchen bis zum Umschlag {{vl}} mL Natronlauge mit {{cl}} mol/L. Welche Konzentration hat die Säure? Gib zwei Nachkommastellen an.","en":"{{va}} mL of hydrochloric acid need {{vl}} mL of sodium hydroxide solution with {{cl}} mol/L to reach the end point. What is the concentration of the acid? Give two decimal places."}},"answer":{"value":"cl * vl / va","compare":{"number":{"decimals":2,"tolerance":0.001,"unit":{"de":"mol/L","en":"mol/L"}}}},"mistakes":[{"value":"cl * va / vl","message":{"de":"Du hast die Volumina vertauscht. Die Stoffmenge kommt von der Lauge.","en":"You swapped the volumes. The amount of substance comes from the alkali."}},{"value":"cl * vl","message":{"de":"Das ist die Stoffmenge in mmol, noch keine Konzentration.","en":"That is the amount in mmol, not yet a concentration."}}],"hint":{"de":"Erst $n = c \\cdot V$ für die Lauge.","en":"First $n = c \\cdot V$ for the alkali."},"steps":[{"de":"$n = c \\cdot V$ für die Lauge: {{cl}} mol/L mal {{vl}} mL.","en":"$n = c \\cdot V$ for the alkali: {{cl}} mol/L times {{vl}} mL."},{"de":"Teile durch die {{va}} mL Säure: {{answer}} mol/L.","en":"Divide by the {{va}} mL of acid: {{answer}} mol/L."}]},"templates":{"de":{"task":"⟦va⟧ mL Salzsäure brauchen bis zum Umschlag ⟦vl⟧ mL Natronlauge mit ⟦cl⟧ mol/L. Welche Konzentration hat die Säure? Gib zwei Nachkommastellen an.","steps":["\u003cmath>\u003cmrow>\u003cmi>n\u003c/mi>\u003cmo>=\u003c/mo>\u003cmi>c\u003c/mi>\u003cmo>⋅\u003c/mo>\u003cmi>V\u003c/mi>\u003c/mrow>\u003c/math> für die Lauge: ⟦cl⟧ mol/L mal ⟦vl⟧ mL.","Teile durch die ⟦va⟧ mL Säure: ⟦answer⟧ mol/L."],"hint":"Erst \u003cmath>\u003cmrow>\u003cmi>n\u003c/mi>\u003cmo>=\u003c/mo>\u003cmi>c\u003c/mi>\u003cmo>⋅\u003c/mo>\u003cmi>V\u003c/mi>\u003c/mrow>\u003c/math> für die Lauge.","messages":["Du hast die Volumina vertauscht. Die Stoffmenge kommt von der Lauge.","Das ist die Stoffmenge in mmol, noch keine Konzentration."]}},"data":{},"seeds":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18,19,20,21,22,24,25,26,27,28,29,30,32,33,35,36,37,38,39,40,42,43,44,46,48,52,53,56,57,58,59,60,61,62,63,64,67,68,69,71,73,75,76,77,79,81,85,86,88,89,92],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/6" data-block-id="c830c215" data-block-type="generated" data-block-order="16">
+<div class="explainer-block" data-block="uebung/7" data-block-id="c830c215" data-block-type="generated" data-block-order="17">
 <div class="explainer-exercise explainer-generated" id="schwefelsaeure-volumen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="explainer-live" hidden></div>
@@ -254,31 +279,6 @@ Rechne in drei Schritten:</p>
 <li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Du titrierst 10 mL Schwefelsäure H₂SO₄ mit 0,05 mol/L. Die Natronlauge hat 0,1 mol/L. Wie viele mL Lauge brauchst du bis zum Umschlag? Gib höchstens eine Nachkommastelle an.</p><details class="explainer-hint"><summary>Tipp</summary><p>Ein H₂SO₄ gibt zwei Protonen ab.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Stoffmenge der Säure: 0,05 mol/L mal 10 mL.</li><li>Doppelt so viel OH⁻, dann durch 0,1 mol/L teilen: 10 mL.</li></ol><p><strong>Richtige Antwort:</strong> 10 mL</p></details></li>
 <li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Du titrierst 20 mL Schwefelsäure H₂SO₄ mit 0,1 mol/L. Die Natronlauge hat 0,5 mol/L. Wie viele mL Lauge brauchst du bis zum Umschlag? Gib höchstens eine Nachkommastelle an.</p><details class="explainer-hint"><summary>Tipp</summary><p>Ein H₂SO₄ gibt zwei Protonen ab.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Stoffmenge der Säure: 0,1 mol/L mal 20 mL.</li><li>Doppelt so viel OH⁻, dann durch 0,5 mol/L teilen: 8 mL.</li></ol><p><strong>Richtige Antwort:</strong> 8 mL</p></details></li></ol>
 <script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"schwefelsaeure-volumen","given":{"ca":{"oneOf":[0.05,0.1,0.15,0.2]},"va":{"oneOf":[10,20,25]},"cl":{"oneOf":[0.1,0.2,0.5]}},"where":["decimals(2 * ca * va / cl) \u003c= 1"],"task":{"text":{"de":"Du titrierst {{va}} mL Schwefelsäure H₂SO₄ mit {{ca}} mol/L. Die Natronlauge hat {{cl}} mol/L. Wie viele mL Lauge brauchst du bis zum Umschlag? Gib höchstens eine Nachkommastelle an.","en":"You titrate {{va}} mL of sulfuric acid H₂SO₄ with {{ca}} mol/L. The sodium hydroxide solution has {{cl}} mol/L. How many mL of alkali do you need to reach the end point? Give at most one decimal place."}},"answer":{"value":"2 * ca * va / cl","compare":{"number":{"decimals":1,"unit":{"de":"mL","en":"mL"}}}},"mistakes":[{"value":"ca * va / cl","message":{"de":"Schau in die Gleichung: Wie viele NaOH braucht ein H₂SO₄?","en":"Look at the equation: how many NaOH does one H₂SO₄ need?"}},{"value":"ca * va / (2 * cl)","message":{"de":"Du hast durch die Zahl der Protonen geteilt. Braucht die Säure mehr oder weniger Lauge?","en":"You divided by the number of protons. Does the acid need more alkali or less?"}}],"hint":{"de":"Ein H₂SO₄ gibt zwei Protonen ab.","en":"One H₂SO₄ gives away two protons."},"steps":[{"de":"Stoffmenge der Säure: {{ca}} mol/L mal {{va}} mL.","en":"Amount of acid: {{ca}} mol/L times {{va}} mL."},{"de":"Doppelt so viel OH⁻, dann durch {{cl}} mol/L teilen: {{answer}} mL.","en":"Twice as much OH⁻, then divide by {{cl}} mol/L: {{answer}} mL."}]},"templates":{"de":{"task":"Du titrierst ⟦va⟧ mL Schwefelsäure H₂SO₄ mit ⟦ca⟧ mol/L. Die Natronlauge hat ⟦cl⟧ mol/L. Wie viele mL Lauge brauchst du bis zum Umschlag? Gib höchstens eine Nachkommastelle an.","steps":["Stoffmenge der Säure: ⟦ca⟧ mol/L mal ⟦va⟧ mL.","Doppelt so viel OH⁻, dann durch ⟦cl⟧ mol/L teilen: ⟦answer⟧ mL."],"hint":"Ein H₂SO₄ gibt zwei Protonen ab.","messages":["Schau in die Gleichung: Wie viele NaOH braucht ein H₂SO₄?","Du hast durch die Zahl der Protonen geteilt. Braucht die Säure mehr oder weniger Lauge?"]}},"data":{},"seeds":[1,2,3,4,5,6,7,8,9,10,11,12,13,15,17,18,21,24,25,26,32,38,40,42,44,47,51,52,62,73,74,75,94,101,133,252],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
-</div>
-</div>
-<div class="explainer-block" data-block="uebung/7" data-block-id="ca75b167" data-block-type="true-false" data-block-order="17">
-<div class="explainer-exercise explainer-question" id="immer-neutral">
-<p class="explainer-exercise-label">Aufgabe</p>
-<div class="question" id="frage-immer-neutral" data-id="immer-neutral" data-type="true-false">
-<form class="question-form" novalidate>
-<fieldset>
-<legend class="question-text">Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7.</legend>
-<label class="question-option"><input type="radio" name="frage-immer-neutral" value="true"> <span>Stimmt</span></label>
-<label class="question-option"><input type="radio" name="frage-immer-neutral" value="false"> <span>Stimmt nicht</span></label>
-</fieldset>
-<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
-<div class="question-reveal" hidden>
-<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
-<p class="question-explanation">Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer.</p>
-</div>
-<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
-</form>
-</div>
-<details class="explainer-solution"><summary>Lösung</summary>
-<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
-<p class="question-explanation">Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer.</p>
-</details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"immer-neutral","text":"Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7.","explanation":"Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer.","links":[],"hint":"Vergleiche die Stoffmengen, nicht die Volumina.","type":"true-false","answer":false},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="uebung/8" data-block-id="17bce190" data-block-type="note" data-block-order="18">
@@ -331,7 +331,7 @@ Rechne in drei Schritten:</p>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"chemie-loesungen","app":"Salze, Säuren und Laugen in Wasser","root":"../../","repository":"lernapps/chemie-loesungen","revision":"ea7fc7b","page":{"title":"Titration","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"chemie-loesungen","app":"Salze, Säuren und Laugen in Wasser","root":"../../","repository":"lernapps/chemie-loesungen","revision":"b86e637","page":{"title":"Titration","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

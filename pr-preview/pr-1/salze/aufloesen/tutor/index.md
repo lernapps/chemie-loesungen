@@ -60,7 +60,7 @@ Die geladenen Teilchen sind **Ionen**: Natrium-Ionen Na⁺ und Chlorid-Ionen Cl�
 sitzen sie abwechselnd im **Ionengitter**.
 
 Ein Wasser-Molekül ist ein **Dipol**: Die Seite mit dem O ist ein wenig negativ (δ−), die beiden H sind ein
-wenig positiv (δ+). Gehe die vier Schritte durch. Welche Seite zeigt zu welchem Ion?
+wenig positiv (δ+). Solche kleinen Ladungen heißen **Partialladungen**. Gehe die vier Schritte durch. Welche Seite zeigt zu welchem Ion?
 
 - **Ion**: Ein Ion ist ein elektrisch geladenes Teilchen, positiv oder negativ.
 
@@ -101,7 +101,7 @@ Das Bild ist ein flaches Modell: Ein echtes Gitter ist räumlich.
 
 ### Aufgabe ion-wasser
 
-- Aufgabe: Vier Teilchenbilder zeigen je ein Ion aus Li₂S oder MgF₂ in seiner Hydrathülle. Welches Ion ist es?
+- Aufgabe: Vier Beschreibungen zeigen je ein Ion aus Li₂S oder MgF₂ in seiner Hydrathülle. Welches Ion ist es jeweils?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Li₂S: H zeigen nach innen – S²⁻; Li₂S: O zeigen nach innen – Li⁺; MgF₂: H zeigen nach innen – F⁻; MgF₂: O zeigen nach innen – Mg²⁺
 - Erklärung: Die etwas positiven H zeigen zu negativen Ionen, das etwas negative O zu positiven. Metalle bilden hier die positiven Ionen.
@@ -136,10 +136,10 @@ Das Bild ist ein flaches Modell: Ein echtes Gitter ist räumlich.
 
 ### Aufgabe benzin
 
-- Aufgabe: In Benzin löst sich Kochsalz fast nicht. Benzin-Moleküle haben fast keine Teilladungen. Warum bleibt der Kristall liegen?
+- Aufgabe: In Benzin löst sich Kochsalz fast nicht. Benzin-Moleküle haben fast keine Partialladungen. Warum bleibt der Kristall liegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Ionen im Kristall werden kaum angezogen und bleiben zusammen. – Ohne Teilladungen halten die Moleküle kein Ion fest genug, um es aus dem Gitter zu holen.
+  - ✓ Die Ionen im Kristall werden kaum angezogen und bleiben zusammen. – Ohne Partialladungen halten die Moleküle kein Ion fest genug, um es aus dem Gitter zu holen.
   - ✗ Festes Salz hat noch keine Ionen. Nur Wasser macht welche. – Die Ionen sitzen schon im Gitter. Wasser trennt sie nur.
   - ✗ Benzin ist zu kalt, um das Salz zu schmelzen. – Lösen ist kein Schmelzen. Es kommt darauf an, wer die Ionen anzieht.
   - ✗ Die Ionen lösen sich, bleiben aber unsichtbar am Boden. – Dann wäre der Kristall verschwunden. Er ist aber noch zu sehen.

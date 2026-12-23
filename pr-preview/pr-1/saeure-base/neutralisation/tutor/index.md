@@ -42,11 +42,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Säure und Lauge heben sich auf: Du beschreibst die Neutralisation mit Gleichungen und findest heraus, welches Salz entsteht.
 
 **Was bleibt übrig, wenn sich Säure und Lauge aufheben?** Eine **Lauge** ist eine alkalische Lösung, zum Beispiel Natronlauge.
-Stärkere Salzsäure und Natronlauge sind ätzend.
+Höher konzentrierte Salzsäure und Natronlauge sind ätzend.
 Mischst du sie im richtigen Verhältnis, entsteht eine neutrale Lösung. Doch ist es dann nur
 noch Wasser?
-
-- **Neutralisation**: Bei einer Neutralisation geben Oxonium-Ionen H₃O⁺ je ein Proton an Hydroxid-Ionen OH⁻. Aus beiden wird Wasser.
 
 ### Versuch: mischen und eindampfen
 
@@ -63,6 +61,8 @@ Interaktiv: Bild: Vorher sind H₃O⁺, Cl⁻, Na⁺ und OH⁻ gelöst. Nachher 
 Na⁺ und Cl⁻ reagieren nicht, sie bleiben gelöst. Erst beim Eindampfen lagern sie sich zum festen **Salz** zusammen. Das Salz ist also nie verschwunden.
 
 - **Salz**: Ein Salz ist ein Stoff aus positiven und negativen Ionen.
+
+- **Neutralisation**: Bei einer Neutralisation geben Oxonium-Ionen H₃O⁺ je ein Proton an Hydroxid-Ionen OH⁻. Aus beiden wird Wasser.
 
 ### Die Reaktionsgleichung
 
@@ -81,14 +81,15 @@ Säuren, Laugen und ihre Ionen:
 - Calciumhydroxid Ca(OH)₂ | Ca²⁺ | Calcium …
 
 Die Ladungen im Salz müssen sich aufheben. Eine **Formeleinheit** ist die kleinste Ionengruppe, die die
-Formel angibt: Ca(OH)₂ sind ein Ca²⁺ und zwei OH⁻. Zähle deshalb, wie viele H₃O⁺ die Säure liefert und
+Formel angibt: Ca(OH)₂ sind ein Ca²⁺ und zwei OH⁻. Manche Säuren geben mehr als ein Proton ab: Aus HCl
+oder HNO₃ wird ein H₃O⁺, aus H₂SO₄ werden zwei. Zähle deshalb, wie viele H₃O⁺ die Säure liefert und
 wie viele OH⁻ die Lauge. Beide Zahlen müssen am Ende gleich sein:
 
 H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O
 
 ### Ist das Ergebnis immer neutral?
 
-Neutral wird die Lösung nur, wenn genau gleich viele H₃O⁺ und OH⁻ zusammenkommen. Sonst bleibt eine Sorte übrig. Der **pH-Wert** sagt, wie sauer oder alkalisch eine Lösung ist. Schiebe den Regler und beobachte: die Farbe (Stoff) und das Verhältnis der Ionen (Teilchen).
+Neutral wird die Lösung nur, wenn genau gleich viele H₃O⁺ und OH⁻ zusammenkommen. Sonst bleibt eine Sorte übrig. Der **pH-Wert** sagt, wie sauer oder alkalisch eine Lösung ist. Schiebe den Regler und beobachte: die Farbe (Stoff) und das Verhältnis der Ionen (Teilchen). Vergleiche auch die beiden Indikatoren, Universalindikator und Rotkohlsaft: Bei gleichem pH-Wert können sie verschiedene Farben haben. Eine Farbe sagt dir also erst etwas, wenn du den Indikator kennst.
 
 Interaktiv: Bild: pH-Skala von 0 bis 14. Universalindikator ist bei pH 7 grün, darunter gelb bis rot, darüber blau bis violett.
 
@@ -194,7 +195,7 @@ Nr. | l.formel | k | s.formel | Lösung | F1 | F2
 
 ### Aufgabe ungleiche-mengen
 
-- Aufgabe: Du mischst Salpetersäure mit 0,020 mol HNO₃ und Kalilauge mit 0,030 mol KOH und gibst Universalindikator dazu. Welche Farbe erwartest du?
+- Aufgabe: Du mischst Salpetersäure mit 0,020 mol HNO₃ und Kalilauge (Kaliumhydroxid-Lösung) mit 0,030 mol KOH und gibst Universalindikator dazu. Welche Farbe erwartest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Grün, denn bei jeder Neutralisation entsteht pH 7. – Vergleiche, wie viele H₃O⁺ und OH⁻ zusammenkommen.

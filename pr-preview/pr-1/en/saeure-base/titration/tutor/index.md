@@ -93,13 +93,13 @@ $c = \frac{3.0\ \text{mmol}}{20.00\ \text{mL}} = 0.15\ \text{mol/L}$
 
 - Exercise `umschlag` (below)
 
+- Exercise `immer-neutral` (below)
+
 - Exercise `probe` (below)
 
 - Exercise `saeure-konzentration` (below)
 
 - Exercise `schwefelsaeure-volumen` (below)
-
-- Exercise `immer-neutral` (below)
 
 **Remember: Looking back**
 
@@ -136,6 +136,15 @@ The unknown acid is now a known one: you measured how much alkali it takes to re
 - Explanation: More alkali means more acid and more dissolved table salt.
 - The app's hint: Follow the ions: where does each come from?
 - Link: [../?via=tutor#umschlag](../?via=tutor#umschlag)
+
+### Exercise immer-neutral
+
+- Task: You mix 25.00 mL of hydrochloric acid with 0.20 mol/L and 25.00 mL of sodium hydroxide solution with 0.10 mol/L. Equal volumes and a neutralisation: so afterwards the solution has pH 7.
+- Answer format: choose “true” or “false”
+- Solution: The statement is false.
+- Explanation: The acid is more concentrated, so H₃O⁺ is left over: the solution is acidic.
+- The app's hint: Compare the amounts of substance, not the volumes.
+- Link: [../?via=tutor#immer-neutral](../?via=tutor#immer-neutral)
 
 ### Exercise probe
 
@@ -288,12 +297,3 @@ No. | va | ca | cl | Solution | F1 | F2
 35 | 25 | 0.15 | 0.1 | 75 mL | 37.5 | 18.75
 36 | 10 | 0.2 | 0.5 | 8 mL | 4 | 2
 ```
-
-### Exercise immer-neutral
-
-- Task: You mix 25.00 mL of hydrochloric acid with 0.20 mol/L and 25.00 mL of sodium hydroxide solution with 0.10 mol/L. Equal volumes and a neutralisation: so afterwards the solution has pH 7.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: The acid is more concentrated, so H₃O⁺ is left over: the solution is acidic.
-- The app's hint: Compare the amounts of substance, not the volumes.
-- Link: [../?via=tutor#immer-neutral](../?via=tutor#immer-neutral)

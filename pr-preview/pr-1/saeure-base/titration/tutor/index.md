@@ -93,13 +93,13 @@ $c = \frac{3{,}0\ \text{mmol}}{20{,}00\ \text{mL}} = 0{,}15\ \text{mol/L}$
 
 - Aufgabe `umschlag` (unten)
 
+- Aufgabe `immer-neutral` (unten)
+
 - Aufgabe `probe` (unten)
 
 - Aufgabe `saeure-konzentration` (unten)
 
 - Aufgabe `schwefelsaeure-volumen` (unten)
-
-- Aufgabe `immer-neutral` (unten)
 
 **Merke: Rückblick**
 
@@ -136,6 +136,15 @@ Aus der unbekannten Säure ist eine bekannte geworden: Du hast gemessen, wie vie
 - Erklärung: Mehr Lauge heißt: mehr Säure und mehr gelöstes Kochsalz.
 - Tipp der App: Folge den Ionen: Woher kommt jedes?
 - Link: [../?via=tutor#umschlag](../?via=tutor#umschlag)
+
+### Aufgabe immer-neutral
+
+- Aufgabe: Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer.
+- Tipp der App: Vergleiche die Stoffmengen, nicht die Volumina.
+- Link: [../?via=tutor#immer-neutral](../?via=tutor#immer-neutral)
 
 ### Aufgabe probe
 
@@ -288,12 +297,3 @@ Nr. | va | ca | cl | Lösung | F1 | F2
 35 | 25 | 0,15 | 0,1 | 75 mL | 37,5 | 18,75
 36 | 10 | 0,2 | 0,5 | 8 mL | 4 | 2
 ```
-
-### Aufgabe immer-neutral
-
-- Aufgabe: Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer.
-- Tipp der App: Vergleiche die Stoffmengen, nicht die Volumina.
-- Link: [../?via=tutor#immer-neutral](../?via=tutor#immer-neutral)

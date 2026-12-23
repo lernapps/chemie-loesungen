@@ -39,9 +39,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Konzentration“
 
-Wie stark ist eine Lösung? Du berechnest die Konzentration aus Stoffmenge und Volumen.
+Wie konzentriert ist eine Lösung? Du berechnest die Konzentration aus Stoffmenge und Volumen.
 
-**Wie stark soll unsere Lösung sein?** „Ein bisschen Salz in Wasser“ reicht nicht, wenn jemand anderes genau
+**Wie konzentriert soll unsere Lösung sein?** „Ein bisschen Salz in Wasser“ reicht nicht, wenn jemand anderes genau
 dieselbe Lösung herstellen soll. Dafür brauchst du eine Zahl.
 
 ### Welches Glas?
@@ -53,7 +53,7 @@ dieselbe Lösung herstellen soll. Dafür brauchst du eine Zahl.
 ### Stelle n und V ein
 
 Kochsalzlösung sieht immer farblos aus. Kupfersulfat-Lösung ist blau, deshalb siehst du hier am Regler,
-wie stark sie ist. Ändere erst nur $n$, dann nur $V$. Sage vorher: Wird das Blau dunkler oder heller?
+wie konzentriert sie ist. Ändere erst nur $n$, dann nur $V$. Sage vorher: Wird das Blau dunkler oder heller?
 Finde danach zwei verschiedene Einstellungen mit derselben Farbe. Was haben sie gemeinsam?
 
 Interaktiv: Bild: Becherglas mit blauer Kupfersulfat-Lösung, zwei Regler für Stoffmenge und Volumen. Bei 0,04 mol in 200 mL ist c = n / V = 0,20 mol/L. Mehr Stoff bei gleichem Volumen macht die Lösung dunkler, mehr Volumen bei gleichem Stoff macht sie heller. Gefahrenzeichen GHS09 (Umwelt) bei jeder Einstellung, ab etwa 0,12 mol/L auch GHS05 (Ätzwirkung, schwere Augenschäden): nicht zu Hause, nicht in den Abfluss.
@@ -83,7 +83,7 @@ $c = \frac{n}{V} = \frac{0{,}15\ \text{mol}}{0{,}750\ \text{L}} = 0{,}20\ \text{
 
 **Merke: Rückblick**
 
-Jetzt kannst du sagen, wie stark eine Lösung sein soll: Du nennst die Stoffmenge je Liter. Als Nächstes stellst du so eine Lösung selbst her.
+Jetzt kannst du sagen, wie konzentriert eine Lösung sein soll: Du nennst die Stoffmenge je Liter. Als Nächstes stellst du so eine Lösung selbst her.
 
 ### Aufgabe welches-glas
 

@@ -44,7 +44,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Ein Salz löst sich“ · Aufgaben A1, A2
 - „Konzentration“ · Aufgaben A3, A4
-- „Eine Lösung herstellen“ · Aufgaben A5, A6
+- „Eine Lösung herstellen“ · Aufgaben A5, A6, A7
 
 ### Kapitel „Säure trifft Lauge“
 
@@ -60,5 +60,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe calciumchlorid der Seite „Ein Salz löst sich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe aenderung-wirkung der Seite „Konzentration“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe konzentration-berechnen der Seite „Konzentration“
-- A5: Aufgabe einwaage der Seite „Eine Lösung herstellen“
-- A6: Aufgabe verduennen-volumen der Seite „Eine Lösung herstellen“
+- A5: Aufgabe verduennen-volumen der Seite „Eine Lösung herstellen“
+- A6: Aufgabe einwaage der Seite „Eine Lösung herstellen“
+- A7: Aufgabe ansetzen-und-verduennen der Seite „Eine Lösung herstellen“

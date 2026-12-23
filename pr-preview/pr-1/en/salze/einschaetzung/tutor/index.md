@@ -44,7 +44,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “What you need here”
 - “A salt dissolves” · Tasks A1, A2
 - “Concentration” · Tasks A3, A4
-- “Making a solution” · Tasks A5, A6
+- “Making a solution” · Tasks A5, A6, A7
 
 ### Chapter “Acid meets alkali”
 
@@ -60,5 +60,6 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A2: exercise calciumchlorid of the page “A salt dissolves” (always the same task, on its page too: right may be remembered)
 - A3: exercise aenderung-wirkung of the page “Concentration” (always the same task, on its page too: right may be remembered)
 - A4: exercise konzentration-berechnen of the page “Concentration”
-- A5: exercise einwaage of the page “Making a solution”
-- A6: exercise verduennen-volumen of the page “Making a solution”
+- A5: exercise verduennen-volumen of the page “Making a solution”
+- A6: exercise einwaage of the page “Making a solution”
+- A7: exercise ansetzen-und-verduennen of the page “Making a solution”

@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=brom-base`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=freies-proton`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/saeure-base/protonen/?via=tutor#brom-base`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/saeure-base/protonen/?via=tutor#freies-proton`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -83,6 +83,8 @@ Interactive: Picture: before, H₃O⁺, Cl⁻, Na⁺ and OH⁻ are dissolved. Af
 
 ### Exercises
 
+- Exercise `freies-proton` (below)
+
 - Exercise `brom-base` (below)
 
 - Exercise `ammoniak-rollen` (below)
@@ -91,11 +93,18 @@ Interactive: Picture: before, H₃O⁺, Cl⁻, Na⁺ and OH⁻ are dissolved. Af
 
 - Exercise `uebergang-erkennen` (below)
 
-- Exercise `freies-proton` (below)
-
 **Remember: Looking back**
 
 You have recognised acids and bases by what they do: the acid gives away a proton, the base takes it up. Water can take up a proton, and H₃O⁺ and OH⁻ form water again.
+
+### Exercise freies-proton
+
+- Task: In hydrochloric acid many single H⁺ swim freely between the water molecules.
+- Answer format: choose “true” or “false”
+- Solution: The statement is false.
+- Explanation: A proton does not stay alone. A water molecule takes it up, and an oxonium ion forms.
+- The app's hint: Which particle takes the proton from HCl?
+- Link: [../?via=tutor#freies-proton](../?via=tutor#freies-proton)
 
 ### Exercise brom-base
 
@@ -114,7 +123,7 @@ You have recognised acids and bases by what they do: the acid gives away a proto
 
 - Task: The gases ammonia and hydrogen chloride form a white smoke of a salt: NH₃ + HCl → NH₄⁺ + Cl⁻. Which role does each particle have?
 - Answer format: match each item on the left with one on the right
-- Solution: HCl – gives away a proton; NH₃ – takes up a proton; NH₄⁺ – formed by taking up; Cl⁻ – left after giving
+- Solution: HCl – gives away a proton; NH₃ – takes up a proton; NH₄⁺ – formed when a proton is taken up; Cl⁻ – left after a proton is given away
 - Explanation: No water is involved here, and still a proton moves: from the acid HCl to the base NH₃.
 - The app's hint: Which particle loses an H?
 - Link: [../?via=tutor#ammoniak-rollen](../?via=tutor#ammoniak-rollen)
@@ -135,7 +144,7 @@ You have recognised acids and bases by what they do: the acid gives away a proto
 
 ### Exercise uebergang-erkennen
 
-- Task: In which of these does a proton move from one particle to another?
+- Task: In which of these does a proton move from one particle to another? (e⁻ stands for an electron.)
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ HNO₃ + H₂O → H₃O⁺ + NO₃⁻ – The H⁺ goes from HNO₃ to water.
@@ -146,12 +155,3 @@ You have recognised acids and bases by what they do: the acid gives away a proto
 - Explanation: In a proton transfer one particle ends up with one H less and another with one H more.
 - The app's hint: Look for an H that changes its place.
 - Link: [../?via=tutor#uebergang-erkennen](../?via=tutor#uebergang-erkennen)
-
-### Exercise freies-proton
-
-- Task: In hydrochloric acid many single H⁺ swim freely between the water molecules.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: A proton does not stay alone. A water molecule takes it up, and an oxonium ion forms.
-- The app's hint: Which particle takes the proton from HCl?
-- Link: [../?via=tutor#freies-proton](../?via=tutor#freies-proton)

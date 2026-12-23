@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=brom-base`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=freies-proton`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/saeure-base/protonen/?via=tutor#brom-base`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/saeure-base/protonen/?via=tutor#freies-proton`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -83,6 +83,8 @@ Interaktiv: Bild: Vorher sind H₃O⁺, Cl⁻, Na⁺ und OH⁻ gelöst. Nachher 
 
 ### Aufgaben
 
+- Aufgabe `freies-proton` (unten)
+
 - Aufgabe `brom-base` (unten)
 
 - Aufgabe `ammoniak-rollen` (unten)
@@ -91,11 +93,18 @@ Interaktiv: Bild: Vorher sind H₃O⁺, Cl⁻, Na⁺ und OH⁻ gelöst. Nachher 
 
 - Aufgabe `uebergang-erkennen` (unten)
 
-- Aufgabe `freies-proton` (unten)
-
 **Merke: Rückblick**
 
 Du hast Säuren und Basen daran erkannt, was sie tun: Die Säure gibt ein Proton ab, die Base nimmt es auf. Wasser kann ein Proton aufnehmen, und aus H₃O⁺ und OH⁻ entsteht wieder Wasser.
+
+### Aufgabe freies-proton
+
+- Aufgabe: In Salzsäure schwimmen viele einzelne H⁺ frei zwischen den Wasser-Molekülen.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Ein Proton bleibt nicht allein. Ein Wasser-Molekül nimmt es auf, und es entsteht ein Oxonium-Ion.
+- Tipp der App: Wer nimmt das Proton von HCl auf?
+- Link: [../?via=tutor#freies-proton](../?via=tutor#freies-proton)
 
 ### Aufgabe brom-base
 
@@ -135,7 +144,7 @@ Du hast Säuren und Basen daran erkannt, was sie tun: Die Säure gibt ein Proton
 
 ### Aufgabe uebergang-erkennen
 
-- Aufgabe: Bei welchen Vorgängen wandert ein Proton von einem Teilchen zu einem anderen?
+- Aufgabe: Bei welchen Vorgängen wandert ein Proton von einem Teilchen zu einem anderen? (e⁻ steht für ein Elektron.)
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ HNO₃ + H₂O → H₃O⁺ + NO₃⁻ – Das H⁺ geht von HNO₃ zum Wasser.
@@ -146,12 +155,3 @@ Du hast Säuren und Basen daran erkannt, was sie tun: Die Säure gibt ein Proton
 - Erklärung: Bei einem Protonenübergang hat nachher ein Teilchen ein H weniger und ein anderes ein H mehr.
 - Tipp der App: Suche, wo ein H den Platz wechselt.
 - Link: [../?via=tutor#uebergang-erkennen](../?via=tutor#uebergang-erkennen)
-
-### Aufgabe freies-proton
-
-- Aufgabe: In Salzsäure schwimmen viele einzelne H⁺ frei zwischen den Wasser-Molekülen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Ein Proton bleibt nicht allein. Ein Wasser-Molekül nimmt es auf, und es entsteht ein Oxonium-Ion.
-- Tipp der App: Wer nimmt das Proton von HCl auf?
-- Link: [../?via=tutor#freies-proton](../?via=tutor#freies-proton)
