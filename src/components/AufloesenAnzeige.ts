@@ -23,7 +23,7 @@ export interface Wasser extends Punkt {
 export const BREITE = 340;
 export const HOEHE = 230;
 export const SCHRITTE = 4;
-export const RADIUS: Record<Art, number> = { na: 11, cl: 18 };
+export const RADIUS: Record<Art, number> = { na: 15, cl: 15 };
 export const O_RADIUS = 7;
 export const H_RADIUS = 3.6;
 const OH = 10;
@@ -76,7 +76,7 @@ function ausrichten(ion: Punkt, art: Art, grad: number, d: number, an: number): 
 }
 
 function huelle(ion: Punkt, art: Art, an: number): Wasser[] {
-  const d = art === "na" ? 25 : 31;
+  const d = art === "na" ? 26 : 29;
   return [225, 315, 45, 135].map((grad) => ausrichten(ion, art, grad, d, an));
 }
 
@@ -96,7 +96,7 @@ function frei(): Wasser[] {
     .map((p, i) => ({ p, i }))
     .sort((a, b) => zufall(a.i) - zufall(b.i))
     .slice(0, GITTER.length * JE_ION)
-    .map(({ p, i }) => ({ ...p, winkel: Math.round(zufall(i + 1) * 360) }));
+    .map(({ p, i }) => ({ ...p, winkel: Math.round(zufall(i + 20) * 360) }));
 }
 
 /** 4 free places per ion, the nearest ones first, so that molecules move short ways. */
@@ -131,7 +131,7 @@ export function stand(schritt: number): { ionen: Ion[]; wasser: Wasser[] } {
     if (s === 0) return eigene;
     const { c, r } = GITTER[i]!;
     const offen = seiten(c, r);
-    const d = ion.art === "na" ? 23 : 31;
+    const d = ion.art === "na" ? 24 : 29;
     return eigene.map((w, k) => (offen[k] === undefined ? w : ausrichten(ion, ion.art, offen[k], d, i)));
   });
   return { ionen, wasser };

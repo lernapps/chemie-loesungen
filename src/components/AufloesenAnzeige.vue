@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Water molecules pull ions out of the crystal and surround them: 4 steps on the particle level. Shows only, no
-// answer. Geometry in AufloesenAnzeige.ts; level mark and balls in the style of TitrationAnzeige (lernapps/apps#428).
+// answer. Geometry in AufloesenAnzeige.ts; ion colours, size and labels as in C-01 (model `ion`), level mark as in TitrationAnzeige (lernapps/apps#428).
 import { computed, ref, useId } from "vue";
 import {
   BREITE,
@@ -80,7 +80,7 @@ function gehe(delta: number): void {
         :style="{ transform: `translate(${ion.x}px, ${ion.y}px)` }"
       >
         <circle :class="`aufloesen-${ion.art}`" :r="RADIUS[ion.art]" />
-        <text :class="`aufloesen-name-${ion.art}`">{{ NAMEN[ion.art] }}</text>
+        <text>{{ NAMEN[ion.art] }}</text>
       </g>
     </svg>
     <p class="aufloesen-legende">
@@ -137,29 +137,24 @@ function gehe(delta: number): void {
 }
 /* second mark besides the colour: size and the name on each ion */
 .aufloesen-o {
-  fill: #e57373;
+  fill: #c62828;
 }
 .aufloesen-h {
   fill: #ffffff;
 }
 .aufloesen-na {
-  fill: #a78bfa;
+  fill: #7e57c2;
 }
 .aufloesen-cl {
-  fill: #4fb286;
+  fill: #2e7d32;
 }
-/* the names sit on light balls in both modes, so they are always dark */
+/* white on the dark ion colours of C-01, in both modes */
 .aufloesen-bild text {
-  fill: #111111;
+  fill: #ffffff;
   font-weight: 700;
+  font-size: 12px;
   text-anchor: middle;
   dominant-baseline: central;
-}
-.aufloesen-name-na {
-  font-size: 10px;
-}
-.aufloesen-name-cl {
-  font-size: 13px;
 }
 .aufloesen-legende {
   display: flex;
