@@ -163,3 +163,70 @@ Ohne schwierigen Schluss: Kapitel 1.
 - Fachliche Richtigkeit, Gefahrenangaben, Bildrechte: Sache der Fachprüfung (`.vibe/pruefung-fach.md`).
 - `lernapps check` nicht ausgeführt; `vp test` läuft (67 Tests bestanden).
 - Die Lernlandkarte nur für die vier iCan-Sätze und `requires` gelesen.
+
+## Nachprüfung der behobenen Stellen
+
+Stand: `origin/work` bei `5adc59a`, 2026-12-23. Prüfer: neuer Agent (Modell Fable 5.2), an der App und an der
+Behebung nicht beteiligt. Eng: nur `git diff 3310dcb 5adc59a` (M1, M2 und die umgesetzten kleinen Punkte), keine
+zweite Gesamtprüfung. Geprüft und berichtet, **nichts am Inhalt geändert**.
+
+Vorgehen: Diff gelesen; App mit `vp dev` gestartet, in Chromium (Playwright, 1280 px) die beiden neuen Aufgaben auf
+Deutsch und Englisch je dreimal gelöst, jeden hinterlegten Fehler und einen freien Fehler eingegeben, Tipp und Lösung
+geöffnet; die verschobenen Aufgaben `freies-proton` und `immer-neutral` je falsch und richtig beantwortet; die
+Reihenfolge der Aufgaben und der Blöcke auf allen geänderten Seiten im gerenderten Dokument abgelesen. Alle
+Wertekombinationen der beiden neuen Generatoren nachgerechnet (1727 und 18). `vp test`: 72 bestanden.
+`lernapps check`: keine Fehler, keine Warnungen, 5 Hinweise `explainer-text-load`.
+
+### Urteil
+
+**Beide Auflagen sind erfüllt. Kein Muss-Fund mehr.**
+
+| Fund | Stand | Beleg |
+|---|---|---|
+| M1 Kapitel 1 ohne schwierigen Schluss | behoben | `loesung-herstellen`: `ueber-den-strich` (mittel) > `verduennen-schritte` (leicht bis mittel) > `entnahme-volumen` (mittel, Umkehrung nach V, neu) > `verduennen-volumen` (mittel) > `einwaage` (schwer) > `ansetzen-und-verduennen` (schwer, drei Schritte, verbindet Einwaage und Verdünnen, neu). Steigt ohne Sprung, das Kapitel endet mit der schwersten Aufgabe. `teilprobe` ist entfallen. |
+| M2 `neutralisation` erklärt vor dem Versuch | behoben | Reihenfolge im Dokument: Einleitung mit offener Frage, Versuch, „Was passiert mit den Ionen?“ mit Bild, Definition „Salz“, dann erst Definition „Neutralisation“. |
+
+Die neuen Aufgaben im Einzelnen:
+
+- `entnahme-volumen`: 18 Wertekombinationen, alle Ergebnisse ganze mL (20 bis 500). Die drei Fehler (Liter statt
+  mL, malgenommen, als wären es 1 mol/L) fallen nie mit dem Ergebnis oder untereinander zusammen; jede Meldung
+  nennt den Gedanken und verrät das Ergebnis nicht. Schließt die Lücke „Umkehrung nach V“ aus Tabelle 1.
+- `ansetzen-und-verduennen`: 1727 Wertekombinationen, Ergebnisse 0,010 bis 0,225 mol/L, erste Lösung höchstens
+  1 mol/L. Kein hinterlegter Fehler liegt innerhalb der Toleranz des Ergebnisses. Vier Fehler mit eigener Meldung
+  (vor dem Verdünnen, mL statt L, mit Gramm weitergerechnet, Volumina vertauscht). `naiv` für beide neuen
+  Generatoren steht in `test/naiv.test.ts`. Die Selbsteinschätzung von Kapitel 1 nennt die neue Aufgabe.
+- Englisch: beide Aufgaben vollständig, Dezimalpunkt, Meldungen gleichwertig.
+- 360 px: kein Überlauf auf `loesung-herstellen`. Keine Fehler in der Konsole.
+
+Kleine Punkte aus „Kann später“:
+
+| Nr. | Stand |
+|---|---|
+| 2 letzte Übung leichter | behoben: `freies-proton` steht am Anfang von `protonen`, `immer-neutral` vor `probe`; `titration` endet mit `schwefelsaeure-volumen` |
+| 3 derselbe Gedanke zweimal | zur Hälfte: `teilprobe` ersetzt durch `entnahme-volumen`; `ungleiche-mengen` und `immer-neutral` bleiben beide (vertretbar, andere Form und Seite) |
+| 6 „Teilchenbilder“ ohne Bilder | behoben („Vier Beschreibungen …“) |
+| 7 Begriffe | behoben: „Partialladungen“ eingeführt und einheitlich, „konzentriert“ / „verdünnt“ statt „stark“ / „dünn“ in beiden Sprachen |
+| 9 „e⁻“ unerklärt | behoben (Klammer in der Aufgabe) |
+| 10 zwei Protonen von H₂SO₄, „Kalilauge“ | behoben (Satz bei der Tabelle, Klammer beim ersten Vorkommen) |
+| 11 „Rotkohlsaft“ ungenutzt | behoben (Auftrag, die Indikatoren zu vergleichen) |
+| 14 Englisch holprig | behoben („alternate“, „formed when a proton is taken up“); „glass“ neben „beaker“ nicht geprüft |
+| 1, 4, 5, 8, 12, 13, 15 | nicht angefasst, bleiben „kann später“ |
+
+### Neu, kann später
+
+1. `ansetzen-und-verduennen`, Lösung: Die Schritte nennen weder $n$ noch $c_1$ als Zahl („Erste Lösung: c₁ = n/V mit
+   100 mL in Liter“). Bei drei Schritten kann niemand prüfen, in welchem Schritt der eigene Fehler liegt
+   (verschärft Nr. 12). Vorschlag: Zwischenwerte als `given`-Ausdruck in die Schritte aufnehmen.
+2. `ansetzen-und-verduennen`: Die Seite zeigt nur $m = n \cdot M$; die Umkehrung $n = m / M$ steht erst im Tipp und
+   in der Lösung. Als Schlussaufgabe tragbar. Vorschlag: ein Halbsatz im Abschnitt `masse`.
+3. `ansetzen-und-verduennen`: Der Fehler „mL statt L“ ergibt gerundet immer 0,000 und greift nur bei der Eingabe 0;
+   wer so rechnet, gibt eher 0,001 oder die ungerundete Zahl ein und bekommt die allgemeine Meldung. Die Lösung
+   zeigt „0,09 mol/L“, obwohl drei Nachkommastellen verlangt sind (Anzeige des Runtimes).
+4. `entnahme-volumen`: Das Salz im Aufgabentext ist für die Rechnung ohne Belang; das ist als Ablenkung in Ordnung,
+   der Satz „eine Lösung mit … mol/L“ sagt aber nicht ausdrücklich, dass es eine Lösung dieses Salzes ist.
+
+### Nicht geprüft
+
+Alles außerhalb des Diffs; die Änderung an `.agents/skills/app-content/SKILL.md` (Anleitung, kein Lerninhalt);
+der Durchlauf der Selbsteinschätzung (nur Startseite: 7 Aufgaben, lädt ohne Fehler); Regler der pH-Skala mit dem
+neuen Vergleichsauftrag nicht bedient; Tastatur, Screenreader, ohne JavaScript.
