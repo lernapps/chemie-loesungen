@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "Protonen wandern", en: "Protons on the move" }
 description:
-  de: "Bei einer Säure-Base-Reaktion wandert ein Proton von einem Teilchen zum anderen."
-  en: "In an acid-base reaction a proton moves from one particle to another."
+  de: "Was passiert, wenn eine Säure auf ihr Gegenstück trifft? Du verfolgst, was die Teilchen dabei tun."
+  en: "What happens when an acid meets its counterpart? You follow what the particles do."
 competencies: [saeure-base-reaktion]
 blocks:
   - type: text

@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "Neutralisation", en: "Neutralisation" }
 description:
-  de: "Säure und Lauge heben sich auf: Du beschreibst die Neutralisation mit Gleichungen und findest heraus, welches Salz entsteht."
-  en: "Acid and alkali cancel out: you describe neutralisation with equations and find out which salt forms."
+  de: "Ist eine Mischung aus Säure und Lauge nur noch Wasser? Du prüfst es und schreibst Reaktionsgleichungen."
+  en: "Is a mixture of acid and alkali just water? You check it and write chemical equations."
 competencies: [neutralisation]
 blocks:
   - type: text

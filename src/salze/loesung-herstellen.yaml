@@ -8,10 +8,10 @@ blocks:
   - type: text
     text:
       de: |
-        Im Labor brauchst du eine Salzlösung. In jedem Liter soll eine genau festgelegte Menge Salz stecken.
-        **Wie viel Gramm Salz wiegst du dafür ab?**
+        Nach Rezept mischst du eine Salzlösung. In jedem Liter soll eine genau festgelegte Menge Salz
+        stecken. **Wie viel Gramm Salz wiegst du dafür ab?**
       en: |
-        In the laboratory you need a salt solution. Each litre must hold an exact amount of salt.
+        You are mixing a salt solution to a recipe. Each litre must hold an exact amount of salt.
         **How many grams of salt do you weigh out for it?**
   - type: section
     id: masse

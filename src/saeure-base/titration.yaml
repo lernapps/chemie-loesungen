@@ -8,11 +8,11 @@ blocks:
   - type: text
     text:
       de: |
-        Im Labor steht Salzsäure. Niemand weiß, wie viel Säure darin steckt. Natronlauge hebt Säure auf.
-        Du gibst sie nach und nach dazu. **Wann genau hörst du auf?**
+        Auf dem Labortisch steht eine Flasche Salzsäure. Niemand weiß, wie viel Säure darin steckt.
+        Natronlauge hebt Säure auf. Du gibst sie nach und nach dazu. **Wann genau hörst du auf?**
       en: |
-        In the laboratory there is hydrochloric acid. Nobody knows how much acid is in it. Sodium hydroxide solution
-        cancels out acid. You add it little by little. **When exactly do you stop?**
+        On the laboratory bench stands a bottle of hydrochloric acid. Nobody knows how much acid is in
+        it. Sodium hydroxide solution cancels out acid. You add it little by little. **When exactly do you stop?**
   - type: definition
     term: { de: "Titration", en: "Titration" }
     explanation:

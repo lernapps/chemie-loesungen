@@ -1,18 +1,18 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "Ein Salz löst sich", en: "A salt dissolves" }
 description:
-  de: "Wohin verschwindet Salz im Wasser? Wasser-Moleküle holen die Ionen einzeln aus dem Kristall."
-  en: "Where does salt go in water? Water molecules take the ions out of the crystal one by one."
+  de: "Wohin verschwindet Salz im Wasser? Du siehst nach, was die Wasser-Moleküle mit dem Kristall machen."
+  en: "Where does salt go in water? You look at what the water molecules do to the crystal."
 competencies: [salze-loesen]
 blocks:
   - type: text
     text:
       de: |
-        Stell dir vor, du arbeitest in so einem Labor. Du rührst Salz in Wasser. Bald siehst du nichts mehr.
-        **Ist das Salz weg, oder steckt es noch darin?**
+        Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest in einem und rührst Salz
+        in Wasser. Bald siehst du nichts mehr. **Ist das Salz weg, oder steckt es noch darin?**
       en: |
-        Imagine you work in such a laboratory. You stir salt into water. Soon you see nothing. **Is the salt gone, or is
-        it still in there?**
+        Chemistry often happens in a laboratory. Imagine you work in one and stir salt into water.
+        Soon you see nothing. **Is the salt gone, or is it still in there?**
   - type: definition
     term: { de: "Lösung", en: "Solution" }
     explanation:

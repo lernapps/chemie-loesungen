@@ -47,7 +47,10 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
 - Einstiege holen ab (`git show origin/vorgaben:konzepte/epic/einstieg.md`): Welt, Rolle, Ding, Frage; kein
   Vermutungsergebnis, Gefahrenhinweise beim Versuch. Ein Gedanke je Satz, höchstens etwa 15 Wörter; neue Wörter im
   eigenen Satz erklären, höchstens zwei. Erste Lernseite (`salze/aufloesen`) 3 bis 5 Sätze, sonst 1 bis 2 und die Frage (mehr nur, um ein nötiges Wort einzuführen); `recap`
-  ohne Welt und Rolle. „Stell dir vor“ nur auf der ersten Lernseite; Folgeseiten: „Im Labor …“.
+  ohne Welt und Rolle. „Stell dir vor“ nur auf der ersten Lernseite.
+  Kein Kehrvers: jede Seite beginnt anders, mit ihrem Ding oder Vorgang; Alltagsdinge brauchen kein Labor. Ausnahme:
+  die erste Lernseite beginnt mit dem Labor. App-`intro` und Seitenbeschreibungen: kurze Sätze, sagen, was man tut,
+  verraten kein Ergebnis.
 - Deutsch ist Ausgangssprache, Englisch vollständig (`{ de: …, en: … }`).
 
 ## Terminology
