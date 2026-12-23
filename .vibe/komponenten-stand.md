@@ -55,6 +55,9 @@ Fehlt für uns (laut README):
 
 ## C-02 `VersuchAnzeige`: kopiert, mit `vp fmt` formatiert
 
+Stand der Quelle: d63e769 (Gefahrzeichen schrumpfen nicht mehr, `ghs08` neu; Props gleich), alle vier Dateien neu kopiert.
+Die vorige Kopie wich nur durch `vp fmt` von ihrer Quelle ab.
+
 **Fund fürs PR (an #418):** Die Kopie baut, typprüft und besteht ihre Tests, entspricht aber nicht der Formatierung dieser
 App; `lernapps check --pre-commit` (Regel `checks-pass`) sperrte den Commit für `VersuchAnzeige.vue`,
 `VersuchAnzeige.test.ts`, `VersuchZeichen.ts`. Entscheidung: nur mit dem Formatierer des Projekts formatiert
