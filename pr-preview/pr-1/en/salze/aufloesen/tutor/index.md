@@ -41,8 +41,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Where does salt go in water? Water molecules take the ions out of the crystal one by one.
 
-You know salt from cooking. Imagine you study it in a room for experiments. Such a room is called a laboratory.
-There you stir salt into water, and soon you see nothing. **Is the salt gone, or is it still in there?**
+Imagine you work in such a laboratory. You stir salt into water. Soon you see nothing. **Is the salt gone, or is
+it still in there?**
 
 - **Solution**: In a solution a substance is spread evenly through a liquid in particles so small that you cannot see them. The solution looks clear.
 

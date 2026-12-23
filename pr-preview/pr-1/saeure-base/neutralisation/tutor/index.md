@@ -41,7 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Säure und Lauge heben sich auf: Du beschreibst die Neutralisation mit Gleichungen und findest heraus, welches Salz entsteht.
 
-Im Labor hebt eine Lauge die Wirkung einer Säure genau auf. **Ist die Mischung dann nur noch Wasser?**
+Eine Lauge ist das Gegenstück zu einer Säure: Sie hebt die Säure auf. Im Labor gibst du beides zusammen.
+**Ist die Mischung dann nur noch Wasser?**
 
 ### Versuch: mischen und eindampfen
 

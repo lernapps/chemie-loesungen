@@ -41,11 +41,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bei einer Säure-Base-Reaktion wandert ein Proton von einem Teilchen zum anderen.
 
-Essig schmeckt sauer, denn er enthält eine Säure. **Was passiert im Labor, wenn ihr Gegenspieler dazukommt?**
+Essig schmeckt sauer, weil er eine Säure enthält. Im Labor gibst du zu einer Säure ihr Gegenstück.
+**Was passiert dann?**
 
 ### Der Versuch
 
-Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Dieser **Indikator** zeigt sauer (gelb), neutral (grün) und alkalisch (blau) an. Der Gegenspieler der Säure heißt **Lauge**. Hier kommt nach und nach **Natronlauge** dazu. Diesen Versuch machst du nicht zu Hause.
+Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Dieser **Indikator** zeigt sauer (gelb), neutral (grün) und alkalisch (blau) an. Das Gegenstück zur Säure heißt **Lauge**. Hier kommt nach und nach **Natronlauge** dazu. Diesen Versuch machst du nicht zu Hause.
 
 - **Indikator**: Ein Indikator ist ein Farbstoff, dessen Farbe zeigt, ob eine Lösung sauer, neutral oder alkalisch ist.
 

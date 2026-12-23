@@ -41,8 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wohin verschwindet Salz im Wasser? Wasser-Moleküle holen die Ionen einzeln aus dem Kristall.
 
-Salz kennst du vom Kochen. Stell dir vor, du untersuchst es in einem Raum für Versuche.
-So ein Raum heißt Labor. Dort rührst du Salz in Wasser, und bald siehst du nichts mehr.
+Stell dir vor, du arbeitest in so einem Labor. Du rührst Salz in Wasser. Bald siehst du nichts mehr.
 **Ist das Salz weg, oder steckt es noch darin?**
 
 - **Lösung**: In einer Lösung ist ein Stoff in so kleinen Teilchen gleichmäßig in einer Flüssigkeit verteilt, dass du sie nicht sehen kannst. Die Lösung sieht klar aus.

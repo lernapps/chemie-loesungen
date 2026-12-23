@@ -41,14 +41,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit einer Titration bestimmst du, wie viel Säure in einer unbekannten Probe steckt.
 
-Im Labor steht Salzsäure, aber niemand weiß, wie viel Säure darin steckt.
-Du gibst nach und nach Natronlauge dazu: **Wann genau hörst du auf?**
+Im Labor steht Salzsäure. Niemand weiß, wie viel Säure darin steckt. Natronlauge hebt Säure auf.
+Du gibst sie nach und nach dazu. **Wann genau hörst du auf?**
 
 - **Titration**: Bei einer Titration gibst du zu einer Probe nach und nach eine Lösung bekannter Konzentration, bis ein **Indikator** umschlägt, ein Farbstoff, der seine Farbe wechselt.
 
 ### Titriere selbst
 
-Die Natronlauge hebt die Säure auf. Du weißt, wie viel davon in jedem Liter steckt.
+Von der Natronlauge weißt du, wie viel davon in jedem Liter steckt.
 Die Lauge steht in einer **Bürette**. Gib Lauge zu und
 entscheide selbst, wann du den Hahn zudrehst. Beobachte dabei: Wann wechselt die Farbe? Welche Ionen
 werden weniger, welche mehr? Merke dir das Volumen am Umschlag.

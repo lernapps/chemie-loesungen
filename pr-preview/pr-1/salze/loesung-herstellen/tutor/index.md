@@ -41,10 +41,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du berechnest, wie viel Kochsalz du abwiegst, setzt eine Lösung im Messkolben an und verdünnst sie.
 
-Im Labor brauchst du 250 mL Salzlösung mit 0,20 mol Salz je Liter. **Wie viel Gramm Salz wiegst du dafür
-ab?**
+Im Labor brauchst du eine Salzlösung. In jedem Liter soll eine genau festgelegte Menge Salz stecken.
+**Wie viel Gramm Salz wiegst du dafür ab?**
 
 ### Von der Konzentration zur Masse
+
+Du brauchst 250 mL Lösung. Jeder Liter soll 0,20 mol Salz enthalten. Mol zählt die Stoffmenge, also wie viele
+Teilchen da sind.
 
 Dein Salz ist Kochsalz, also Natriumchlorid, NaCl. Die Angabe 0,20 mol/L ist die **Konzentration** der Lösung.
 Sie sagt, welche Stoffmenge in jedem Liter Lösung steckt.

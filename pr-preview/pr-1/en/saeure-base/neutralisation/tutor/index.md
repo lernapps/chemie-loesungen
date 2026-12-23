@@ -41,7 +41,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Acid and alkali cancel out: you describe neutralisation with equations and find out which salt forms.
 
-In the laboratory, an alkali exactly cancels out the effect of an acid. **Is the mixture then just water?**
+An alkali is the counterpart of an acid: it cancels out the acid. In the laboratory you put the two together.
+**Is the mixture then just water?**
 
 ### Experiment: mix and evaporate
 
