@@ -26,7 +26,9 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
   - `saeure-base-reaktion`: Ich kann eine Säure-Base-Reaktion als Übertragung von Protonen beschreiben.
     `saeure-base/protonen` (geplant).
   - `neutralisation`: Ich kann eine Neutralisation mit einer Reaktionsgleichung beschreiben.
-    `saeure-base/neutralisation`, `saeure-base/titration` (Musterseite, geplant).
+    `saeure-base/neutralisation` (geplant),
+    `saeure-base/titration` (Musterseite: `umschlag`, `probe`, `saeure-konzentration`, `schwefelsaeure-volumen`,
+    `immer-neutral`, `ablauf`).
 - Wiederholungen (`recap`, höchstens 2 Übungen): `salze/das-brauchst-du` (`ionengitter`,
   `partialladungen-und-dipole`, `loeslichkeit`, `stoffmenge-und-molare-masse`), `saeure-base/das-brauchst-du`
   (`ionen-in-sauren-und-alkalischen-loesungen`, `reaktionsgleichung-aufstellen`).
@@ -69,7 +71,8 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
 
 ## Exercise patterns
 
-Alle geplant, noch ohne Datei.
+Gebaut ist nur „Auswerten“ (`src/saeure-base/titration.yaml`, Vorbild für Abschnitte `versuch`, `rechnen`, `uebung`);
+die anderen sind geplant.
 
 | Muster | Baustein | Form | fest / wechselt | Daten |
 |---|---|---|---|---|

@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+prePushFailures: 2
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: chemie-loesungen, first version
@@ -456,7 +456,7 @@ Titration; vier Bilder bleiben leer, bis die fremden Komponenten da sind.
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Pattern page `saeure-base/titration` with `TitrationAnzeige` (component, logic, test, nojs), app.yaml, chapter saeure-base and 4 exercises: shows burette, indicator colour, particle counts, slots C-01 and C-05 (sketch titration.svg).
+- [x] Pattern page `saeure-base/titration` with `TitrationAnzeige` (component, logic, test, nojs), app.yaml, chapter saeure-base and 4 exercises: shows burette, indicator colour, particle counts, slots C-01 and C-05 (sketch titration.svg).
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
