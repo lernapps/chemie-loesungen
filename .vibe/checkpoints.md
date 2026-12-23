@@ -1,9 +1,11 @@
 # Haltepunkte zur Freigabe
 
-Genehmiger laut Nachtrag 1 (`regeln.md`): der Orchestrator. Noch nichts abgehakt. Einzelheiten:
-`.vibe/plans/01-chemie-loesungen.md`.
+Genehmiger laut Nachtrag 1 (`regeln.md`): der Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen.
+Beide Haltepunkte sind am 2026-12-23 von ihm genehmigt, mit Auflagen; er hat Commit 0aa13ee gesehen. Wortlaut und
+Auflagen: `.vibe/plans/01-chemie-loesungen.md`, „Freigaben und Auflagen“. Der Text unten ist der vorgelegte Stand;
+wo eine Auflage ihn ändert, gilt der Plan.
 
-## A · Recherche
+## [x] A · Recherche (ja, Orchestrator im Auftrag des Menschen)
 
 **Was die App übt** (Strang „Chemische Reaktion“, Lernlandkarte; Stufen 9-10)
 
@@ -34,7 +36,7 @@ verdünnten Lösungen. Adressen stehen im Plan unter „Recherche“.
 
 **Frage:** Passt die Recherche so, oder was soll ich ändern?
 
-## B · Plan, Inhaltsmethode, Skizzen
+## [x] B · Plan, Inhaltsmethode, Skizzen (ja mit Auflagen, Orchestrator im Auftrag des Menschen)
 
 **Skizzen** (in `.vibe/sketches/`)
 - `titration.svg`: Lauge zugeben, Farbe und Teilchenzahlen; 10,00 mL Säure, Umschlag bei 12,00 mL.

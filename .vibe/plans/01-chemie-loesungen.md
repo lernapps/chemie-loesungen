@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: code
 prePushFailures: 0
 failedChecks: { checks-pass: 1 }
 ---
@@ -32,7 +32,11 @@ Säure-Base-Reaktion und Neutralisation als Protonenübergang (lernapps/apps#426
 - Musterseite `saeure-base/titration` (guess): unsere erste Komponente, die Titration, kommt zuerst.
 - Eigene Komponenten: `TitrationAnzeige` (zuerst), dann `AufloesenAnzeige` (Ionen aus dem Kristall), dann
   `KonzentrationAnzeige` (guess: Regler n und V aus dem Issue; kein Block und kein C-0x kann das).
-- Gefärbte Lösung am Regler: Kupfersulfat, weil Kochsalzlösung farblos bleibt (guess).
+- Gefärbte Lösung nur am Regler: Kupfersulfat, weil Kochsalzlösung farblos bleibt (guess). Dort stehen GHS05, GHS09
+  und „nicht zu Hause, nicht in den Abfluss“ (Auflage 3). Angesetzt wird mit Kochsalz: 0,20 mol/L, 250 mL, 2,92 g.
+- Titration: Das Bild zeigt die Schutzbrille; die Seite bietet den Versuch nicht für zu Hause an (Auflage 4).
+- „Neutralisation macht immer pH 7“ widerlegen wir nur mit ungleichen Stoffmengen; schwache Säuren kommen nicht vor
+  (Auflage 5).
 - Regler: n 0,02–0,10 mol, V 100–500 mL, also c ≤ 1,0 mol/L; Kupfersulfat löst sich nur bis etwa 1,27 mol/L (guess).
 - Indikator: Bromthymolblau (gelb, grün, blau), kein Phenolphthalein: Karz. 1B; RiSU 2023 erlaubt es nur als
   Ausnahme in Tabelle 1 (Stoffe, die Lehrkräfte verwenden dürfen). Bromthymolblau ist nicht eingestuft (guess: Wahl).
@@ -43,6 +47,45 @@ Säure-Base-Reaktion und Neutralisation als Protonenübergang (lernapps/apps#426
 - Keine erfundenen Figuren; je Kapitel ein Anliegen: eine Lösung ansetzen; eine unbekannte Säure bestimmen (guess).
 
 ## Notes
+
+### Freigaben und Auflagen
+
+Genehmiger ist der **Orchestrator** (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen, nicht ein „Creator“
+(Nachtrag 1 der `regeln.md`). Worte des Menschen an ihn: „Ja, guck dir die Pläne an und genehmige sie, wenn sie zum
+Gesamtplan passen. Ansonsten frag mich“. Seine Antwort zu Commit 0aa13ee, wörtlich: „#426 (0aa13ee): A (Recherche) ja,
+B (Plan, Methode, Skizzen) ja, vom Orchestrator im Auftrag des Menschen, mit diesen Auflagen. Arbeite sie ein und bau
+weiter, ohne neue Rückfrage:
+1. Aus „Commit“ streichen: Veröffentlichen, Pages, Listing, Push auf `main`. Ende ist der PR `work` → `main` (Regeln
+   §6). Genehmiger ist der Orchestrator, nicht „Creator“. Die Musterseite prüft ein frischer Agent als Lernender, dann
+   geht es ohne Halt weiter.
+2. Zwei Schlussprüfungen eintragen: je ein neuer Agent, einer als Kind der Zielstufe (de und en), einer für Chemie,
+   Sicherheit und Bildrechte.
+3. `loesung-herstellen`: mit Kochsalz ansetzen (0,20 mol/L, 250 mL: 2,92 g). Kupfersulfat nur am Regler zeigen, mit
+   GHS05 und GHS09 und dem Hinweis „nicht zu Hause, nicht in den Abfluss“. Die Einstufung an einer Quelle belegen.
+4. Titration: Schutzbrille zeigen, nicht für zu Hause anbieten. Die Einstufung von NaOH 0,10 mol/L und HCl 0,12 mol/L
+   gilt als Vermutung, bis du sie belegst.
+5. „Neutralisation ergibt immer pH 7“ nur mit ungleichen Stoffmengen widerlegen; schwache Säuren kommen nicht vor.
+Was unbelegt bleibt, nennst du im PR.“
+
+**Zum Abhaken:** `lernapps plan` schreibt „Creator:“ vor jede Antwort. Beide Antworten stammen vom Orchestrator, von
+keinem Creator. Die Interview-Aufgabe „every other topic“ ist in Explore abgehakt, obwohl niemand befragt wurde
+(versehentlich „done“ statt „skip“); „Answers“ enthält keine Antworten, die Annahmen stehen unter „Interviewthemen“.
+
+**Gestrichen aus „Commit“** (Auflage 1). Die Aufgabenliste ändert nur `lernapps plan`; deshalb steht die Streichung
+hier und gilt vor der Liste:
+- „Set up the repository and Pages“: keine Pages; das Repo gibt es.
+- „Push `work`, open the preview pull request“: stattdessen ein PR `work` → `main`, dann Ende. Kein Merge.
+- Checkpoint „publish“, „Publish … confirm at the address“, „listing“, „Entry draft“, „Commit this plan on `main`“,
+  Checkpoint „list“, „push again“: entfallen. Nie auf `main` pushen.
+- Was `plan skip` erlaubt, wird dort mit „Auflage 1“ übersprungen. Die Checkpoints „publish“ und „list“ kann das
+  Werkzeug nicht überspringen: Sie bleiben offen.
+- Es bleiben: Selbsteinschätzung, Retrospektive.
+
+**Musterseite:** Ein frischer Agent prüft sie als Lernender. Der Checkpoint „pattern page“ wird mit der Antwort oben
+abgehakt („bau weiter, ohne neue Rückfrage“), ohne Halt.
+
+**Im PR nennen (unbelegt):** Einstufung der Kupfersulfat-Lösung (nur abgeleitet) und der Salzsäure 0,12 mol/L, dazu
+alles unter „Ungeprüft“ in „Recherche“.
 
 ### Dateien, die jeder Subagent liest
 
@@ -105,8 +148,8 @@ Alle vier: Richtstufe 9-10, noch von keiner App geübt.
 |---|---|---|
 | `salze/das-brauchst-du` | recap: `chemie/ionengitter`, `chemie/partialladungen-und-dipole`, `chemie/loeslichkeit`, `chemie/stoffmenge-und-molare-masse` | Selbstcheck, höchstens 2 Übungen |
 | `salze/aufloesen` | `salze-loesen` | Versuch, dann Dipole lösen Ionen heraus und umhüllen sie |
-| `salze/konzentration` | `konzentration-von-loesungen` | c = n / V, Regler, Farbe |
-| `salze/loesung-herstellen` | `konzentration-von-loesungen` | m = c · V · M, Messkolben, Verdünnen |
+| `salze/konzentration` | `konzentration-von-loesungen` | c = n / V, Regler, Farbe (Kupfersulfat mit GHS05, GHS09) |
+| `salze/loesung-herstellen` | `konzentration-von-loesungen` | Kochsalz, m = c · V · M, Messkolben, Verdünnen |
 | `saeure-base/das-brauchst-du` | recap: `chemie/ionen-in-sauren-und-alkalischen-loesungen`, `chemie/reaktionsgleichung-aufstellen` | Selbstcheck |
 | `saeure-base/protonen` | `saeure-base-reaktion` | Versuch, Protonenübergang (H₃O⁺ an OH⁻) |
 | `saeure-base/neutralisation` | `neutralisation` | Gleichung, Salz bleibt gelöst |
@@ -167,8 +210,6 @@ Masse selbst (#421). Keine Klassenstufe in Texten, Titel, README, Katalog.
 
 ### Offen
 
-- Freigabe: Nachtrag 1 der `regeln.md` (2026-12-23): Der Orchestrator genehmigt Recherche und Plan; erst nach
-  seiner Antwort abhaken und ihn als Genehmiger nennen. Zu zeigen: `.vibe/checkpoints.md`.
 - C-01 schaltet laut Steckbrief Szenen selbst. Ob es an `TitrationAnzeige` mitlaufen kann, ist offen (Erweiterung
   oder eigene Szenen darunter); klären, wenn C-01 da ist.
 
@@ -205,18 +246,31 @@ Fehlvorstellungen (Fachliteratur):
 - Nicht geöffnet: Barke, Chemiedidaktik (Springer 2006); Kind, Beyond Appearances (RSC).
 
 Sicherheit (Versuche zeigt nur C-02, keine Anleitung zum Nachmachen):
+- Versuche mit Säure und Lauge: Schutzbrille im Bild, kein Angebot für zu Hause.
 - Geprüft, RiSU (KMK, Stand 21.09.2023): Phenolphthalein Karz. 1B, Tabelle 1 (Lehrkräfte).
   https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf
 - GESTIS selbst nicht lesbar (Seite braucht Skript). Über de.wikipedia, die GESTIS zitiert: Natriumhydroxid fest
   H290 H314; Kupfersulfat-Pentahydrat H302 H318 H410; Bromthymolblau und Natriumchlorid ohne Einstufung.
   https://de.wikipedia.org/wiki/Natriumhydroxid · https://de.wikipedia.org/wiki/Kupfersulfat ·
   https://de.wikipedia.org/wiki/Bromthymolblau · GESTIS: https://gestis.dguv.de/data?name=001270 (NaOH)
-- Ungeprüft: Einstufung der verdünnten Lösungen (Salzsäure 0,12 mol/L und Natronlauge 0,10 mol/L vermutlich ohne
-  Haut-/Augengefahr; Kupfersulfatlösung bis 1 mol/L augengefährlich). Vor dem Versuch an GESTIS prüfen.
+- Geprüft, Kupfersulfat-Pentahydrat (Feststoff): H302, H318, H410, also GHS05, GHS07, GHS09; M-Faktor 10.
+  https://www.itwreagents.com/download_file/sds/131270/de/sds_131270_de.pdf · harmonisiert (Index 029-023-00-4) laut
+  https://pubchem.ncbi.nlm.nih.gov/compound/24463
+- Vermutung, Kupfersulfat-**Lösung**: Bei 0,20 mol/L (etwa 5 %) folgen aus den CLP-Gemischregeln H318 (ab 3 %) und
+  H410 (M = 10), also GHS05 und GHS09; die Grenzen sind nicht an der Verordnung nachgelesen. Ein Datenblatt für
+  0,5 mol/L nennt für das Gemisch nur H411 (GHS09), obwohl sein Bestandteil H318 trägt:
+  https://www.lobachemie.com/lab-chemical-msds/MSDS-copper-ii-sulphate-05m05n-standardized-solution-traceable-to-R120B-DE.aspx
+  Die Seite zeigt vorsichtshalber GHS05 und GHS09 an jedem Stand des Reglers.
+- Geprüft, Natronlauge 0,10 mol/L und Salzsäure 0,10 mol/L: keine Haut- oder Augengefahr im Gemisch. Merck-Datenblätter
+  (2015/2016): „nicht als gefährlich eingestuft“
+  https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Stabsstellen/ZLCHEM/zl4125-sdb.pdf · …/zl4126-sdb.pdf;
+  Winlab: nur H290 (metallkorrosiv, GHS05) https://www.winlab.de/media/pdf/32/2d/47/Natronlauge-0-1N.pdf ·
+  https://www.winlab.de/media/pdf/d5/08/22/Salzs-ure-0-1Mol-je-L.pdf
+- Vermutung, Salzsäure **0,12** mol/L: wie 0,10 mol/L (etwa 0,44 %); kein Datenblatt für genau diese Konzentration.
 
 Zahlen (nachgerechnet, Atommassen aus `daten/elemente.yaml`):
 - M(NaCl) = 58,44 g/mol; M(CuSO₄·5 H₂O) = 249,68 g/mol.
-- 0,20 mol/L · 0,250 L · 249,68 g/mol = 12,48 g ≈ 12,5 g.
+- Ansetzen: 0,20 mol/L · 0,250 L · 58,44 g/mol = 2,922 g ≈ 2,92 g Kochsalz.
 - Verdünnen: 100 mL mit 0,50 mol/L auf 0,10 mol/L: auffüllen auf 500 mL.
 - Titration: 12,00 mL · 0,10 mol/L = 1,2 mmol; in 10,00 mL Säure: 0,12 mol/L. 1 Tropfen davor/danach (11,95/12,05 mL)
   pH etwa 3,6 / 10,4, also gelb / blau. Salz am Ende: 1,2 mmol · 58,44 = 70 mg NaCl.
@@ -234,8 +288,8 @@ Weg je Baustein (selbst herleiten, nicht ablesen):
 - `konzentration-von-loesungen`: am Regler vergleichen, dann c = n / V; fängt „mehr Stoff = stärker“, mL statt L,
   M mit n verwechselt, Wasser zugeben statt auffüllen.
 - `saeure-base-reaktion`: H zählen vorher/nachher (wer gibt, wer nimmt); fängt Elektron statt Proton, H⁺ frei.
-- `neutralisation`: Zuschauer-Ionen streichen, Gleichung bauen; fängt „Salz verschwindet“, „immer neutral“,
-  „1 : 1 auch bei H₂SO₄“.
+- `neutralisation`: Zuschauer-Ionen streichen, Gleichung bauen; fängt „Salz verschwindet“, „1 : 1 auch bei H₂SO₄“
+  und „immer neutral“ (nur mit ungleichen Stoffmengen; keine schwachen Säuren).
 
 Umfang: 2 Kapitel, 6 Lernseiten, 2 Wiederholungen; Deutsch und Englisch. Drin: Kochsalz und wenige weitere Salze in
 Übungen; starke einprotonige Säuren, H₂SO₄ nur in der Gleichung und Rechnung (Bayern 10 nennt mehrprotonige).
@@ -266,32 +320,33 @@ Gitter und Dipole selbst (#422), Stoffmenge selbst (#421), Fällung.
 
 - [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] (skipped: Kein Creator in dieser Session: Auftrag aus Issue #426 und regeln.md, Genehmiger ist der Orchestrator) Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] (skipped: Ziel und Lernende stehen im Issue #426; niemand hat hier interviewt, Answers bleibt dazu leer) Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen, zu Commit 0aa13ee: A (Recherche) ja
 
 ### Answers
 
@@ -305,7 +360,7 @@ Gitter und Dipole selbst (#422), Stoffmenge selbst (#421), Fällung.
 - Content: who writes it (creator, you, from sources); own material (worksheets, tests).
 - Amount: how much content in the first version; what comes later.
 - Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
+- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode. fixed by the archetype
 - Terms: the creator's words for the main things in the app, used everywhere.
 - Finding the app: what teachers and parents would search for.
 
@@ -318,20 +373,21 @@ Gitter und Dipole selbst (#422), Stoffmenge selbst (#421), Fällung.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen, zu Commit 0aa13ee: B (Plan, Methode, Skizzen) ja, mit den Auflagen 1-5 (Notes: Freigaben und Auflagen)
 
 ### Content method
 
@@ -342,11 +398,12 @@ Marke Stoff, Teilchen oder Formel. Geübt wird nur mit Blöcken; die Komponenten
 Bilder und was Lernende damit tun:
 - `TitrationAnzeige`: Du gibst Lauge zu, erst in Schritten von 2 mL, nahe am Ziel tropfenweise. Du beobachtest Farbe
   und Teilchenzahlen und merkst: Bei jeder Kugel Lauge verschwindet ein H₃O⁺, Na⁺ und Cl⁻ bleiben. Am Umschlag liest
-  du das Volumen ab und rechnest danach die Konzentration.
+  du das Volumen ab und rechnest danach die Konzentration. Das Bild zeigt die Schutzbrille.
 - `AufloesenAnzeige`: Du gehst 4 Schritte durch und vergleichst, welche Seite des Wasser-Moleküls zu welchem Ion
   zeigt. Die Zahl der Ionen bleibt gleich: Nichts verschwindet.
-- `KonzentrationAnzeige`: Du änderst n und V einzeln und sagst voraus, ob die Farbe dunkler wird.
-- Messkolben-Zeichnung: Die vier Schritte sind die Vorlage für die Reihenfolge-Übung mit anderen Werten.
+- `KonzentrationAnzeige`: Du änderst n und V einzeln und sagst voraus, ob die Farbe dunkler wird. Dabei stehen GHS05,
+  GHS09 und „nicht zu Hause, nicht in den Abfluss“.
+- Messkolben-Zeichnung (Kochsalz, 2,92 g): Die vier Schritte sind die Vorlage für die Reihenfolge-Übung mit anderen Werten.
 - C-01, C-02, C-05, C-06: nur Platz, bis sie kopiert sind.
 
 Muster je Baustein (Kompetenzart, was fest ist, was wechselt, Beispiel, Daten):
@@ -389,9 +446,9 @@ Titration; vier Bilder bleiben leer, bis die fremden Komponenten da sind.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [ ] Load skill `lernapps-explainer`.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
@@ -411,7 +468,9 @@ Titration; vier Bilder bleiben leer, bis die fremden Komponenten da sind.
 - [ ] Page `saeure-base/neutralisation` with 4 exercises: shows the equation and the dissolved salt, slots C-02 and C-05.
 - [ ] Both recap pages `das-brauchst-du` with at most 2 exercises each: repeats the prerequisites of each chapter.
 - [ ] Test `tests/naiv.test.ts` over 67 seeds for all generators: shows that the naive solver fails in at least 70 %.
-<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
+- [ ] Schlussprüfung 1 vor dem PR (nach allen anderen Prüfungen): ein neuer Agent ohne Vorwissen als Kind der Zielstufe, alle Seiten auf Deutsch und Englisch; Funde beheben, Ergebnis unter Notes und im PR.
+- [ ] Schlussprüfung 2 vor dem PR: ein neuer Agent ohne Vorwissen prüft Chemie, Sicherheit und Bildrechte; Funde beheben, Unbelegtes im PR nennen.
+<!-- tasks: pages (9 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

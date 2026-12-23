@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 772 1076" width="772" height="1076" font-family="sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 772 1098" width="772" height="1098" font-family="sans-serif">
 <title>Skizze TitrationAnzeige</title>
-<rect width="772" height="1076" fill="#fff"/>
+<rect width="772" height="1098" fill="#fff"/>
 <text x="10" y="22" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">TitrationAnzeige: 4 von 12 Ständen (1 Kugel = 0,2 mmol; die vielen Wasser-Moleküle sind nicht gezeichnet)</text>
 <rect x="10" y="36" width="370" height="470" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
 <text x="22" y="58" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">1 · Start</text>
@@ -202,4 +202,5 @@
 <rect x="703" y="1018" width="58" height="26" rx="6" fill="#6fa8dc" stroke="#1a1a1a" stroke-width="1.5"/>
 <text x="732" y="1036" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">14</text>
 <text x="10" y="1064" font-size="12" text-anchor="start" fill="#666" font-weight="normal">Zwischen zwei Kugeln (z. B. 11 mL): Kugel gestrichelt und Text „weniger als eine Kugel Säure übrig“. Kugeln werden nie kleiner.</text>
+<text x="10" y="1090" font-size="12" fill="#1a1a1a" font-weight="bold">Immer sichtbar: Schutzbrille (Piktogramm). Kein Versuch für zu Hause.</text>
 </svg>

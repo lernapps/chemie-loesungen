@@ -5,59 +5,99 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Stand: geplant, noch keine Seite gebaut (`src/` hält den Platzhalter von `lernapps create`). Beim Bauen ersetzt jede
+Seite hier „geplant“ durch Datei und Übungs-IDs. Plan mit Recherche und Auflagen: `.vibe/plans/01-chemie-loesungen.md`.
+Vorgaben: `git show origin/vorgaben:konzepte/epic/regeln.md` und `…:konzepte/epic/issues/426.md` (Branch nie mergen).
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lernlandkarte Chemie, Strang `chemie/chemische-reaktion`, Richtstufe 9-10; keine Klassenstufe in Texten, Titel, README.
+Orientierung: KMK Bildungsstandards Chemie MSA (13.06.2024), LehrplanPLUS Bayern Gymnasium 9/10, Kerncurriculum
+Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+- Kapitel `salze` („Salze lösen sich“):
+  - `salze-loesen`: Ich kann das Lösen eines Salzes in Wasser als Vorgang mit Ionen beschreiben. `salze/aufloesen`
+    (geplant).
+  - `konzentration-von-loesungen`: Ich kann die Konzentration berechnen und eine Lösung bestimmter Konzentration
+    herstellen. `salze/konzentration`, `salze/loesung-herstellen` (geplant).
+- Kapitel `saeure-base` („Säure trifft Lauge“):
+  - `saeure-base-reaktion`: Ich kann eine Säure-Base-Reaktion als Übertragung von Protonen beschreiben.
+    `saeure-base/protonen` (geplant).
+  - `neutralisation`: Ich kann eine Neutralisation mit einer Reaktionsgleichung beschreiben.
+    `saeure-base/neutralisation`, `saeure-base/titration` (Musterseite, geplant).
+- Wiederholungen (`recap`, höchstens 2 Übungen): `salze/das-brauchst-du` (`ionengitter`,
+  `partialladungen-und-dipole`, `loeslichkeit`, `stoffmenge-und-molare-masse`), `saeure-base/das-brauchst-du`
+  (`ionen-in-sauren-und-alkalischen-loesungen`, `reaktionsgleichung-aufstellen`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Jedes Kapitel beginnt mit einem Versuch (Beobachten vor Erklären), dann Teilchen, dann Formel.
+- Lernseite: Einstiegsaufgabe vor der Erklärung, Abschnitte mit gleichen IDs, letzter Abschnitt `uebung` mit
+  mindestens 4 gemischten Übungen, vom Wiedererkennen zum Anwenden.
+- Anliegen: eine Lösung ansetzen; eine unbekannte Säure bestimmen. Keine erfundenen Figuren. Kapitelende: Rückblick.
+- Deutsch ist Ausgangssprache, Englisch vollständig (`{ de: …, en: … }`).
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- „du“ / „you“. Kurze Sätze, ein Gedanke je Absatz.
+- Kochsalz (Natriumchlorid) beim ersten Mal, danach ein Name. Calcium, Oxid. Oxonium-Ion H₃O⁺ (nicht „H⁺“ als
+  Teilchen in Wasser), Hydroxid-Ion OH⁻, alkalisch (Lösung), Base (Teilchen), Ausgangsstoffe und Produkte.
+- Konzentration c in mol/L, molare Masse M in g/mol; nicht „Molarität“. „Wasser-Molekül“ für das Teilchen.
+- Atommassen aus `daten/elemente.yaml` (Branch `vorgaben`), Rundung in der Aufgabe nennen. Zahlenfelder lesen Komma,
+  „+6“, „−2“ und eine Einheit.
+- Glossar: Block `definition` beim ersten Vorkommen, jeder Begriff einmal.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Alle geplant, noch ohne Datei.
+
+| Muster | Baustein | Form | fest / wechselt | Daten |
+|---|---|---|---|---|
+| Ion und Wasser zuordnen | `salze-loesen` | `matching`, `single-choice`, `multiple-choice`, `ordering` | Ion ↔ Seite des Moleküls / Salz | `src/data/salze.yaml` |
+| Rechnen mit Fehlerdiagnose | `konzentration-von-loesungen` | `generated`, `true-false`, `matching` | c = n / V, m = c · V · M, 2 Stellen / Salz, n, V, c | `salze.yaml` |
+| Wer gibt, wer nimmt | `saeure-base-reaktion` | `single-choice`, `matching`, `multiple-choice`, `true-false` | vor/nach der Übergabe / HCl+H₂O, H₃O⁺+OH⁻, HCl+NH₃ | keine |
+| Gleichung bauen | `neutralisation` | `generated`, `matching`, `single-choice`, `multiple-choice` | Säure + Lauge → Salz + Wasser / Stoffe, Koeffizient | `src/data/reaktionen.yaml` |
+| Auswerten (Titration) | `neutralisation` | `generated`, `multiple-choice`, `ordering` | n(Säure) = n(Lauge) · Faktor / Volumina, c, Wertigkeit | im Generator |
+
+- Fehlvorstellungen sind die Ablenker; Rückmeldungen nennen Fehler und Weg, nie das Ergebnis.
+- Generatoren exportieren `naiv(task)`; Test über 67 Seeds: naiver Löser in ≥ 70 % falsch, keine feste Antwort in
+  > 30 % richtig. `ordering` ohne Zahlen; richtige Option an wechselnden Stellen.
+- „Neutralisation ergibt immer pH 7“ nur mit ungleichen Stoffmengen widerlegen. Keine schwachen Säuren.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Jedes Bild trägt die Marke Stoff, Teilchen oder Formel; Modelle ohne Maßstab. Skizzen: `.vibe/sketches/`.
+- Eigene Komponenten (geplant): `TitrationAnzeige`, `AufloesenAnzeige`, `KonzentrationAnzeige`; Zeichnung Messkolben
+  (`src/images/`). Fremd, nie nachbauen, Platz bleibt leer: C-01, C-02, C-05, C-06.
+- `titration`: 10,00 mL Salzsäure, Natronlauge 0,10 mol/L, Umschlag bei 12,00 mL, Bromthymolblau (kein
+  Phenolphthalein), 1 Kugel = 0,2 mmol. Schutzbrille zeigen (`daten/piktogramme/schutzbrille.svg`, Nachweis dort);
+  nicht für zu Hause anbieten.
+- `loesung-herstellen`: **Kochsalz**, 0,20 mol/L, 250 mL, 2,92 g.
+- `konzentration`: Kupfersulfat **nur hier** am Regler, immer mit GHS05, GHS09 und „nicht zu Hause, nicht in den
+  Abfluss“. n 0,02–0,10 mol, V 100–500 mL.
+- Versuche für zu Hause nur, wenn harmlos; gefährliche ohne Mengen und Anleitung.
+- Selbst gezeichnet (SVG) oder frei lizenziert mit Nachweis. Alt-Text und Unterschrift in de und en.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Adressen im Plan unter „Recherche“. Stoffwerte aus `daten/stoffe.yaml` vor der Nutzung prüfen; Gefahren nach GESTIS
+(hier nicht lesbar, deshalb Datenblätter).
+
+- Belegt: Kupfersulfat-Pentahydrat als Feststoff H302, H318, H410. Natronlauge und Salzsäure je 0,10 mol/L: keine
+  Haut- oder Augengefahr (Datenblätter; teils H290).
+- Unbelegt, im PR nennen: Einstufung der Kupfersulfat-Lösung (nur aus CLP-Gemischregeln abgeleitet, ein Datenblatt
+  für 0,5 mol/L weicht ab) und der Salzsäure 0,12 mol/L (von 0,10 mol/L übertragen).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Baustein in der Lernlandkarte lesen (nicht ändern), Seite im Plan eintragen.
+2. `src/<kapitel>/chapter.yaml` und `src/<kapitel>/<seite>.yaml`, Kapitel in `src/app.yaml`; Vorwissen als `recap`.
+3. Übungen nach den Mustern oben, Daten in `src/data/`, Komponenten nur `src/components/<Name>.{vue,ts,test.ts}`.
+4. Diesen Leitfaden ergänzen; `npx --no -- lernapps check`; Commit auf `work`.
+5. Ende: PR `work` → `main`. Nie auf `main` pushen, nichts veröffentlichen, kein Katalogeintrag.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
