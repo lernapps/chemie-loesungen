@@ -1,13 +1,324 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "Eine Lösung herstellen", en: "Making a solution" }
+description:
+  de: "Du berechnest, wie viel Kochsalz du abwiegst, setzt eine Lösung im Messkolben an und verdünnst sie."
+  en: "You calculate how much table salt to weigh, make up a solution in a volumetric flask and dilute it."
 competencies: [konzentration-von-loesungen]
 blocks:
+  - type: text
+    text:
+      de: |
+        **Wie viel wiegst du ab?** Du brauchst 250 mL Kochsalzlösung mit der Konzentration 0,20 mol/L.
+        Kochsalz ist Natriumchlorid, NaCl. Die **Konzentration** sagt, wie viel Stoffmenge in jedem Liter Lösung steckt.
+      en: |
+        **How much do you weigh out?** You need 250 mL of table salt solution with a concentration of 0.20 mol/L.
+        Table salt is sodium chloride, NaCl. The **concentration** tells you which amount of substance is in each litre of
+        solution.
+  - type: section
+    id: masse
+    title: { de: "Von der Konzentration zur Masse", en: "From concentration to mass" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Eine Waage misst keine Stoffmenge in mol, sondern eine Masse in Gramm. Deshalb rechnest du in zwei Schritten.
+            Die **molare Masse** $M$ sagt, wie viel Gramm 1 mol eines Stoffes wiegt. Für NaCl addierst du die Werte für
+            Na und Cl: $22{,}99 + 35{,}45 = 58{,}44\ \text{g/mol}$.
+
+            1. Stoffmenge: $n = c \cdot V$. Das Volumen $V$ setzt du in Litern ein: $250\ \text{mL} = 0{,}250\ \text{L}$.
+            2. Masse: $m = n \cdot M$
+          en: |
+            A balance does not measure an amount of substance in mol, it measures a mass in grams. So you calculate in two
+            steps. The **molar mass** $M$ tells you how many grams 1 mol of a substance weighs. For NaCl you add the
+            values for Na and Cl: $22.99 + 35.45 = 58.44\ \text{g/mol}$.
+
+            1. Amount of substance: $n = c \cdot V$. Put in the volume $V$ in litres: $250\ \text{mL} = 0.250\ \text{L}$.
+            2. Mass: $m = n \cdot M$
+      - type: formula
+        formula:
+          de: 'n = 0{,}20\ \frac{\text{mol}}{\text{L}} \cdot 0{,}250\ \text{L} = 0{,}050\ \text{mol}'
+          en: 'n = 0.20\ \frac{\text{mol}}{\text{L}} \cdot 0.250\ \text{L} = 0.050\ \text{mol}'
+      - type: formula
+        formula:
+          de: 'm = 0{,}050\ \text{mol} \cdot 58{,}44\ \frac{\text{g}}{\text{mol}} \approx 2{,}92\ \text{g}'
+          en: 'm = 0.050\ \text{mol} \cdot 58.44\ \frac{\text{g}}{\text{mol}} \approx 2.92\ \text{g}'
+      - type: text
+        text:
+          de: "Gerundet auf zwei Nachkommastellen wiegst du 2,92 g Kochsalz ab."
+          en: "Rounded to two decimal places, you weigh out 2.92 g of table salt."
+  - type: section
+    id: versuch
+    title: { de: "Im Messkolben ansetzen", en: "Making it up in a volumetric flask" }
+    blocks:
+      - type: text
+        text:
+          de: "Zuerst löst du das abgewogene Salz in wenig Wasser. Schau, was im Becherglas geschieht."
+          en: "First you dissolve the weighed salt in a little water. Watch what happens in the beaker."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: []
+          sicherheit: []
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: {}
+          schritte:
+            - satz: { de: "2,92 g Kochsalz liegen im Becherglas.", en: "2.92 g of table salt lie in the beaker." }
+              inhalt: { feststoff: weiss }
+              stand: {}
+            - satz:
+                { de: "Du gibst Wasser dazu, viel weniger als 250 mL.", en: "You add water, much less than 250 mL." }
+              inhalt: { fluessig: 0.3, farbe: wasser, feststoff: weiss }
+              stand: {}
+            - satz:
+                {
+                  de: "Du rührst. Das weiße Salz ist nicht mehr zu sehen, die Lösung ist klar.",
+                  en: "You stir. The white salt can no longer be seen, the solution is clear.",
+                }
+              inhalt: { fluessig: 0.3, farbe: wasser }
+              stand: {}
+        nojs:
+          de: "Bild: 2,92 g weißes Kochsalz liegen im Becherglas. Du gibst wenig Wasser dazu und rührst, dann ist die Lösung klar."
+          en: "Picture: 2.92 g of white table salt lie in a beaker. You add a little water and stir, then the solution is clear."
+      - type: definition
+        term: { de: "Messkolben", en: "Volumetric flask" }
+        explanation:
+          de: "Ein Messkolben ist ein Glaskolben mit langem, engem Hals und einem Strich. Ist er bis zum Strich gefüllt, enthält er genau das Volumen, das auf ihm steht."
+          en: "A volumetric flask is a glass flask with a long, narrow neck and one line. Filled up to the line, it holds exactly the volume written on it."
+      - type: figure
+        image: images/messkolben.svg
+        alt:
+          de: "Drei Bilder eines Messkolbens: 1 Die Lösung fließt aus dem Becherglas durch einen Trichter in den Kolben. 2 Aus einer Pipette tropft Wasser, bis die Flüssigkeit am Strich steht. 3 Der Kolben hat einen Stopfen und wird geschwenkt."
+          en: "Three pictures of a volumetric flask: 1 The solution flows from the beaker through a funnel into the flask. 2 Water drips from a pipette until the liquid is at the line. 3 The flask has a stopper and is being swirled."
+        caption:
+          de: |
+            **Stoff.** 1 Gieße die Lösung in den Messkolben. Spüle Becherglas und Trichter mit etwas Wasser nach, damit kein
+            Salz zurückbleibt. 2 Fülle mit Wasser bis zum Strich auf, die letzten Tropfen mit der Pipette.
+            3 Stopfen drauf und mehrmals umdrehen, damit die Lösung überall gleich ist.
+          en: |
+            **Substance.** 1 Pour the solution into the volumetric flask. Rinse beaker and funnel with a little water so
+            that no salt is left behind. 2 Fill up with water to the line, the last drops with a pipette.
+            3 Put the stopper in and turn the flask over several times so the solution is the same everywhere.
+        source: { de: "eigene Zeichnung", en: "own drawing" }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Die 250 mL gelten für die **Lösung**, nicht für das Wasser. Auch das gelöste Salz nimmt Platz ein. Deshalb gibst
+            du nicht 250 mL Wasser zum Salz, sondern füllst bis zum Strich auf.
+          en: |
+            The 250 mL refer to the **solution**, not to the water. The dissolved salt takes up space too. So you do not
+            add 250 mL of water to the salt, you fill up to the line.
+  - type: section
+    id: verduennen
+    title: { de: "Eine Lösung verdünnen", en: "Diluting a solution" }
+    blocks:
+      - type: definition
+        term: { de: "Verdünnen", en: "Dilution" }
+        explanation:
+          de: "Beim Verdünnen gibst du Wasser zu einer Lösung. Die Stoffmenge des gelösten Stoffes bleibt gleich, das Volumen wird größer, also sinkt die Konzentration."
+          en: "In dilution you add water to a solution. The amount of dissolved substance stays the same, the volume gets bigger, so the concentration drops."
+      - type: text
+        text:
+          de: |
+            Weil die Stoffmenge gleich bleibt, gilt vorher und nachher: $c_1 \cdot V_1 = c_2 \cdot V_2$. Dabei ist $V_2$
+            das Volumen der fertigen Lösung, nicht das zugegebene Wasser.
+          en: |
+            Because the amount of substance stays the same, before and after: $c_1 \cdot V_1 = c_2 \cdot V_2$. Here $V_2$
+            is the volume of the finished solution, not the water you add.
+      - type: example
+        title: { de: "Beispiel", en: "Example" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Du hast 100 mL Lösung mit 0,50 mol/L und willst 0,10 mol/L.
+
+                $V_2 = \frac{c_1 \cdot V_1}{c_2} = \frac{0{,}50 \cdot 100\ \text{mL}}{0{,}10} = 500\ \text{mL}$
+
+                Du füllst also mit Wasser auf 500 mL auf.
+              en: |
+                You have 100 mL of solution with 0.50 mol/L and want 0.10 mol/L.
+
+                $V_2 = \frac{c_1 \cdot V_1}{c_2} = \frac{0.50 \cdot 100\ \text{mL}}{0.10} = 500\ \text{mL}$
+
+                So you fill up with water to 500 mL.
   - type: section
     id: uebung
     title: { de: "Aufgaben", en: "Exercises" }
     blocks:
+      - type: generated
+        id: einwaage
+        given:
+          s: { pick: 1, from: { data: salze } }
+          c: { oneOf: [0.1, 0.2, 0.4, 0.5] }
+          V: { oneOf: [50, 100, 200, 500] }
+        where: ["s.anionenJeFormel == 1"]
+        task:
+          text:
+            de: "Du setzt {{V}} mL {{s.name}}-Lösung mit {{c}} mol/L an. Die molare Masse von {{s.formel}} ist {{s.masse}} g/mol. Wie viel Gramm wiegst du ab? Runde auf zwei Nachkommastellen."
+            en: "You make up {{V}} mL of {{s.name}} solution with {{c}} mol/L. The molar mass of {{s.formel}} is {{s.masse}} g/mol. How many grams do you weigh out? Round to two decimal places."
+        answer:
+          {
+            value: "round(c * V / 1000 * s.masse, 2)",
+            compare: { number: { decimals: 2, tolerance: 0.006, unit: { de: "g", en: "g" } } },
+          }
+        mistakes:
+          - value: "round(c * V * s.masse, 2)"
+            message:
+              {
+                de: "Das Volumen steht noch in mL. Rechne es zuerst in Liter um.",
+                en: "The volume is still in mL. Convert it to litres first.",
+              }
+          - value: "round(c * s.masse, 2)"
+            message:
+              {
+                de: "Das gilt für genau 1 L Lösung. Wie viel Liter setzt du an?",
+                en: "That holds for exactly 1 L of solution. How many litres are you making?",
+              }
+          - value: "round(c * V / 1000 / s.masse, 2)"
+            message:
+              {
+                de: "Du hast durch die molare Masse geteilt. Prüfe die Einheiten: mol mal g/mol ergibt g.",
+                en: "You divided by the molar mass. Check the units: mol times g/mol gives g.",
+              }
+        hint:
+          {
+            de: "Erst $n = c \\cdot V$ (in L), dann $m = n \\cdot M$.",
+            en: "First $n = c \\cdot V$ (in L), then $m = n \\cdot M$.",
+          }
+        steps:
+          - de: "Stoffmenge: $n = c \\cdot V$ mit {{c}} mol/L und {{V}} mL in Liter."
+            en: "Amount of substance: $n = c \\cdot V$ with {{c}} mol/L and {{V}} mL in litres."
+          - de: "Mal {{s.masse}} g/mol ergibt {{answer}} g."
+            en: "Times {{s.masse}} g/mol gives {{answer}} g."
+      - type: single-choice
+        id: ueber-den-strich
+        text:
+          de: "Beim Auffüllen steht die Kochsalzlösung am Ende deutlich über dem Strich. Was tust du?"
+          en: "After filling up, the table salt solution is clearly above the line. What do you do?"
+        options:
+          - text:
+              {
+                de: "Ich sauge mit der Pipette ab, bis der Strich stimmt.",
+                en: "I draw liquid off with the pipette until it matches the line.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die abgesaugte Flüssigkeit nimmt Salz mit. Im Kolben ist dann zu wenig davon.",
+                en: "The liquid you draw off takes salt with it. Then there is too little salt in the flask.",
+              }
+          - text: { de: "Ich setze die Lösung neu an.", en: "I make up the solution again." }
+            correct: true
+            info:
+              {
+                de: "Die Salzmenge stimmt, aber sie ist auf zu viel Volumen verteilt. Das lässt sich nicht einfach zurücknehmen.",
+                en: "The amount of salt is right, but it is spread over too much volume. You cannot simply take that back.",
+              }
+          - text: { de: "Ich gebe nach Augenmaß noch etwas Salz dazu.", en: "I add a little more salt by eye." }
+            correct: false
+            info:
+              {
+                de: "Dann weißt du weder die Stoffmenge noch das Volumen genau.",
+                en: "Then you know neither the amount of substance nor the volume exactly.",
+              }
+          - text:
+              {
+                de: "Nichts: Die Konzentration bleibt gleich, das Salz ist ja abgewogen.",
+                en: "Nothing: the concentration is the same, since the salt was weighed.",
+              }
+            correct: false
+            info:
+              {
+                de: "Konzentration ist Stoffmenge je Volumen. Ändert sich das Volumen, ändert sie sich mit.",
+                en: "Concentration is amount per volume. If the volume changes, so does the concentration.",
+              }
+        explanation:
+          de: "Die Konzentration hängt an Stoffmenge und Volumen. Nur wenn beide stimmen, stimmt sie."
+          en: "The concentration depends on amount of substance and volume. Only if both are right is it right."
+        hint:
+          {
+            de: "Überlege, was im Kolben gelöst ist, auch oberhalb des Strichs.",
+            en: "Think about what is dissolved in the flask, above the line too.",
+          }
       - type: true-false
-        id: platzhalter
-        text: { de: "Diese Seite ist noch in Arbeit.", en: "This page is still being written." }
-        answer: true
-        explanation: { de: "Platzhalter.", en: "Placeholder." }
+        id: teilprobe
+        text:
+          de: "Aus 250 mL Kochsalzlösung mit 0,20 mol/L füllst du 25 mL in ein Becherglas. Weil es zehnmal weniger ist, hat die Probe nur noch 0,020 mol/L."
+          en: "From 250 mL of table salt solution with 0.20 mol/L you pour 25 mL into a beaker. Because that is ten times less, the sample has only 0.020 mol/L."
+        answer: false
+        explanation:
+          de: "In der Probe ist zwar zehnmal weniger Stoffmenge, aber auch zehnmal weniger Volumen. Stoffmenge je Volumen bleibt gleich. Die Konzentration sinkt erst, wenn du Wasser zugibst."
+          en: "The sample holds ten times less substance, but also ten times less volume. Amount per volume stays the same. The concentration only drops when you add water."
+        hint:
+          {
+            de: "Vergleiche Stoffmenge und Volumen der Probe.",
+            en: "Compare the amount of substance and the volume of the sample.",
+          }
+      - type: generated
+        id: verduennen-volumen
+        given:
+          c1: { oneOf: [0.4, 0.5, 0.8, 1.0, 2.0] }
+          c2: { oneOf: [0.05, 0.1, 0.2, 0.25] }
+          v1: { oneOf: [10, 20, 25, 50] }
+        where: ["c1 / c2 >= 2", "decimals(c1 * v1 / c2) == 0", "c1 * v1 / c2 <= 1000"]
+        task:
+          text:
+            de: "Du verdünnst {{v1}} mL Lösung mit {{c1}} mol/L auf {{c2}} mol/L. Auf wie viele mL füllst du auf?"
+            en: "You dilute {{v1}} mL of solution with {{c1}} mol/L to {{c2}} mol/L. Up to how many mL do you fill it?"
+        answer: { value: "c1 * v1 / c2", compare: { number: { decimals: 0, unit: { de: "mL", en: "mL" } } } }
+        mistakes:
+          - value: "c1 * v1 / c2 - v1"
+            message:
+              {
+                de: "Das ist nur das Wasser, das dazukommt. Gefragt ist das Volumen der fertigen Lösung.",
+                en: "That is only the water you add. The question asks for the volume of the finished solution.",
+              }
+          - value: "c2 * v1 / c1"
+            message:
+              {
+                de: "Beim Verdünnen wird das Volumen größer. Prüfe, welche Konzentration oben steht.",
+                en: "Dilution makes the volume bigger. Check which concentration belongs on top.",
+              }
+        hint:
+          {
+            de: "Die Stoffmenge bleibt gleich: $c_1 \\cdot V_1 = c_2 \\cdot V_2$.",
+            en: "The amount stays the same: $c_1 \\cdot V_1 = c_2 \\cdot V_2$.",
+          }
+        steps:
+          - de: "Stoffmenge vorher: {{c1}} mol/L mal {{v1}} mL."
+            en: "Amount before: {{c1}} mol/L times {{v1}} mL."
+          - de: "Teile durch {{c2}} mol/L: {{answer}} mL."
+            en: "Divide by {{c2}} mol/L: {{answer}} mL."
+      - type: ordering
+        id: verduennen-schritte
+        text:
+          de: "Du willst aus einer konzentrierten Lösung genau eine verdünnte im Messkolben herstellen. Ordne die Schritte."
+          en: "You want to make an exact dilute solution from a concentrated one in a volumetric flask. Put the steps in order."
+        items:
+          - { de: "Volumen berechnen", en: "Calculate volume" }
+          - { de: "Abmessen", en: "Measure out" }
+          - { de: "In den Kolben", en: "Into the flask" }
+          - { de: "Bis zum Strich", en: "Up to the line" }
+          - { de: "Umdrehen", en: "Turn over" }
+        explanation:
+          de: "Erst rechnen, dann abmessen und umfüllen. Aufgefüllt wird zum Schluss bis zum Strich, gemischt wird danach."
+          en: "Calculate first, then measure and transfer. Fill up to the line at the end and mix afterwards."
+        hint: { de: "Gemischt wird erst, wenn das Volumen stimmt.", en: "Mix only once the volume is right." }
+      - type: note
+        title: { de: "Rückblick", en: "Looking back" }
+        blocks:
+          - type: text
+            text:
+              de: "Deine Lösung steht im Regal. Du hast aus der Konzentration die Masse berechnet, das Salz gelöst, bis zum Strich aufgefüllt und eine Lösung verdünnt."
+              en: "Your solution is on the shelf. You calculated the mass from the concentration, dissolved the salt, filled up to the line and diluted a solution."
