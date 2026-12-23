@@ -4,7 +4,7 @@
 // colours as in C-05 (lernapps/apps#428). Goggles: ISO 7010 M004, public domain,
 // https://commons.wikimedia.org/wiki/File:ISO_7010_M004.svg
 import { computed, ref, useId } from "vue";
-import { ARTEN, STUFEN, TROPFEN, fuelle, ml, stand } from "./TitrationAnzeige.ts";
+import { ARTEN, TROPFEN, ZUGABEN, type Menge, fuelle, ml, stand, zugeben } from "./TitrationAnzeige.ts";
 
 defineOptions({ nojs: "caption" });
 
@@ -22,49 +22,65 @@ const props = defineProps<{
     zugeben: string;
     /** "1 Tropfen zugeben ({v} mL)" */
     tropfen: string;
-    ende: string;
+    stopp: string;
     zurueck: string;
     neu: string;
     gelb: string;
     gruen: string;
     blau: string;
-    /** "pH etwa {ph}" */
-    ph: string;
     lupe: string;
-    /** Added after a count with an incomplete ball, e.g. "und ein Teil" */
+    /** After whole balls, e.g. "{n} und 1 angebrochene" */
     teil: string;
-    /** "Reaktionen bisher: {n}, neue Wasser-Moleküle: {w}" */
-    reaktionen: string;
+    /** Less than one ball, e.g. "1 angebrochene" */
+    nurTeil: string;
     start: string;
     sauer: string;
     knapp: string;
     neutral: string;
     ueber: string;
+    /** What closing the tap tells, by the colour at that moment; never a volume. */
+    stoppGelb: string;
+    stoppGruen: string;
+    stoppBlau: string;
     dezimal: string;
   };
 }>();
 
-const schritt = ref(0);
-const s = computed(() => stand(schritt.value));
+/** The volumes so far, for "Zurück"; the last one is what is in the beaker. */
+const verlauf = ref([0]);
+const gestoppt = ref(false);
+const s = computed(() => stand(verlauf.value[verlauf.value.length - 1]!));
 const bildId = useId();
 
 const NAMEN = { h3o: "H₃O⁺", cl: "Cl⁻", na: "Na⁺", oh: "OH⁻" } as const;
 
-const zahl = (m: { voll: number; teil: boolean }) => (m.teil ? `${m.voll} ${props.texte.teil}` : String(m.voll));
-const knopf = computed(() => {
-  const { zugabe } = s.value;
-  if (!zugabe) return props.texte.ende;
-  const v = ml(zugabe, props.texte.dezimal);
-  return fuelle(zugabe === TROPFEN ? props.texte.tropfen : props.texte.zugeben, { v });
-});
-const phText = computed(() => fuelle(props.texte.ph, { ph: s.value.ph.toFixed(1).replace(".", props.texte.dezimal) }));
+const zahl = (m: Menge) => {
+  if (!m.teil) return String(m.voll);
+  return m.voll ? fuelle(props.texte.teil, { n: m.voll }) : props.texte.nurTeil;
+};
+const knopf = (zugabe: number) =>
+  fuelle(zugabe === TROPFEN ? props.texte.tropfen : props.texte.zugeben, { v: ml(zugabe, props.texte.dezimal) });
 const zugegeben = computed(() => fuelle(props.texte.zugegeben, { v: ml(s.value.v, props.texte.dezimal) }));
+const urteil = computed(
+  () => ({ gelb: props.texte.stoppGelb, gruen: props.texte.stoppGruen, blau: props.texte.stoppBlau })[s.value.farbe],
+);
 /** Height of the lye left in the burette (16 mL full) and of the liquid in the beaker. */
 const buerette = computed(() => 110 * (1 - s.value.v / 1600));
 const pegel = computed(() => 30 + s.value.v / 40);
 
-function weiter(delta: number): void {
-  schritt.value = Math.min(STUFEN.length - 1, Math.max(0, schritt.value + delta));
+function gib(zugabe: number): void {
+  const v = zugeben(s.value.v, zugabe);
+  if (v === s.value.v) return;
+  verlauf.value.push(v);
+  gestoppt.value = false;
+}
+function zurueck(): void {
+  if (verlauf.value.length > 1) verlauf.value.pop();
+  gestoppt.value = false;
+}
+function neu(): void {
+  verlauf.value = [0];
+  gestoppt.value = false;
 }
 </script>
 
@@ -95,18 +111,16 @@ function weiter(delta: number): void {
           <rect class="glas" x="70" y="4" width="20" height="114" rx="2" />
           <rect class="lauge" x="72" :y="116 - buerette" width="16" :height="buerette" />
           <path class="glas" d="M76 118v14h8v-14M70 125h20" />
-          <path :key="s.i" :class="['tropfen', { faellt: s.i > 0 }]" d="M80 134q7 10 0 13q-7-3 0-13z" />
+          <path :key="s.v" :class="['tropfen', { faellt: s.v > 0 }]" d="M80 134q7 10 0 13q-7-3 0-13z" />
           <rect :class="['loesung', s.farbe]" x="34" :y="250 - pegel" width="92" :height="pegel" rx="4" />
           <path class="glas" d="M32 150v92q0 10 10 10h76q10 0 10-10v-92" />
         </svg>
-        <p class="titration-mitte">
+        <p class="titration-mitte" aria-live="polite">
           {{ texte.buerette }}<br />
           <strong>{{ zugegeben }}</strong
           ><br />
           {{ texte.probe }}<br />
-          <strong>{{ texte[s.farbe] }}</strong
-          ><br />
-          {{ phText }}
+          <strong>{{ texte[s.farbe] }}</strong>
         </p>
       </section>
 
@@ -133,23 +147,25 @@ function weiter(delta: number): void {
         <p>
           <span class="titration-marke formel">{{ texte.formel }}</span> H₃O⁺ + OH⁻ → 2 H₂O
         </p>
-        <p>
-          {{
-            fuelle(texte.reaktionen, {
-              n: zahl(s.reaktionen),
-              w: zahl({ voll: 2 * s.reaktionen.voll, teil: s.reaktionen.teil }),
-            })
-          }}
-        </p>
       </section>
     </div>
 
     <div class="titration-knoepfe">
-      <button type="button" class="haupt" :aria-disabled="!s.zugabe" @click="weiter(1)">{{ knopf }}</button>
-      <button type="button" :aria-disabled="s.i === 0" @click="weiter(-1)">{{ texte.zurueck }}</button>
-      <button type="button" :aria-disabled="s.i === 0" @click="schritt = 0">{{ texte.neu }}</button>
+      <button
+        v-for="z in ZUGABEN"
+        :key="z"
+        type="button"
+        class="haupt"
+        :aria-disabled="zugeben(s.v, z) === s.v"
+        @click="gib(z)"
+      >
+        {{ knopf(z) }}
+      </button>
+      <button type="button" class="haupt" @click="gestoppt = true">{{ texte.stopp }}</button>
+      <button type="button" :aria-disabled="verlauf.length === 1" @click="zurueck">{{ texte.zurueck }}</button>
+      <button type="button" :aria-disabled="verlauf.length === 1" @click="neu">{{ texte.neu }}</button>
     </div>
-    <p class="titration-satz" aria-live="polite">{{ zugegeben }}. {{ texte[s.farbe] }}. {{ texte[s.lage] }}</p>
+    <p class="titration-satz" aria-live="polite">{{ gestoppt ? urteil : texte[s.lage] }}</p>
   </div>
 </template>
 

@@ -9,9 +9,11 @@ export const SAEURE = 1200;
 export const PROBE = 1000;
 /** One ball in the magnifier stands for 0,2 mmol. */
 export const KUGEL = 200;
-/** Lye added after each step, in 0,01 mL: coarse at first, drop by drop (0,05 mL) around the end. */
-export const STUFEN = [0, 200, 400, 600, 800, 1000, 1100, 1190, 1195, 1200, 1205, 1400] as const;
+/** What the learner can let out of the burette, in 0,01 mL: 2 mL, half a mL, one drop. */
+export const ZUGABEN = [200, 50, 5] as const;
 export const TROPFEN = 5;
+/** The burette holds 16 mL. */
+export const VOLL = 1600;
 const KW = 1e-14;
 
 export interface Menge {
@@ -56,23 +58,19 @@ export function lage(v: number): Lage {
   return SAEURE - v < KUGEL ? "knapp" : "sauer";
 }
 
-export function stand(schritt: number) {
-  const i = Math.min(STUFEN.length - 1, Math.max(0, Math.trunc(schritt) || 0));
-  const v = STUFEN[i]!;
+export function stand(v: number) {
   const n = ionen(v);
-  const wert = ph(v);
   return {
-    i,
     v,
-    ph: wert,
-    farbe: farbe(wert),
+    farbe: farbe(ph(v)),
     lage: lage(v),
     kugeln: Object.fromEntries(ARTEN.map((a) => [a, menge(n[a])])) as Record<Art, Menge>,
-    /** Pairs of H₃O⁺ and OH⁻ that have reacted so far, in balls. */
-    reaktionen: menge(Math.min(v, SAEURE)),
-    /** What the next step adds, in 0,01 mL; 0 at the last step. */
-    zugabe: (STUFEN[i + 1] ?? v) - v,
   };
+}
+
+/** The volume after letting out `zugabe` more; unchanged when the burette does not hold that much. */
+export function zugeben(v: number, zugabe: number): number {
+  return v + zugabe > VOLL ? v : v + zugabe;
 }
 
 /** Volume in mL with two decimals. */

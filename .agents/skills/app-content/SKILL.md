@@ -27,8 +27,8 @@ Hessen (Adressen im Plan). NRW ungeprüft. Kein Material eines Creators.
     `saeure-base/protonen` (geplant).
   - `neutralisation`: Ich kann eine Neutralisation mit einer Reaktionsgleichung beschreiben.
     `saeure-base/neutralisation` (geplant),
-    `saeure-base/titration` (Musterseite: `umschlag`, `probe`, `saeure-konzentration`, `schwefelsaeure-volumen`,
-    `immer-neutral`, `ablauf`).
+    `saeure-base/titration` (Musterseite: `ionen-verlauf`, `teilchen-verlauf`, `umschlag`, `probe`,
+    `saeure-konzentration`, `schwefelsaeure-volumen`, `immer-neutral`).
 - Wiederholungen (`recap`, höchstens 2 Übungen): `salze/das-brauchst-du` (`ionengitter`,
   `partialladungen-und-dipole`, `loeslichkeit`, `stoffmenge-und-molare-masse`), `saeure-base/das-brauchst-du`
   (`ionen-in-sauren-und-alkalischen-loesungen`, `reaktionsgleichung-aufstellen`).
@@ -83,7 +83,7 @@ die anderen sind geplant.
 | Auswerten (Titration) | `neutralisation` | `generated`, `multiple-choice`, `ordering` | n(Säure) = n(Lauge) · Faktor / Volumina, c, Wertigkeit | im Generator |
 
 - Fehlvorstellungen sind die Ablenker; Rückmeldungen nennen Fehler und Weg, nie das Ergebnis.
-- Generatoren exportieren `naiv(task)`; Test über 67 Seeds: naiver Löser in ≥ 70 % falsch, keine feste Antwort in
+- Generatoren exportieren `naiv(task)` (in `test/naiv.test.ts`, je Generator ein Eintrag); Test über 67 Seeds: naiver Löser in ≥ 70 % falsch, keine feste Antwort in
   > 30 % richtig. `ordering` ohne Zahlen; richtige Option an wechselnden Stellen.
 - „Neutralisation ergibt immer pH 7“ nur mit ungleichen Stoffmengen widerlegen. Keine schwachen Säuren.
 
@@ -93,7 +93,7 @@ die anderen sind geplant.
 - Eigene Komponenten (geplant): `TitrationAnzeige`, `AufloesenAnzeige`, `KonzentrationAnzeige`; Zeichnung Messkolben
   (`src/images/`). Fremd, nie nachbauen, Platz bleibt leer: C-01, C-02, C-05, C-06.
 - `titration`: 10,00 mL Salzsäure, Natronlauge 0,10 mol/L, Umschlag bei 12,00 mL, Bromthymolblau (kein
-  Phenolphthalein), 1 Kugel = 0,2 mmol. Schutzbrille zeigen (`daten/piktogramme/schutzbrille.svg`, Nachweis dort);
+  Phenolphthalein), 1 Kugel = 0,2 mmol (die Seite nennt den Wert nicht, sonst verrät die Lupe `probe`). Schutzbrille zeigen (`daten/piktogramme/schutzbrille.svg`, Nachweis dort);
   nicht für zu Hause anbieten.
 - `loesung-herstellen`: **Kochsalz**, 0,20 mol/L, 250 mL, 2,92 g.
 - `konzentration`: Kupfersulfat **nur hier** am Regler, immer mit GHS05, GHS09 und „nicht zu Hause, nicht in den
@@ -121,4 +121,5 @@ Adressen im Plan unter „Recherche“. Stoffwerte aus `daten/stoffe.yaml` vor d
 
 ## Rules learned from mistakes
 
-None yet.
+- Zahlen- und Generator-Felder brauchen `unit` (de, en), sonst wird „15 mL“ nicht gelesen (Prüfung der Musterseite).
+- Keine Aufgabe, deren Antwort im Bild oder Simulationstext steht (Prüfung der Musterseite).

@@ -1,0 +1,12 @@
+# Aus der Prüfung der Musterseite: für alle weiteren Seiten
+- Zahlenfelder: `number` mit `unit`, `generated` mit `compare.number.unit: { de, en }`.
+- Die Aufgabe sagt, wie gerundet wird; `where` passt zu den Nachkommastellen.
+- Keine Antwort darf in Bild, Lupe, Simulation oder Rückmeldung stehen; andere Werte oder Transfer nehmen.
+- Alltagswissen reicht nie („Augen schützen zuerst“ fragt man nicht). Was die Leitfrage fragt, übt eine Aufgabe.
+- Die Lernende entscheidet selbst (kein Knopf, der den Weg vorgibt).
+- Nichts Ungenutztes: kein Regler oder Bild, das keine Aufgabe braucht und dessen Farben nicht passen.
+- Jedes Fachwort und jede Einheit (mmol) vor dem ersten Vorkommen erklären; keine „0 und ein Teil“-Sätze.
+- Rückblick als `note` ans Ende des Abschnitts `uebung`, nur über Getanes.
+- Nichts doppelt anzeigen; de und en Satz für Satz gleich.
+- Kurze Texte in `ordering` (schmal bei 360 px).
+- Jeder Generator: `naiv(task)` in `test/naiv.test.ts`. `vp check --fix` nur mit eigenen Pfaden.

@@ -3,8 +3,9 @@ import {
   ARTEN,
   KUGEL,
   SAEURE,
-  STUFEN,
   TROPFEN,
+  VOLL,
+  ZUGABEN,
   farbe,
   fuelle,
   ionen,
@@ -12,6 +13,7 @@ import {
   ml,
   ph,
   stand,
+  zugeben,
 } from "./TitrationAnzeige.ts";
 
 describe("TitrationAnzeige", () => {
@@ -21,8 +23,10 @@ describe("TitrationAnzeige", () => {
     expect(ionen(1200)).toEqual({ h3o: 0, cl: 1200, na: 1200, oh: 0 });
   });
 
-  test("charge balance and reaction bookkeeping at every step", () => {
-    for (const v of STUFEN) {
+  const volumina = Array.from({ length: VOLL / TROPFEN + 1 }, (_, i) => i * TROPFEN);
+
+  test("charge balance at every volume", () => {
+    for (const v of volumina) {
       const n = ionen(v);
       expect(n.h3o + n.na).toBe(n.cl + n.oh);
       expect(n.h3o === 0 || n.oh === 0).toBe(true);
@@ -30,31 +34,35 @@ describe("TitrationAnzeige", () => {
   });
 
   test("pH, recalculated by hand (ideal solution)", () => {
-    const soll = [0.92, 1.08, 1.24, 1.43, 1.65, 2.0, 2.32, 3.34, 3.64, 7.0, 10.36, 11.92];
-    expect(STUFEN.map((v) => ph(v))).toHaveLength(soll.length);
-    STUFEN.forEach((v, i) => expect(ph(v)).toBeCloseTo(soll[i]!, 2));
+    const soll = { 0: 0.92, 600: 1.43, 1100: 2.32, 1195: 3.64, 1200: 7.0, 1205: 10.36, 1400: 11.92 };
+    for (const [v, wert] of Object.entries(soll)) expect(ph(Number(v))).toBeCloseTo(wert, 2);
   });
 
-  test("colour of bromothymol blue turns with one drop on each side of 12,00 mL", () => {
+  test("colour of bromothymol blue: green only at 12,00 mL, one drop turns it", () => {
     expect([farbe(5.9), farbe(6), farbe(7.6), farbe(7.7)]).toEqual(["gelb", "gruen", "gruen", "blau"]);
-    expect(STUFEN.map((_, i) => stand(i).farbe)).toEqual([...Array<string>(9).fill("gelb"), "gruen", "blau", "blau"]);
-    expect([1195, 1200, 1205].map((v) => STUFEN.includes(v as 1200))).toEqual([true, true, true]);
-    expect([stand(8).zugabe, stand(9).zugabe]).toEqual([TROPFEN, TROPFEN]);
+    expect(volumina.filter((v) => stand(v).farbe === "gruen")).toEqual([1200]);
+    expect([stand(1195).farbe, stand(1205).farbe]).toEqual(["gelb", "blau"]);
   });
 
-  test("balls as in the sketch; a part of a ball is marked, never shrunk", () => {
-    const voll = (i: number) => ARTEN.map((a) => stand(i).kugeln[a].voll);
+  test("balls; a part of a ball is marked, never shrunk", () => {
+    const voll = (v: number) => ARTEN.map((a) => stand(v).kugeln[a].voll);
     expect(voll(0)).toEqual([6, 6, 0, 0]);
-    expect(voll(3)).toEqual([3, 6, 3, 0]);
-    expect(voll(9)).toEqual([0, 6, 6, 0]);
-    expect(voll(11)).toEqual([0, 6, 7, 1]);
-    expect(stand(3).reaktionen).toEqual({ voll: 3, teil: false });
-    expect(stand(6).kugeln.h3o).toEqual({ voll: 0, teil: true });
-    expect(stand(6).kugeln.na).toEqual({ voll: 5, teil: true });
-    expect(stand(10).kugeln.oh).toEqual({ voll: 0, teil: true });
+    expect(voll(600)).toEqual([3, 6, 3, 0]);
+    expect(voll(1200)).toEqual([0, 6, 6, 0]);
+    expect(voll(1400)).toEqual([0, 6, 7, 1]);
+    expect(stand(1100).kugeln.h3o).toEqual({ voll: 0, teil: true });
+    expect(stand(1100).kugeln.na).toEqual({ voll: 5, teil: true });
+    expect(stand(1205).kugeln.oh).toEqual({ voll: 0, teil: true });
   });
 
-  test("situations and limits", () => {
+  test("the burette gives 2 mL, 0,5 mL or a drop, never more than it holds", () => {
+    expect(ZUGABEN).toEqual([200, 50, TROPFEN]);
+    expect(zugeben(1100, 50)).toBe(1150);
+    expect(zugeben(1500, 200)).toBe(1500);
+    expect(zugeben(1595, 5)).toBe(VOLL);
+  });
+
+  test("situations", () => {
     expect([0, 1000, 1100, 1195, 1200, 1205].map(lage)).toEqual([
       "start",
       "sauer",
@@ -63,10 +71,6 @@ describe("TitrationAnzeige", () => {
       "neutral",
       "ueber",
     ]);
-    expect(stand(-3).v).toBe(0);
-    expect(stand(99).v).toBe(1400);
-    expect(stand(99).zugabe).toBe(0);
-    expect(stand(Number.NaN).v).toBe(0);
   });
 
   test("texts", () => {
