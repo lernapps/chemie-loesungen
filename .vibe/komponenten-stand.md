@@ -31,14 +31,13 @@ Fehlt: Modell `ion` (baut #420). `aufloesen`, `protonen`, `neutralisation`: Plat
     en: "Picture: 24 balls lie close together and in order."
 ```
 
-## C-02 `VersuchAnzeige`: **nicht im Repo** (Commit gesperrt)
+## C-02 `VersuchAnzeige`: kopiert, mit `vp fmt` formatiert
 
-Die Kopie baut, typprüft und besteht ihre Tests, entspricht aber nicht der Formatierung dieser App. Der pre-commit-Haken
-(`lernapps check --pre-commit`, Regel `checks-pass`) meldet für `VersuchAnzeige.vue`, `VersuchAnzeige.test.ts`,
-`VersuchZeichen.ts`: „Found formatting issues … error: Formatting issues found“. Beheben hieße die Kopie ändern
-(nur Zeilenumbrüche, `vp check --fix`). Entscheidung offen (Koordinator: formatieren oder #418 formatiert an der Quelle).
-Bis dahin: Platz bleibt leer. Danach:
-`for f in VersuchAnzeige.vue VersuchAnzeige.ts VersuchAnzeige.test.ts VersuchZeichen.ts; do git show origin/vorgaben:konzepte/komponenten/C-02/$f > src/components/$f; done`
+**Fund fürs PR (an #418):** Die Kopie baut, typprüft und besteht ihre Tests, entspricht aber nicht der Formatierung dieser
+App; `lernapps check --pre-commit` (Regel `checks-pass`) sperrte den Commit für `VersuchAnzeige.vue`,
+`VersuchAnzeige.test.ts`, `VersuchZeichen.ts`. Entscheidung: nur mit dem Formatierer des Projekts formatiert
+(`npx vp fmt`: Umbrüche und abschließende Kommas, keine inhaltliche Änderung; auch `VersuchAnzeige.ts`). Bitte an der
+Quelle formatieren.
 
 Fehlt laut README: Waage, Ballon (brauchen wir nicht); GESTIS-Abgleich offen.
 
