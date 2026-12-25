@@ -1,0 +1,385 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Protonen wandern", en: "Protons on the move" }
+description:
+  de: "Was passiert, wenn eine Säure auf ihr Gegenstück trifft? Du verfolgst, was die Teilchen dabei tun."
+  en: "What happens when an acid meets its counterpart? You follow what the particles do."
+competencies: [saeure-base-reaktion]
+blocks:
+  - type: text
+    text:
+      de: |
+        Essig schmeckt sauer, weil er eine Säure enthält. Im Labor gibst du zu einer Säure ihr Gegenstück.
+        **Was passiert dann?**
+      en: |
+        Vinegar tastes sour because it contains an acid. In the laboratory you take an acid and add its counterpart.
+        **What happens then?**
+  - type: section
+    id: versuch
+    title: { de: "Der Versuch", en: "The experiment" }
+    blocks:
+      - type: text
+        text:
+          de: "Im Becherglas ist Salzsäure mit etwas **Bromthymolblau**. Dieser **Indikator** zeigt sauer (gelb), neutral (grün) und alkalisch (blau) an. Das Gegenstück zur Säure heißt **Lauge**. Hier kommt nach und nach **Natronlauge** dazu. Diesen Versuch machst du nicht zu Hause."
+          en: "The beaker holds hydrochloric acid with a little **bromothymol blue**. This **indicator** shows acidic (yellow), neutral (green) and alkaline (blue). The counterpart of an acid is an **alkali**. Here **sodium hydroxide solution** is added little by little. Do not do this experiment at home."
+      - type: definition
+        term: { de: "Indikator", en: "Indicator" }
+        explanation:
+          de: "Ein Indikator ist ein Farbstoff, dessen Farbe zeigt, ob eine Lösung sauer, neutral oder alkalisch ist."
+          en: "An indicator is a dye whose colour shows whether a solution is acidic, neutral or alkaline."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: []
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+          schritte:
+            - satz: { de: "Die Flüssigkeit im Becherglas ist gelb.", en: "The liquid in the beaker is yellow." }
+              inhalt: { fluessig: 0.4, farbe: gelb }
+              stand: {}
+            - satz:
+                {
+                  de: "Natronlauge ist dazugekommen. Die Flüssigkeit ist jetzt grün.",
+                  en: "Sodium hydroxide solution has been added. The liquid is green now.",
+                }
+              inhalt: { fluessig: 0.6, farbe: gruen }
+              stand: {}
+            - satz:
+                {
+                  de: "Noch mehr Natronlauge: Die Flüssigkeit ist blau.",
+                  en: "Even more sodium hydroxide solution: the liquid is blue.",
+                }
+              inhalt: { fluessig: 0.7, farbe: blau }
+              stand: {}
+        nojs:
+          de: "Versuch mit Schutzbrille, nicht für zu Hause: Salzsäure mit Bromthymolblau ist gelb. Mit Natronlauge wird sie grün, mit noch mehr Natronlauge blau."
+          en: "Experiment with safety goggles, not for home: hydrochloric acid with bromothymol blue is yellow. With sodium hydroxide solution it turns green, with even more it turns blue."
+  - type: section
+    id: saeure
+    title: { de: "Wie die Säure in Wasser entsteht", en: "How the acid forms in water" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Salzsäure entsteht, wenn sich das Gas Chlorwasserstoff (HCl) in Wasser löst. Danach findet man in der Lösung
+            keine HCl-Moleküle mehr, sondern Chlorid-Ionen Cl⁻ und **Oxonium-Ionen** H₃O⁺. Ein H₃O⁺ ist ein
+            Wasser-Molekül mit einem H⁺ mehr. Sieh nach, woher dieses H⁺ kommt.
+          en: |
+            Hydrochloric acid forms when the gas hydrogen chloride (HCl) dissolves in water. Afterwards the solution holds
+            no HCl molecules any more, but chloride ions Cl⁻ and **oxonium ions** H₃O⁺. An H₃O⁺ is a water molecule with
+            one H⁺ more. Find out where this H⁺ comes from.
+      - type: vue-component
+        component: UebergabeAnzeige
+        props:
+          geber:
+            vorher: HCl
+            nachher: Cl⁻
+            nameVorher: { de: Chlorwasserstoff-Molekül, en: Hydrogen chloride molecule }
+            nameNachher: { de: Chlorid-Ion, en: Chloride ion }
+          nehmer:
+            vorher: H₂O
+            nachher: H₃O⁺
+            nameVorher: { de: Wasser-Molekül, en: Water molecule }
+            nameNachher: { de: Oxonium-Ion, en: Oxonium ion }
+          was: H⁺
+          saetze:
+            - { de: "Ein HCl-Molekül trifft auf ein Wasser-Molekül.", en: "An HCl molecule meets a water molecule." }
+            - {
+                de: "Das HCl gibt ein H⁺ ab. Das Wasser-Molekül nimmt es auf.",
+                en: "The HCl gives away an H⁺. The water molecule takes it.",
+              }
+            - {
+                de: "Jetzt gibt es ein Chlorid-Ion und ein Oxonium-Ion.",
+                en: "Now there is a chloride ion and an oxonium ion.",
+              }
+          gleichung: HCl + H₂O → H₃O⁺ + Cl⁻
+          worte:
+            geber: { de: gibt ab, en: gives }
+            nehmer: { de: nimmt auf, en: takes }
+            vorher: { de: vorher, en: before }
+            uebergabe: { de: Übergabe, en: handover }
+            nachher: { de: nachher, en: after }
+            zeitpunkt: { de: Zeitpunkt, en: Moment }
+            teilchen: { de: Teilchen, en: Particles }
+            formel: { de: Formel, en: Formula }
+        nojs:
+          de: "Links gibt ein HCl-Molekül ein H⁺ ab, rechts nimmt ein Wasser-Molekül es auf: HCl + H₂O → H₃O⁺ + Cl⁻."
+          en: "On the left an HCl molecule gives away an H⁺, on the right a water molecule takes it: HCl + H₂O → H₃O⁺ + Cl⁻."
+      - type: definition
+        term: { de: "Oxonium-Ion", en: "Oxonium ion" }
+        explanation:
+          de: "Das Oxonium-Ion H₃O⁺ ist ein Wasser-Molekül mit einem H⁺ mehr. Es macht eine Lösung sauer."
+          en: "The oxonium ion H₃O⁺ is a water molecule with one H⁺ more. It makes a solution acidic."
+      - type: definition
+        term: { de: "Proton", en: "Proton" }
+        explanation:
+          de: "Ein H⁺ ist der Kern eines Wasserstoff-Atoms ohne sein Elektron, also ein **Proton**. Es wandert direkt von einem Teilchen zum anderen. Allein schwimmt es nicht im Wasser."
+          en: "An H⁺ is the nucleus of a hydrogen atom without its electron, that is a **proton**. It moves straight from one particle to another. It does not swim around in water on its own."
+      - type: definition
+        term: { de: "Säure und Base", en: "Acid and base" }
+        explanation:
+          de: "Eine **Säure** ist ein Teilchen, das ein Proton abgibt. Eine **Base** ist ein Teilchen, das ein Proton aufnimmt. Hier ist HCl die Säure und H₂O die Base."
+          en: "An **acid** is a particle that gives away a proton. A **base** is a particle that takes up a proton. Here HCl is the acid and H₂O is the base."
+      - type: definition
+        term: { de: "Säure-Base-Reaktion", en: "Acid-base reaction" }
+        explanation:
+          de: "Eine Reaktion, bei der ein Proton von der Säure zur Base wandert. Deshalb heißt sie auch **Protonenübergang**."
+          en: "A reaction in which a proton moves from the acid to the base. That is why it is also called **proton transfer**."
+  - type: section
+    id: lauge
+    title: { de: "Säure trifft Lauge", en: "Acid meets alkali" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            In der Natronlauge sind Natrium-Ionen Na⁺ und **Hydroxid-Ionen** OH⁻. Kommt sie in die Salzsäure, treffen
+            H₃O⁺ und OH⁻ aufeinander. Auch jetzt wandert ein Proton.
+          en: |
+            Sodium hydroxide solution holds sodium ions Na⁺ and **hydroxide ions** OH⁻. When it goes into hydrochloric
+            acid, H₃O⁺ and OH⁻ meet. Again a proton moves.
+      - type: definition
+        term: { de: "Hydroxid-Ion", en: "Hydroxide ion" }
+        explanation:
+          de: "Das Hydroxid-Ion OH⁻ ist ein negativ geladenes Teilchen aus einem O und einem H. Es macht eine Lösung alkalisch."
+          en: "The hydroxide ion OH⁻ is a negatively charged particle made of one O and one H. It makes a solution alkaline."
+      - type: vue-component
+        component: UebergabeAnzeige
+        props:
+          geber:
+            vorher: H₃O⁺
+            nachher: H₂O
+            nameVorher: { de: Oxonium-Ion, en: Oxonium ion }
+            nameNachher: { de: Wasser-Molekül, en: Water molecule }
+          nehmer:
+            vorher: OH⁻
+            nachher: H₂O
+            nameVorher: { de: Hydroxid-Ion, en: Hydroxide ion }
+            nameNachher: { de: Wasser-Molekül, en: Water molecule }
+          was: H⁺
+          saetze:
+            - {
+                de: "Das Oxonium-Ion hat ein Proton mehr als ein Wasser-Molekül.",
+                en: "The oxonium ion has one proton more than a water molecule.",
+              }
+            - {
+                de: "Das Oxonium-Ion gibt ein Proton ab. Das Hydroxid-Ion nimmt es auf.",
+                en: "The oxonium ion gives away a proton. The hydroxide ion takes it.",
+              }
+            - { de: "Es sind zwei Wasser-Moleküle entstanden.", en: "Two water molecules have formed." }
+          gleichung: H₃O⁺ + OH⁻ → 2 H₂O
+          worte:
+            geber: { de: gibt ab, en: gives }
+            nehmer: { de: nimmt auf, en: takes }
+            vorher: { de: vorher, en: before }
+            uebergabe: { de: Übergabe, en: handover }
+            nachher: { de: nachher, en: after }
+            zeitpunkt: { de: Zeitpunkt, en: Moment }
+            teilchen: { de: Teilchen, en: Particles }
+            formel: { de: Formel, en: Formula }
+        nojs:
+          de: "Links gibt ein Oxonium-Ion (H₃O⁺) ein Proton ab, rechts nimmt ein Hydroxid-Ion (OH⁻) es auf: H₃O⁺ + OH⁻ → 2 H₂O."
+          en: "On the left an oxonium ion (H₃O⁺) gives away a proton, on the right a hydroxide ion (OH⁻) takes it: H₃O⁺ + OH⁻ → 2 H₂O."
+      - type: text
+        text:
+          de: "Na⁺ und Cl⁻ geben und nehmen nichts. Sie bleiben gelöst. Vergleiche die Teilchen vorher und nachher. Die Wasser-Moleküle, die schon vorher da waren, sind nicht gezeichnet. Ein kleiner Kreis mit + oder − ist kein Teilchen, er zeigt die Ladung. Wasser-Moleküle, die dicht an Na⁺ und Cl⁻ liegen, bilden deren Hydrathülle: Sie sind nicht mit ihnen verbunden."
+          en: "Na⁺ and Cl⁻ neither give nor take anything. They stay dissolved. Compare the particles before and after. The water molecules that were there already are not drawn. A small circle with + or − is not a particle, it shows the charge. Water molecules close to Na⁺ and Cl⁻ form their hydration shell: they are not bonded to them."
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: ion
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            wahl: { de: Zustand, en: State }
+            pause: { de: Pause, en: Pause }
+            weiter: { de: Bewegen, en: Move }
+          arten:
+            - id: h3o
+              name: { de: Oxonium-Ion, en: oxonium ion }
+              ladung: 1
+              kugeln:
+                - { symbol: { de: H, en: H }, x: -18, y: 13 }
+                - { symbol: { de: H, en: H }, x: 18, y: 13 }
+                - { symbol: { de: H, en: H }, x: 0, y: -21 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+            - id: oh
+              name: { de: Hydroxid-Ion, en: hydroxide ion }
+              ladung: -1
+              kugeln:
+                - { symbol: { de: H, en: H }, x: 18, y: 13 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+            - id: na
+              name: { de: Natrium-Ion, en: sodium ion }
+              ladung: 1
+              kugeln: [{ symbol: { de: Na, en: Na }, x: 0, y: 0 }]
+            - id: cl
+              name: { de: Chlorid-Ion, en: chloride ion }
+              ladung: -1
+              kugeln: [{ symbol: { de: Cl, en: Cl }, x: 0, y: 0 }]
+            - id: wasser
+              name: { de: Wasser-Molekül, en: water molecule }
+              kugeln:
+                - { symbol: { de: H, en: H }, x: -18, y: 13 }
+                - { symbol: { de: H, en: H }, x: 18, y: 13 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+          szenen:
+            - id: vorher
+              name: { de: vorher, en: before }
+              anordnung: geloest
+              satz:
+                {
+                  de: "Salzsäure und Natronlauge kommen zusammen.",
+                  en: "Hydrochloric acid and sodium hydroxide solution come together.",
+                }
+              teilchen:
+                [{ art: h3o, anzahl: 3 }, { art: cl, anzahl: 3 }, { art: na, anzahl: 3 }, { art: oh, anzahl: 3 }]
+            - id: nachher
+              name: { de: nachher, en: after }
+              anordnung: geloest
+              satz:
+                {
+                  de: "Aus H₃O⁺ und OH⁻ sind Wasser-Moleküle geworden.",
+                  en: "H₃O⁺ and OH⁻ have turned into water molecules.",
+                }
+              teilchen: [{ art: cl, anzahl: 3 }, { art: na, anzahl: 3 }, { art: wasser, anzahl: 6 }]
+        nojs:
+          de: "Bild: Vorher sind H₃O⁺, Cl⁻, Na⁺ und OH⁻ gelöst. Nachher sind Na⁺ und Cl⁻ noch da, aus H₃O⁺ und OH⁻ sind Wasser-Moleküle geworden."
+          en: "Picture: before, H₃O⁺, Cl⁻, Na⁺ and OH⁻ are dissolved. After, Na⁺ and Cl⁻ are still there, and H₃O⁺ and OH⁻ have turned into water molecules."
+  - type: section
+    id: uebung
+    title: { de: "Aufgaben", en: "Exercises" }
+    blocks:
+      - type: true-false
+        id: freies-proton
+        text:
+          de: "In Salzsäure schwimmen viele einzelne H⁺ frei zwischen den Wasser-Molekülen."
+          en: "In hydrochloric acid many single H⁺ swim freely between the water molecules."
+        answer: false
+        explanation:
+          de: "Ein Proton bleibt nicht allein. Ein Wasser-Molekül nimmt es auf, und es entsteht ein Oxonium-Ion."
+          en: "A proton does not stay alone. A water molecule takes it up, and an oxonium ion forms."
+        hint: { de: "Wer nimmt das Proton von HCl auf?", en: "Which particle takes the proton from HCl?" }
+      - type: single-choice
+        id: brom-base
+        text:
+          de: "Das Gas Bromwasserstoff löst sich in Wasser: HBr + H₂O → H₃O⁺ + Br⁻. Welches Teilchen ist hier die Base?"
+          en: "The gas hydrogen bromide dissolves in water: HBr + H₂O → H₃O⁺ + Br⁻. Which particle is the base here?"
+        options:
+          - text: { de: "HBr", en: "HBr" }
+            correct: false
+            info: { de: "HBr hat nachher ein H weniger.", en: "Afterwards HBr has one H less." }
+          - text: { de: "H₂O", en: "H₂O" }
+            correct: true
+            info: { de: "H₂O hat nachher ein H mehr.", en: "Afterwards H₂O has one H more." }
+          - text: { de: "Br⁻", en: "Br⁻" }
+            correct: false
+            info:
+              {
+                de: "Frage bei den Teilchen auf der linken Seite: Wer nimmt das Proton auf?",
+                en: "Ask about the particles on the left side: which one takes up the proton?",
+              }
+        explanation:
+          de: "Die Base nimmt das Proton auf. Vergleiche jedes Teilchen vorher und nachher: Wer hat ein H mehr?"
+          en: "The base takes up the proton. Compare each particle before and after: which one has one H more?"
+        hint: { de: "Zähle die H vorher und nachher.", en: "Count the H before and after." }
+      - type: matching
+        id: ammoniak-rollen
+        text:
+          de: "Die Gase Ammoniak und Chlorwasserstoff bilden einen weißen Rauch aus einem Salz: NH₃ + HCl → NH₄⁺ + Cl⁻. Welche Rolle hat welches Teilchen?"
+          en: "The gases ammonia and hydrogen chloride form a white smoke of a salt: NH₃ + HCl → NH₄⁺ + Cl⁻. Which role does each particle have?"
+        pairs:
+          - { left: { de: "HCl", en: "HCl" }, right: { de: "gibt ein Proton ab", en: "gives away a proton" } }
+          - { left: { de: "NH₃", en: "NH₃" }, right: { de: "nimmt ein Proton auf", en: "takes up a proton" } }
+          - {
+              left: { de: "NH₄⁺", en: "NH₄⁺" },
+              right: { de: "ist durch die Aufnahme entstanden", en: "formed when a proton is taken up" },
+            }
+          - {
+              left: { de: "Cl⁻", en: "Cl⁻" },
+              right: { de: "bleibt nach der Abgabe übrig", en: "left after a proton is given away" },
+            }
+        explanation:
+          de: "Hier ist kein Wasser beteiligt, und trotzdem wandert ein Proton: von der Säure HCl zur Base NH₃."
+          en: "No water is involved here, and still a proton moves: from the acid HCl to the base NH₃."
+        hint: { de: "Welches Teilchen verliert ein H?", en: "Which particle loses an H?" }
+      - type: single-choice
+        id: schwefel-rest
+        text:
+          de: "Ein Molekül Schwefelsäure H₂SO₄ gibt ein Proton an Wasser ab. Welches Teilchen bleibt von der Schwefelsäure übrig?"
+          en: "A sulfuric acid molecule H₂SO₄ gives one proton to water. Which particle is left of the sulfuric acid?"
+        options:
+          - text: { de: "HSO₄⁺", en: "HSO₄⁺" }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Ladungen vorher und nachher: Was nimmt das Proton mit?",
+                en: "Compare the charges before and after: what does the proton take with it?",
+              }
+          - text: { de: "HSO₄⁻", en: "HSO₄⁻" }
+            correct: true
+            info:
+              { de: "Ein H weniger und eine positive Ladung weniger.", en: "One H less and one positive charge less." }
+          - text: { de: "H₃SO₄⁺", en: "H₃SO₄⁺" }
+            correct: false
+            info:
+              {
+                de: "Das wäre ein Teilchen, das ein Proton aufgenommen hat.",
+                en: "That would be a particle that has taken up a proton.",
+              }
+          - text: { de: "H₂SO₄⁻", en: "H₂SO₄⁻" }
+            correct: false
+            info:
+              {
+                de: "So hätte es ein Elektron aufgenommen. Hier wandert aber ein Proton.",
+                en: "That would mean it took up an electron. But here a proton moves.",
+              }
+        explanation:
+          de: "Wer ein Proton abgibt, verliert ein H und eine positive Ladung."
+          en: "A particle that gives away a proton loses one H and one positive charge."
+        hint:
+          {
+            de: "Was ändert sich, wenn ein H⁺ weggeht: Atome und Ladung?",
+            en: "What changes when an H⁺ leaves: atoms and charge?",
+          }
+      - type: multiple-choice
+        id: uebergang-erkennen
+        text:
+          de: "Bei welchen Vorgängen wandert ein Proton von einem Teilchen zu einem anderen? (e⁻ steht für ein Elektron.)"
+          en: "In which of these does a proton move from one particle to another? (e⁻ stands for an electron.)"
+        options:
+          - text: { de: "HNO₃ + H₂O → H₃O⁺ + NO₃⁻", en: "HNO₃ + H₂O → H₃O⁺ + NO₃⁻" }
+            correct: true
+            info: { de: "Das H⁺ geht von HNO₃ zum Wasser.", en: "The H⁺ goes from HNO₃ to water." }
+          - text: { de: "H₃O⁺ + NH₃ → H₂O + NH₄⁺", en: "H₃O⁺ + NH₃ → H₂O + NH₄⁺" }
+            correct: true
+            info: { de: "Das H⁺ geht von H₃O⁺ zu NH₃.", en: "The H⁺ goes from H₃O⁺ to NH₃." }
+          - text: { de: "NaCl löst sich: Na⁺ und Cl⁻ sind frei.", en: "NaCl dissolves: Na⁺ and Cl⁻ are free." }
+            correct: false
+            info:
+              {
+                de: "Die Ionen waren schon da. Sie trennen sich nur.",
+                en: "The ions were already there. They only separate.",
+              }
+          - text: { de: "Na → Na⁺ + e⁻", en: "Na → Na⁺ + e⁻" }
+            correct: false
+            info: { de: "Hier geht ein Elektron weg, kein Proton.", en: "Here an electron leaves, not a proton." }
+        explanation:
+          de: "Bei einem Protonenübergang hat nachher ein Teilchen ein H weniger und ein anderes ein H mehr."
+          en: "In a proton transfer one particle ends up with one H less and another with one H more."
+        hint: { de: "Suche, wo ein H den Platz wechselt.", en: "Look for an H that changes its place." }
+      - type: note
+        title: { de: "Rückblick", en: "Looking back" }
+        blocks:
+          - type: text
+            text:
+              de: "Du hast Säuren und Basen daran erkannt, was sie tun: Die Säure gibt ein Proton ab, die Base nimmt es auf. Wasser kann ein Proton aufnehmen, und aus H₃O⁺ und OH⁻ entsteht wieder Wasser."
+              en: "You have recognised acids and bases by what they do: the acid gives away a proton, the base takes it up. Water can take up a proton, and H₃O⁺ and OH⁻ form water again."

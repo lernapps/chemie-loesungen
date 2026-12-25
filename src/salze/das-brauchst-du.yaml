@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Das brauchst du hier", en: "What you need here" }
+recap: [chemie/ionengitter, chemie/partialladungen-und-dipole, chemie/loeslichkeit, chemie/stoffmenge-und-molare-masse]
+recapTitles:
+  chemie/ionengitter: { de: "Ionengitter", en: "Ionic lattices" }
+  chemie/partialladungen-und-dipole: { de: "Partialladungen und Dipole", en: "Partial charges and dipoles" }
+  chemie/loeslichkeit: { de: "Löslichkeit in Wasser", en: "Solubility in water" }
+  chemie/stoffmenge-und-molare-masse: { de: "Stoffmenge und molare Masse", en: "Amount of substance and molar mass" }
+blocks:
+  - type: text
+    text:
+      de: |
+        **Ionengitter.** Ein **Ion** ist ein elektrisch geladenes Teilchen, zum Beispiel Na⁺ (positiv) oder Cl⁻
+        (negativ). Entgegengesetzte Ladungen ziehen sich an, gleiche stoßen sich ab. Deshalb sitzen die Ionen eines
+        festen Salzes abwechselnd an festen Plätzen: im Ionengitter. Die Formel NaCl nennt das Zahlenverhältnis: auf ein
+        Na⁺ kommt ein Cl⁻.
+      en: |
+        **Ionic lattices.** An **ion** is an electrically charged particle, for example Na⁺ (positive) or Cl⁻
+        (negative). Opposite charges attract, like charges repel. So the ions of a solid salt alternate in fixed
+        places: in an ionic lattice. The formula NaCl gives the ratio: there is one Cl⁻ for each Na⁺.
+  - type: text
+    text:
+      de: |
+        **Partialladungen und Dipole.** In einem Molekül halten Elektronen die Atome zusammen. Zieht ein Atom stärker an
+        ihnen, ist es dort ein wenig negativ (δ−) und beim Partner ein wenig positiv (δ+). Solche kleinen Ladungen
+        heißen **Partialladungen**. Liegt die negative Seite eines Moleküls der positiven gegenüber, ist es ein
+        **Dipol**. Ein Beispiel ist Chlorwasserstoff HCl: Cl ist δ−, H ist δ+.
+      en: |
+        **Partial charges and dipoles.** In a molecule, electrons hold the atoms together. If one atom pulls harder on
+        them, it is slightly negative (δ−) there and its partner slightly positive (δ+). Such small charges are called
+        **partial charges**. If one side of a molecule is negative and the opposite side positive, it is a **dipole**.
+        Hydrogen chloride HCl is an example: Cl is δ−, H is δ+.
+  - type: text
+    text:
+      de: |
+        **Löslichkeit in Wasser.** Die Löslichkeit sagt, wie viel Gramm eines Stoffes sich höchstens in 100 g Wasser
+        lösen. Sie ist für jeden Stoff anders und hängt von der Temperatur ab. Gibst du mehr hinein, bleibt der Rest
+        als Bodensatz liegen.
+      en: |
+        **Solubility in water.** The solubility tells you how many grams of a substance dissolve at most in 100 g of
+        water. It differs from substance to substance and depends on the temperature. If you add more, the rest stays
+        at the bottom.
+  - type: text
+    text:
+      de: |
+        **Stoffmenge und molare Masse.** Teilchen sind zu klein zum Abzählen. Die **Stoffmenge** $n$ zählt sie in großen
+        Paketen: 1 mol sind $6{,}02 \cdot 10^{23}$ Teilchen. Die **molare Masse** $M$ ist die Masse von 1 mol in g/mol.
+        Du addierst dafür die Atommassen aus der Formel. Für Wasser H₂O:
+        $M = 2 \cdot 1{,}008 + 16{,}00 \approx 18{,}02\ \text{g/mol}$.
+        Die Masse ist dann $m = n \cdot M$, also wiegen 0,50 mol Wasser etwa 9,01 g.
+      en: |
+        **Amount of substance and molar mass.** Particles are too small to count one by one. The **amount of substance**
+        $n$ counts them in large packs: 1 mol is $6.02 \cdot 10^{23}$ particles. The **molar mass** $M$ is the mass of
+        1 mol in g/mol. You get it by adding the atomic masses in the formula. For water H₂O:
+        $M = 2 \cdot 1.008 + 16.00 \approx 18.02\ \text{g/mol}$. The mass is then $m = n \cdot M$, so 0.50 mol of water
+        weigh about 9.01 g.
+  - type: self-test
+    question:
+      de: "Prüfe dich: Wie viel wiegen 2,0 mol Sauerstoff O₂? Ein O-Atom hat die Atommasse 16,00 u."
+      en: "Check yourself: what do 2.0 mol of oxygen O₂ weigh? An O atom has an atomic mass of 16.00 u."
+    options:
+      - text: { de: "32 g", en: "32 g" }
+        correct: false
+        info: { de: "So viel wiegt 1 mol O₂.", en: "That is what 1 mol of O₂ weighs." }
+      - text: { de: "64 g", en: "64 g" }
+        correct: true
+        info: { de: "M = 32,00 g/mol, mal 2,0 mol.", en: "M = 32.00 g/mol, times 2.0 mol." }
+      - text: { de: "16 g", en: "16 g" }
+        correct: false
+        info: { de: "Zähle die Atome in O₂ und die Stoffmenge mit.", en: "Count the atoms in O₂ and the amount too." }

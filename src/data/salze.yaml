@@ -1,0 +1,53 @@
+# Salze für die Übungen. masse: molare Masse in g/mol (wasserfrei), aus den Atommassen von konzepte/daten/elemente.yaml
+# (Branch vorgaben, CIAAW) addiert und auf zwei Stellen gerundet. Alle lösen sich bei Raumtemperatur bis mindestens
+# 1 mol/L. anionenJeFormel: so viele Anionen setzt eine Formeleinheit frei.
+- id: kochsalz
+  name: { de: Kochsalz, en: table salt }
+  formel: "NaCl"
+  masse: 58.44
+  kation: "Na⁺"
+  kationName: { de: Natrium-Ion, en: sodium ion }
+  kationenJeFormel: 1
+  anion: "Cl⁻"
+  anionName: { de: Chlorid-Ion, en: chloride ion }
+  anionenJeFormel: 1
+- id: kaliumchlorid
+  name: { de: Kaliumchlorid, en: potassium chloride }
+  formel: "KCl"
+  masse: 74.55
+  kation: "K⁺"
+  kationName: { de: Kalium-Ion, en: potassium ion }
+  kationenJeFormel: 1
+  anion: "Cl⁻"
+  anionName: { de: Chlorid-Ion, en: chloride ion }
+  anionenJeFormel: 1
+- id: kaliumbromid
+  name: { de: Kaliumbromid, en: potassium bromide }
+  formel: "KBr"
+  masse: 119.00
+  kation: "K⁺"
+  kationName: { de: Kalium-Ion, en: potassium ion }
+  kationenJeFormel: 1
+  anion: "Br⁻"
+  anionName: { de: Bromid-Ion, en: bromide ion }
+  anionenJeFormel: 1
+- id: magnesiumchlorid
+  name: { de: Magnesiumchlorid, en: magnesium chloride }
+  formel: "MgCl₂"
+  masse: 95.21
+  kation: "Mg²⁺"
+  kationName: { de: Magnesium-Ion, en: magnesium ion }
+  kationenJeFormel: 1
+  anion: "Cl⁻"
+  anionName: { de: Chlorid-Ion, en: chloride ion }
+  anionenJeFormel: 2
+- id: calciumchlorid
+  name: { de: Calciumchlorid, en: calcium chloride }
+  formel: "CaCl₂"
+  masse: 110.98
+  kation: "Ca²⁺"
+  kationName: { de: Calcium-Ion, en: calcium ion }
+  kationenJeFormel: 1
+  anion: "Cl⁻"
+  anionName: { de: Chlorid-Ion, en: chloride ion }
+  anionenJeFormel: 2

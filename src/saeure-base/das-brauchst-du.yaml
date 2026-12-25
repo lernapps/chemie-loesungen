@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Das brauchst du hier", en: "What you need here" }
+recap: [chemie/ionen-in-sauren-und-alkalischen-loesungen, chemie/reaktionsgleichung-aufstellen]
+recapTitles:
+  chemie/ionen-in-sauren-und-alkalischen-loesungen:
+    { de: "Ionen in sauren und alkalischen Lösungen", en: "Ions in acidic and alkaline solutions" }
+  chemie/reaktionsgleichung-aufstellen: { de: "Reaktionsgleichungen aufstellen", en: "Balancing chemical equations" }
+blocks:
+  - type: text
+    text:
+      de: |
+        **Ionen in sauren und alkalischen Lösungen.** Saure Lösungen enthalten **Oxonium-Ionen** H₃O⁺. Alkalische
+        Lösungen, auch Laugen genannt, enthalten **Hydroxid-Ionen** OH⁻. Daneben schwimmt immer ein Ion mit der
+        Gegenladung, deshalb ist die Lösung insgesamt nicht geladen. Salpetersäure in Wasser enthält H₃O⁺ und
+        Nitrat-Ionen NO₃⁻, Kalilauge enthält Kalium-Ionen K⁺ und OH⁻.
+      en: |
+        **Ions in acidic and alkaline solutions.** Acidic solutions contain **oxonium ions** H₃O⁺. Alkaline solutions,
+        also called alkalis, contain **hydroxide ions** OH⁻. There is always an ion with the opposite charge as well, so
+        the solution as a whole has no charge. Nitric acid in water contains H₃O⁺ and nitrate ions NO₃⁻, potassium
+        hydroxide solution contains potassium ions K⁺ and OH⁻.
+  - type: text
+    text:
+      de: |
+        **Reaktionsgleichungen aufstellen.** Links vom Pfeil stehen die Ausgangsstoffe, rechts die Produkte. Atome
+        verschwinden nicht und entstehen nicht neu, deshalb steht auf beiden Seiten von jeder Sorte die gleiche Anzahl.
+        Zum Ausgleichen änderst du nur die Zahlen vor den Formeln, nie die kleinen Zahlen in der Formel, denn das wäre
+        ein anderer Stoff.
+
+        H₂ + O₂ → H₂O ist noch nicht ausgeglichen: links 2 O, rechts 1 O. Richtig ist 2 H₂ + O₂ → 2 H₂O.
+
+        Bei Ionen muss auch die Summe der Ladungen links und rechts gleich sein.
+      en: |
+        **Balancing chemical equations.** The reactants stand left of the arrow, the products on the right. Atoms do
+        not vanish and no new ones appear, so both sides hold the same number of each kind. To balance, you only change
+        the numbers in front of the formulas, never the small numbers inside a formula, because that would be a
+        different substance.
+
+        H₂ + O₂ → H₂O is not balanced yet: 2 O on the left, 1 O on the right. The correct form is 2 H₂ + O₂ → 2 H₂O.
+
+        With ions, the sum of the charges must also be the same on both sides.
+  - type: self-test
+    question:
+      de: "Prüfe dich: Welche Gleichung ist richtig ausgeglichen?"
+      en: "Check yourself: which equation is balanced correctly?"
+    options:
+      - text: { de: "N₂ + H₂ → NH₃", en: "N₂ + H₂ → NH₃" }
+        correct: false
+        info: { de: "Zähle N und H auf beiden Seiten.", en: "Count N and H on both sides." }
+      - text: { de: "N₂ + 3 H₂ → 2 NH₃", en: "N₂ + 3 H₂ → 2 NH₃" }
+        correct: true
+        info: { de: "Beide Seiten haben 2 N und 6 H.", en: "Both sides have 2 N and 6 H." }
+      - text: { de: "N₂ + 3 H₂ → N₂H₆", en: "N₂ + 3 H₂ → N₂H₆" }
+        correct: false
+        info:
+          {
+            de: "Die Atome stimmen, aber aus NH₃ wurde ein anderer Stoff.",
+            en: "The atoms match, but NH₃ has turned into a different substance.",
+          }

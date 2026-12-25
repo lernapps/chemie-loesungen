@@ -1,0 +1,381 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Titration", en: "Titration" }
+description:
+  de: "Mit einer Titration bestimmst du, wie viel Säure in einer unbekannten Probe steckt."
+  en: "Use a titration to find out how much acid is in an unknown sample."
+competencies: [neutralisation]
+blocks:
+  - type: text
+    text:
+      de: |
+        Auf dem Labortisch steht eine Flasche Salzsäure. Niemand weiß, wie viel Säure darin steckt.
+        Natronlauge hebt Säure auf. Du gibst sie nach und nach dazu. **Wann genau hörst du auf?**
+      en: |
+        On the laboratory bench stands a bottle of hydrochloric acid. Nobody knows how much acid is in
+        it. Sodium hydroxide solution cancels out acid. You add it little by little. **When exactly do you stop?**
+  - type: definition
+    term: { de: "Titration", en: "Titration" }
+    explanation:
+      de: "Bei einer Titration gibst du zu einer Probe nach und nach eine Lösung bekannter Konzentration, bis ein **Indikator** umschlägt, ein Farbstoff, der seine Farbe wechselt."
+      en: "In a titration you add a solution of known concentration to a sample, little by little, until an **indicator**, a dye, changes colour."
+  - type: section
+    id: versuch
+    title: { de: "Titriere selbst", en: "Titrate it yourself" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Von der Natronlauge weißt du, wie viel davon in jedem Liter steckt.
+            Die Lauge steht in einer **Bürette**. Gib Lauge zu und
+            entscheide selbst, wann du den Hahn zudrehst. Beobachte dabei: Wann wechselt die Farbe? Welche Ionen
+            werden weniger, welche mehr? Merke dir das Volumen am Umschlag.
+          en: |
+            For the sodium hydroxide solution, you know how much of it is in each litre.
+            The alkali is in a **burette**. Add alkali and
+            decide for yourself when to close the tap. Watch: when does the colour change? Which ions become fewer,
+            which become more? Remember the volume at the colour change.
+      - type: definition
+        term: { de: "Bürette", en: "Burette" }
+        explanation:
+          de: "Eine Bürette ist ein Glasrohr mit Hahn und Skala. An ihr liest du das zugegebene Volumen ab."
+          en: "A burette is a glass tube with a tap and a scale. On it you read the volume you have added."
+      - type: vue-component
+        component: TitrationAnzeige
+        props:
+          texte:
+            sicherheit:
+              {
+                de: "Schutzbrille tragen. Diesen Versuch machst du nicht zu Hause.",
+                en: "Wear safety goggles. Do not do this experiment at home.",
+              }
+            stoff: { de: "Stoff", en: "Substance" }
+            teilchen: { de: "Teilchen", en: "Particles" }
+            formel: { de: "Formel", en: "Formula" }
+            buerette: { de: "Bürette: Natronlauge, 0,10 mol/L.", en: "Burette: sodium hydroxide solution, 0.10 mol/L." }
+            probe:
+              {
+                de: "Im Becherglas: 10,00 mL Salzsäure mit Bromthymolblau",
+                en: "In the beaker: 10.00 mL hydrochloric acid with bromothymol blue",
+              }
+            zugegeben: { de: "Zugegeben: {v} mL", en: "Added: {v} mL" }
+            zugeben: { de: "+ {v} mL", en: "+ {v} mL" }
+            tropfen: { de: "+ 1 Tropfen ({v} mL)", en: "+ 1 drop ({v} mL)" }
+            stopp: { de: "Hahn zu: Umschlag!", en: "Close the tap: end point!" }
+            zurueck: { de: "Zurück", en: "Back" }
+            neu: { de: "Von vorn", en: "Start again" }
+            gelb: { de: "Gelb = sauer", en: "Yellow = acidic" }
+            gruen: { de: "Grün = neutral", en: "Green = neutral" }
+            blau: { de: "Blau = alkalisch", en: "Blue = alkaline" }
+            lupe:
+              {
+                de: "Teilchen-Lupe: Jede Kugel steht für gleich viele Ionen. Eine blasse Kugel ist angebrochen, also weniger als eine ganze. Wasser-Moleküle sind nicht gezeichnet.",
+                en: "Particle magnifier: each ball stands for the same number of ions. A pale ball is a broken one, so less than a whole ball. Water molecules are not drawn.",
+              }
+            teil: { de: "{n} und 1 angebrochene Kugel", en: "{n} and 1 part ball" }
+            nurTeil: { de: "1 angebrochene Kugel", en: "1 part ball" }
+            start:
+              {
+                de: "Noch keine Lauge: In der Lösung sind H₃O⁺ und Cl⁻.",
+                en: "No alkali yet: the solution contains H₃O⁺ and Cl⁻.",
+              }
+            sauer:
+              {
+                de: "Jedes OH⁻ trifft ein H₃O⁺. Na⁺ und Cl⁻ bleiben gelöst.",
+                en: "Each OH⁻ meets an H₃O⁺. Na⁺ and Cl⁻ stay dissolved.",
+              }
+            knapp:
+              {
+                de: "Nur noch eine angebrochene Kugel H₃O⁺ ist übrig. Jetzt zählt jeder Tropfen.",
+                en: "Only a part ball of H₃O⁺ is left. Now every drop counts.",
+              }
+            neutral:
+              {
+                de: "H₃O⁺ und OH⁻ haben sich genau aufgebraucht. Gelöst bleiben Na⁺ und Cl⁻: Kochsalz.",
+                en: "H₃O⁺ and OH⁻ have used each other up exactly. Na⁺ and Cl⁻ stay dissolved: table salt.",
+              }
+            ueber:
+              {
+                de: "OH⁻ findet keinen Partner mehr: Die Lösung ist alkalisch.",
+                en: "OH⁻ finds no partner any more: the solution is alkaline.",
+              }
+            stoppGelb:
+              {
+                de: "Noch zu früh: Die Lösung ist gelb, es ist also noch H₃O⁺ übrig. Gib weiter Lauge zu.",
+                en: "Too early: the solution is yellow, so some H₃O⁺ is left. Keep adding alkali.",
+              }
+            stoppGruen:
+              {
+                de: "Umschlag getroffen. Lies an der Bürette ab, wie viel Lauge du zugegeben hast.",
+                en: "You hit the end point. Read on the burette how much alkali you have added.",
+              }
+            stoppBlau:
+              {
+                de: "Zu viel: Die Lösung ist blau, OH⁻ ist übrig. Geh zurück und taste dich tropfenweise heran.",
+                en: "Too much: the solution is blue, OH⁻ is left over. Go back and approach drop by drop.",
+              }
+            dezimal: { de: ",", en: "." }
+        nojs:
+          de: "Virtuelle Titration (Schutzbrille, nicht zu Hause): 10,00 mL Salzsäure mit Bromthymolblau. Du gibst Natronlauge (0,10 mol/L) zu. Bis 12,35 mL bleibt die Lösung gelb, bei 12,40 mL ist sie grün, ab 12,45 mL blau. Jedes OH⁻ reagiert mit einem H₃O⁺ zu Wasser; Na⁺ und Cl⁻ bleiben gelöst."
+          en: "Virtual titration (safety goggles, not at home): 10.00 mL hydrochloric acid with bromothymol blue. You add sodium hydroxide solution (0.10 mol/L). Up to 12.35 mL the solution stays yellow, at 12.40 mL it is green, from 12.45 mL on blue. Each OH⁻ reacts with an H₃O⁺ to water; Na⁺ and Cl⁻ stay dissolved."
+      - type: text
+        text:
+          de: |
+            Die Oxonium-Ionen H₃O⁺ machen die Lösung sauer. Jedes Hydroxid-Ion OH⁻ aus der Lauge bekommt von einem
+            H₃O⁺ ein Proton. Aus beiden wird je ein Wasser-Molekül, deshalb steht in der Gleichung 2 H₂O. Diese
+            Reaktion heißt **Neutralisation**. Am **Umschlag** wechselt die Farbe, weil kein H₃O⁺ mehr übrig ist.
+
+            Gleich viele H₃O⁺ und OH⁻ sind nötig, nicht unbedingt gleiche Volumina: Die Lauge kann eine andere
+            Konzentration haben als die Säure.
+          en: |
+            The oxonium ions H₃O⁺ make the solution acidic. Each hydroxide ion OH⁻ from the alkali gets one proton from
+            an H₃O⁺. Each of the two becomes a water molecule, which is why the equation says 2 H₂O. This reaction is
+            called **neutralisation**. At the **end point** the colour changes, because no H₃O⁺ is left.
+
+            You need equal numbers of H₃O⁺ and OH⁻, not necessarily equal volumes: the alkali can have a different
+            concentration from the acid.
+  - type: section
+    id: rechnen
+    title: { de: "Rechne die Konzentration aus", en: "Calculate the concentration" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Konzentration $c$ sagt, wie viel Stoffmenge $n$ in einem Volumen $V$ steckt: $c = \frac{n}{V}$.
+            Die Stoffmenge zählt man in mol. 1 mol sind 1000 mmol (Millimol). Rechnest du mol/L mal mL, kommt mmol
+            heraus. Teilst du mmol durch mL, bekommst du wieder mol/L.
+            Rechne in drei Schritten:
+
+            1. Stoffmenge der Lauge: $n = c \cdot V$
+            2. Bei Salzsäure braucht jedes H₃O⁺ ein OH⁻: Die Säure hat dieselbe Stoffmenge.
+            3. Konzentration der Säure: Stoffmenge durch Volumen der Säure.
+          en: |
+            The concentration $c$ tells you which amount of substance $n$ is in a volume $V$: $c = \frac{n}{V}$.
+            The amount of substance is counted in mol. 1 mol is 1000 mmol (millimoles). If you multiply mol/L by mL,
+            you get mmol. If you divide mmol by mL, you get mol/L again.
+            Calculate in three steps:
+
+            1. Amount of alkali: $n = c \cdot V$
+            2. With hydrochloric acid each H₃O⁺ needs one OH⁻: the acid has the same amount.
+            3. Concentration of the acid: amount divided by the volume of the acid.
+      - type: example
+        title: { de: "Beispiel mit anderen Werten", en: "Example with other values" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                20,00 mL Salzsäure brauchen 15,00 mL Natronlauge mit 0,20 mol/L.
+
+                $n = 0{,}20\ \text{mol/L} \cdot 15{,}00\ \text{mL} = 3{,}0\ \text{mmol}$
+
+                $c = \frac{3{,}0\ \text{mmol}}{20{,}00\ \text{mL}} = 0{,}15\ \text{mol/L}$
+              en: |
+                20.00 mL of hydrochloric acid need 15.00 mL of sodium hydroxide solution with 0.20 mol/L.
+
+                $n = 0.20\ \text{mol/L} \cdot 15.00\ \text{mL} = 3.0\ \text{mmol}$
+
+                $c = \frac{3.0\ \text{mmol}}{20.00\ \text{mL}} = 0.15\ \text{mol/L}$
+      - type: text
+        text:
+          de: "**Schwefelsäure** H₂SO₄ kann zwei Protonen abgeben. Für die gleiche Stoffmenge Säure brauchst du deshalb doppelt so viel OH⁻: H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O"
+          en: "**Sulfuric acid** H₂SO₄ can give away two protons. So for the same amount of acid you need twice as much OH⁻: H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O"
+  - type: section
+    id: uebung
+    title: { de: "Aufgaben", en: "Exercises" }
+    blocks:
+      - type: matching
+        id: ionen-verlauf
+        text:
+          de: "Du gibst Lauge zu, aber noch nicht bis zum Umschlag. Was geschieht mit den Ionen im Becherglas?"
+          en: "You add alkali but have not reached the end point yet. What happens to the ions in the beaker?"
+        pairs:
+          - { left: { de: "H₃O⁺", en: "H₃O⁺" }, right: { de: "werden weniger", en: "become fewer" } }
+          - { left: { de: "Na⁺", en: "Na⁺" }, right: { de: "werden mehr", en: "become more" } }
+          - { left: { de: "Cl⁻", en: "Cl⁻" }, right: { de: "bleiben gleich viele", en: "stay the same number" } }
+          - left: { de: "OH⁻", en: "OH⁻" }
+            right: { de: "sammeln sich noch nicht an", en: "do not build up yet" }
+        explanation:
+          de: "Jedes OH⁻ reagiert sofort mit einem H₃O⁺. Na⁺ und Cl⁻ reagieren nicht."
+          en: "Each OH⁻ reacts at once with an H₃O⁺. Na⁺ and Cl⁻ do not react."
+        hint: { de: "Schau in die Teilchen-Lupe.", en: "Look into the particle magnifier." }
+      - type: ordering
+        id: teilchen-verlauf
+        text:
+          de: "Du gibst Lauge zu, bis über den Umschlag hinaus. Ordne: Welche Ionen sind nacheinander in der Lösung?"
+          en: "You add alkali until you are past the end point. Put in order: which ions are in the solution, one after the other?"
+        items:
+          - { de: "H₃O⁺, Cl⁻", en: "H₃O⁺, Cl⁻" }
+          - { de: "Na⁺, H₃O⁺, Cl⁻", en: "Na⁺, H₃O⁺, Cl⁻" }
+          - { de: "Cl⁻, Na⁺", en: "Cl⁻, Na⁺" }
+          - { de: "Cl⁻, OH⁻, Na⁺", en: "Cl⁻, OH⁻, Na⁺" }
+        explanation:
+          de: "Na⁺ kommt mit der Lauge dazu, H₃O⁺ wird verbraucht, erst danach bleibt OH⁻ übrig. Cl⁻ bleibt immer."
+          en: "Na⁺ arrives with the alkali, H₃O⁺ is used up, only then is OH⁻ left over. Cl⁻ always stays."
+        hint:
+          {
+            de: "Überlege, was mit jedem Ion passiert, wenn Lauge dazukommt.",
+            en: "Think about what happens to each ion when alkali is added.",
+          }
+      - type: multiple-choice
+        id: umschlag
+        text:
+          de: "Zwei Gläser enthalten gleich viel Volumen Salzsäure. Mit derselben Natronlauge braucht Glas B doppelt so viel Lauge wie Glas A. Was stimmt am Umschlag?"
+          en: "Two beakers hold the same volume of hydrochloric acid. With the same sodium hydroxide solution, beaker B needs twice as much alkali as beaker A. What is true at the end point?"
+        options:
+          - text:
+              {
+                de: "In Glas B sind doppelt so viele Na⁺ wie in Glas A.",
+                en: "Beaker B holds twice as many Na⁺ as beaker A.",
+              }
+            correct: true
+            info: { de: "Jedes Na⁺ kommt aus der Lauge.", en: "Every Na⁺ comes from the alkali." }
+          - text:
+              {
+                de: "In Glas B waren am Anfang doppelt so viele H₃O⁺.",
+                en: "At the start beaker B held twice as many H₃O⁺.",
+              }
+            correct: true
+            info: { de: "Für jedes H₃O⁺ braucht es ein OH⁻.", en: "Each H₃O⁺ needs one OH⁻." }
+          - text:
+              {
+                de: "Glas B ist saurer als Glas A, weil seine Säure konzentrierter war.",
+                en: "Beaker B is more acidic than beaker A because its acid was more concentrated.",
+              }
+            correct: false
+            info:
+              {
+                de: "Am Umschlag ist in keinem Glas H₃O⁺ aus der Säure übrig.",
+                en: "At the end point neither beaker has H₃O⁺ from the acid left.",
+              }
+          - text:
+              {
+                de: "Dampfst du Glas B ein, bleibt nichts zurück, weil sich Säure und Lauge aufgebraucht haben.",
+                en: "If you evaporate beaker B, nothing is left because acid and alkali have used each other up.",
+              }
+            correct: false
+            info:
+              {
+                de: "Aufgebraucht sind nur H₃O⁺ und OH⁻. Na⁺ und Cl⁻ sind noch da.",
+                en: "Only H₃O⁺ and OH⁻ are used up. Na⁺ and Cl⁻ are still there.",
+              }
+        explanation:
+          de: "Mehr Lauge heißt: mehr Säure und mehr gelöstes Kochsalz."
+          en: "More alkali means more acid and more dissolved table salt."
+        hint: { de: "Folge den Ionen: Woher kommt jedes?", en: "Follow the ions: where does each come from?" }
+      - type: true-false
+        id: immer-neutral
+        text:
+          de: "Du mischst 25,00 mL Salzsäure mit 0,20 mol/L und 25,00 mL Natronlauge mit 0,10 mol/L. Gleiche Volumina und eine Neutralisation: Also hat die Lösung danach pH 7."
+          en: "You mix 25.00 mL of hydrochloric acid with 0.20 mol/L and 25.00 mL of sodium hydroxide solution with 0.10 mol/L. Equal volumes and a neutralisation: so afterwards the solution has pH 7."
+        answer: false
+        explanation:
+          de: "Die Säure ist konzentrierter, also bleibt H₃O⁺ übrig: Die Lösung ist sauer."
+          en: "The acid is more concentrated, so H₃O⁺ is left over: the solution is acidic."
+        hint:
+          {
+            de: "Vergleiche die Stoffmengen, nicht die Volumina.",
+            en: "Compare the amounts of substance, not the volumes.",
+          }
+      - type: number
+        id: probe
+        text:
+          de: "Titriere oben deine Probe bis zum Umschlag (10,00 mL Salzsäure, Natronlauge 0,10 mol/L). Welche Konzentration hat die Säure? Gib drei Nachkommastellen an."
+          en: "Titrate your sample above to the end point (10.00 mL hydrochloric acid, sodium hydroxide solution 0.10 mol/L). What is the concentration of the acid? Give three decimal places."
+        answer: 0.124
+        tolerance: 0.0002
+        unit: { de: "mol/L", en: "mol/L" }
+        mistakes:
+          - answer: 1.24
+            message:
+              {
+                de: "Das ist die Stoffmenge in mmol. Teile noch durch das Volumen der Säure.",
+                en: "That is the amount in mmol. Still divide by the volume of the acid.",
+              }
+          - answer: 0.081
+            message:
+              {
+                de: "Du hast die Volumina vertauscht. Die Stoffmenge kommt von der Lauge.",
+                en: "You swapped the volumes. The amount of substance comes from the alkali.",
+              }
+          - answer: 0.12
+            message:
+              {
+                de: "Lies das Volumen auf zwei Nachkommastellen ab und runde erst am Ende auf drei.",
+                en: "Read the volume to two decimal places and round only at the end, to three.",
+              }
+        hint: { de: "Berechne zuerst die Stoffmenge der Lauge.", en: "First calculate the amount of alkali." }
+        explanation:
+          de: "Stoffmenge der Lauge durch Volumen der Säure."
+          en: "Amount of alkali divided by volume of acid."
+      - type: generated
+        id: saeure-konzentration
+        given:
+          cl: { oneOf: [0.1, 0.2, 0.5] }
+          vl: { int: [8, 30] }
+          va: { oneOf: [10, 20, 25] }
+        where: ["vl != va", "decimals(cl * vl / va) <= 2"]
+        task:
+          text:
+            de: "{{va}} mL Salzsäure brauchen bis zum Umschlag {{vl}} mL Natronlauge mit {{cl}} mol/L. Welche Konzentration hat die Säure? Gib zwei Nachkommastellen an."
+            en: "{{va}} mL of hydrochloric acid need {{vl}} mL of sodium hydroxide solution with {{cl}} mol/L to reach the end point. What is the concentration of the acid? Give two decimal places."
+        answer:
+          {
+            value: "cl * vl / va",
+            compare: { number: { decimals: 2, tolerance: 0.001, unit: { de: "mol/L", en: "mol/L" } } },
+          }
+        mistakes:
+          - value: "cl * va / vl"
+            message:
+              {
+                de: "Du hast die Volumina vertauscht. Die Stoffmenge kommt von der Lauge.",
+                en: "You swapped the volumes. The amount of substance comes from the alkali.",
+              }
+          - value: "cl * vl"
+            message:
+              {
+                de: "Das ist die Stoffmenge in mmol, noch keine Konzentration.",
+                en: "That is the amount in mmol, not yet a concentration.",
+              }
+        hint: { de: "Erst $n = c \\cdot V$ für die Lauge.", en: "First $n = c \\cdot V$ for the alkali." }
+        steps:
+          - de: "$n = c \\cdot V$ für die Lauge: {{cl}} mol/L mal {{vl}} mL."
+            en: "$n = c \\cdot V$ for the alkali: {{cl}} mol/L times {{vl}} mL."
+          - de: "Teile durch die {{va}} mL Säure: {{answer}} mol/L."
+            en: "Divide by the {{va}} mL of acid: {{answer}} mol/L."
+      - type: generated
+        id: schwefelsaeure-volumen
+        given:
+          ca: { oneOf: [0.05, 0.1, 0.15, 0.2] }
+          va: { oneOf: [10, 20, 25] }
+          cl: { oneOf: [0.1, 0.2, 0.5] }
+        where: ["decimals(2 * ca * va / cl) <= 1"]
+        task:
+          text:
+            de: "Du titrierst {{va}} mL Schwefelsäure H₂SO₄ mit {{ca}} mol/L. Die Natronlauge hat {{cl}} mol/L. Wie viele mL Lauge brauchst du bis zum Umschlag? Gib höchstens eine Nachkommastelle an."
+            en: "You titrate {{va}} mL of sulfuric acid H₂SO₄ with {{ca}} mol/L. The sodium hydroxide solution has {{cl}} mol/L. How many mL of alkali do you need to reach the end point? Give at most one decimal place."
+        answer: { value: "2 * ca * va / cl", compare: { number: { decimals: 1, unit: { de: "mL", en: "mL" } } } }
+        mistakes:
+          - value: "ca * va / cl"
+            message:
+              {
+                de: "Schau in die Gleichung: Wie viele NaOH braucht ein H₂SO₄?",
+                en: "Look at the equation: how many NaOH does one H₂SO₄ need?",
+              }
+          - value: "ca * va / (2 * cl)"
+            message:
+              {
+                de: "Du hast durch die Zahl der Protonen geteilt. Braucht die Säure mehr oder weniger Lauge?",
+                en: "You divided by the number of protons. Does the acid need more alkali or less?",
+              }
+        hint: { de: "Ein H₂SO₄ gibt zwei Protonen ab.", en: "One H₂SO₄ gives away two protons." }
+        steps:
+          - de: "Stoffmenge der Säure: {{ca}} mol/L mal {{va}} mL."
+            en: "Amount of acid: {{ca}} mol/L times {{va}} mL."
+          - de: "Doppelt so viel OH⁻, dann durch {{cl}} mol/L teilen: {{answer}} mL."
+            en: "Twice as much OH⁻, then divide by {{cl}} mol/L: {{answer}} mL."
+      - type: note
+        title: { de: "Rückblick", en: "Looking back" }
+        blocks:
+          - type: text
+            text:
+              de: "Aus der unbekannten Säure ist eine bekannte geworden: Du hast gemessen, wie viel Lauge sie bis zum Umschlag braucht."
+              en: "The unknown acid is now a known one: you measured how much alkali it takes to reach the end point."

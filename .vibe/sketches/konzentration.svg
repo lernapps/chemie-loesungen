@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 775 438" width="775" height="438" font-family="sans-serif">
+<title>Skizze KonzentrationAnzeige</title>
+<rect width="775" height="438" fill="#fff"/>
+<text x="10" y="22" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">KonzentrationAnzeige: zwei Regler, Farbe der Kupfersulfat-Lösung (2 Stände + Grenze)</text>
+<rect x="10" y="36" width="245" height="330" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="20" y="46" width="51" height="18" rx="9" fill="#1b7f3b" stroke="#1b7f3b" stroke-width="1.5"/><text x="28" y="59" font-size="11" text-anchor="start" fill="#fff" font-weight="bold">Stoff</text>
+<path d="M80 80 v120 q0 10 10 10 h85 q10 0 10 -10 v-120" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="82" y="98.0" width="101" height="110.0" fill="#1565c0" opacity="0.31"/>
+<text x="25" y="245" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="normal">Stoffmenge n: 0,10 mol</text>
+<line x1="25" y1="259" x2="235" y2="259" stroke="#666" stroke-width="4"/>
+<circle cx="235.0" cy="259.0" r="9" fill="#fff" stroke="#1a1a1a"/>
+<text x="25" y="289" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="normal">Volumen V: 500 mL</text>
+<line x1="25" y1="303" x2="235" y2="303" stroke="#666" stroke-width="4"/>
+<circle cx="235.0" cy="303.0" r="9" fill="#fff" stroke="#1a1a1a"/>
+<rect x="20" y="330" width="58" height="18" rx="9" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.5"/><text x="28" y="343" font-size="11" text-anchor="start" fill="#fff" font-weight="bold">Formel</text>
+<text x="90" y="343" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="bold">c = n / V = 0,20 mol/L</text>
+<rect x="265" y="36" width="245" height="330" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="275" y="46" width="51" height="18" rx="9" fill="#1b7f3b" stroke="#1b7f3b" stroke-width="1.5"/><text x="283" y="59" font-size="11" text-anchor="start" fill="#fff" font-weight="bold">Stoff</text>
+<path d="M335 80 v120 q0 10 10 10 h85 q10 0 10 -10 v-120" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="337" y="164.0" width="101" height="44.0" fill="#1565c0" opacity="0.55"/>
+<text x="280" y="245" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="normal">Stoffmenge n: 0,10 mol</text>
+<line x1="280" y1="259" x2="490" y2="259" stroke="#666" stroke-width="4"/>
+<circle cx="490.0" cy="259.0" r="9" fill="#fff" stroke="#1a1a1a"/>
+<text x="280" y="289" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="normal">Volumen V: 200 mL</text>
+<line x1="280" y1="303" x2="490" y2="303" stroke="#666" stroke-width="4"/>
+<circle cx="332.5" cy="303.0" r="9" fill="#fff" stroke="#1a1a1a"/>
+<rect x="275" y="330" width="58" height="18" rx="9" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.5"/><text x="283" y="343" font-size="11" text-anchor="start" fill="#fff" font-weight="bold">Formel</text>
+<text x="345" y="343" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="bold">c = n / V = 0,50 mol/L</text>
+<rect x="520" y="36" width="245" height="330" rx="6" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+<rect x="530" y="46" width="51" height="18" rx="9" fill="#1b7f3b" stroke="#1b7f3b" stroke-width="1.5"/><text x="538" y="59" font-size="11" text-anchor="start" fill="#fff" font-weight="bold">Stoff</text>
+<path d="M590 80 v120 q0 10 10 10 h85 q10 0 10 -10 v-120" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="592" y="164.0" width="101" height="44.0" fill="#1565c0" opacity="0.31"/>
+<text x="535" y="245" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="normal">Stoffmenge n: 0,04 mol</text>
+<line x1="535" y1="259" x2="745" y2="259" stroke="#666" stroke-width="4"/>
+<circle cx="587.5" cy="259.0" r="9" fill="#fff" stroke="#1a1a1a"/>
+<text x="535" y="289" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="normal">Volumen V: 200 mL</text>
+<line x1="535" y1="303" x2="745" y2="303" stroke="#666" stroke-width="4"/>
+<circle cx="587.5" cy="303.0" r="9" fill="#fff" stroke="#1a1a1a"/>
+<rect x="530" y="330" width="58" height="18" rx="9" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.5"/><text x="538" y="343" font-size="11" text-anchor="start" fill="#fff" font-weight="bold">Formel</text>
+<text x="600" y="343" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="bold">c = n / V = 0,20 mol/L</text>
+<text x="10" y="388" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="normal">Links → Mitte: gleiches n, weniger V: dunkler. Mitte → rechts: weniger n: heller. Regler n 0,02–0,10 mol, V 100–500 mL,</text>
+<text x="10" y="404" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="normal">deshalb c höchstens 1,0 mol/L (löslich sind etwa 1,27 mol/L). Farbtiefe ist eine Näherung. Zahl der Farbe steht immer als Text da.</text>
+<text x="10" y="430" font-size="12" fill="#1a1a1a" font-weight="bold">Immer sichtbar: GHS05, GHS09 · „Nicht zu Hause, nicht in den Abfluss.“</text>
+</svg>

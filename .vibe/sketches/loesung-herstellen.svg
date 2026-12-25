@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 342" width="620" height="342" font-family="sans-serif">
+<title>Skizze Messkolben in vier Schritten</title>
+<rect width="620" height="342" fill="#fff"/>
+<text x="10" y="22" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">Zeichnung loesung-herstellen: 250 mL Kochsalzlösung, c = 0,20 mol/L</text>
+<text x="10" y="40" font-size="13" text-anchor="start" fill="#1a1a1a" font-weight="normal">m = c · V · M = 0,20 mol/L · 0,250 L · 58,44 g/mol ≈ 2,92 g</text>
+<rect x="35" y="225" width="80" height="22" rx="6" fill="#eee" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="75" y="241" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">2,92 g</text>
+<path d="M50 224 q25 -30 50 0 z" fill="#1565c0"/>
+<text x="75" y="285" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">1 Abwiegen:</text>
+<text x="75" y="301" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">2,92 g</text>
+<path d="M210 80 v70 c-60 20 -55 100 -20 105 h60 c35 -5 40 -85 -20 -105 v-70" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M174 215 c0 20 6 36 18 38 h56 c12 -2 18 -18 18 -38 z" fill="#1565c0" opacity="0.45"/>
+<line x1="206" y1="120" x2="234" y2="120" stroke="#c00" stroke-width="2"/>
+<text x="225" y="285" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">2 In den Kolben,</text>
+<text x="225" y="301" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">etwas Wasser, lösen</text>
+<path d="M360 80 v70 c-60 20 -55 100 -20 105 h60 c35 -5 40 -85 -20 -105 v-70" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M360 120 v30 c-55 25 -45 95 -18 103 h56 c27 -8 37 -78 -18 -103 v-30 z" fill="#1565c0" opacity="0.3"/>
+<line x1="356" y1="120" x2="384" y2="120" stroke="#c00" stroke-width="2"/>
+<text x="375" y="285" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">3 Bis zum Strich</text>
+<text x="375" y="301" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">auffüllen</text>
+<path d="M510 80 v70 c-60 20 -55 100 -20 105 h60 c35 -5 40 -85 -20 -105 v-70" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M510 120 v30 c-55 25 -45 95 -18 103 h56 c27 -8 37 -78 -18 -103 v-30 z" fill="#1565c0" opacity="0.3"/>
+<line x1="506" y1="120" x2="534" y2="120" stroke="#c00" stroke-width="2"/>
+<rect x="506" y="66" width="28" height="14" rx="6" fill="#999" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="525" y="285" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">4 Stopfen drauf,</text>
+<text x="525" y="301" font-size="12" text-anchor="middle" fill="#1a1a1a" font-weight="normal">schütteln</text>
+<text x="10" y="330" font-size="12" text-anchor="start" fill="#1a1a1a" font-weight="bold">Merke: erst wenig Wasser, dann bis zum Strich. Nicht 250 mL Wasser zum Salz geben.</text>
+</svg>

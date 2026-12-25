@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/chemische-reaktion
+title: { de: "Salze, Säuren und Laugen in Wasser", en: "Salts, acids and alkalis in water" }
+intro:
+  de: "Was geschieht mit Salz aus der Küche oder Säure aus Zitronen im Wasser? Du beobachtest Versuche und mischst Salzwasser nach Rezept. Dann bestimmst du, wie viel Säure in einer Probe steckt."
+  en: "What happens in water to kitchen salt or the acid from lemons? You watch experiments and mix salt water to a recipe. Then you find out how much acid is in a sample."
+languages: [de, en]
+chapters: [salze, saeure-base]

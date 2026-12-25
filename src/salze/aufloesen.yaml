@@ -1,0 +1,363 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Ein Salz löst sich", en: "A salt dissolves" }
+description:
+  de: "Wohin verschwindet Salz im Wasser? Du siehst nach, was die Wasser-Moleküle mit dem Kristall machen."
+  en: "Where does salt go in water? You look at what the water molecules do to the crystal."
+competencies: [salze-loesen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest in einem und rührst Salz
+        in Wasser. Bald siehst du nichts mehr. **Ist das Salz weg, oder steckt es noch darin?**
+      en: |
+        Chemistry often happens in a laboratory. Imagine you work in one and stir salt into water.
+        Soon you see nothing. **Is the salt gone, or is it still in there?**
+  - type: definition
+    term: { de: "Lösung", en: "Solution" }
+    explanation:
+      de: "In einer Lösung ist ein Stoff in so kleinen Teilchen gleichmäßig in einer Flüssigkeit verteilt, dass du sie nicht sehen kannst. Die Lösung sieht klar aus."
+      en: "In a solution a substance is spread evenly through a liquid in particles so small that you cannot see them. The solution looks clear."
+  - type: section
+    id: versuch
+    title: { de: "Beobachte den Versuch", en: "Watch the experiment" }
+    blocks:
+      - type: text
+        text:
+          de: "Du nimmst Kochsalz. In der Chemie heißt es Natriumchlorid. Zwei Stäbe und eine Lampe prüfen, ob eine Flüssigkeit Strom leitet. Leuchtet die Lampe, fließt Strom. Achte darauf, wann das geschieht."
+          en: "You use table salt. In chemistry it is called sodium chloride. Two rods and a lamp test whether a liquid conducts electricity. If the lamp lights up, a current flows. Watch when that happens."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [leitfaehigkeit]
+          sicherheit: []
+          texte:
+            bild:
+              de: "Aufbau des Versuchs: ein Becherglas mit zwei Stäben und einer Lampe. Was man sieht, steht im Satz darunter."
+              en: "Set-up of the experiment: a beaker with two rods and a lamp. The sentence below says what you see."
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: {}
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
+          schritte:
+            - satz:
+                {
+                  de: "Die Stäbe stecken in reinem Wasser. Die Lampe bleibt aus.",
+                  en: "The rods are in pure water. The lamp stays off.",
+                }
+              inhalt: { fluessig: 0.8, farbe: wasser }
+              stand: { lampe: false }
+            - satz:
+                {
+                  de: "Du gibst Kochsalz dazu. Die weißen Kristalle sinken auf den Boden, und die Lampe beginnt zu leuchten.",
+                  en: "You add table salt. The white crystals sink to the bottom, and the lamp starts to light up.",
+                }
+              inhalt: { fluessig: 0.8, farbe: wasser, feststoff: weiss }
+              stand: { lampe: true }
+            - satz:
+                {
+                  de: "Nach dem Rühren siehst du kein Salz mehr. Die Flüssigkeit ist klar, und die Lampe leuchtet.",
+                  en: "After stirring you see no more salt. The liquid is clear, and the lamp lights up.",
+                }
+              inhalt: { fluessig: 0.8, farbe: wasser }
+              stand: { lampe: true }
+        nojs:
+          de: "Bild in 3 Schritten: Zwei Stäbe mit einer Lampe stecken in reinem Wasser, die Lampe bleibt aus. Kochsalz sinkt auf den Boden, und die Lampe beginnt zu leuchten. Nach dem Rühren ist das Salz nicht mehr zu sehen, die Lampe leuchtet weiter."
+          en: "Picture in 3 steps: two rods with a lamp are in pure water, the lamp stays off. Table salt sinks to the bottom, and the lamp starts to light up. After stirring you cannot see the salt any more, and the lamp stays on."
+      - type: text
+        text:
+          de: "Strom fließt durch eine Flüssigkeit nur, wenn sich darin geladene Teilchen bewegen. Also ist das Salz noch da: in Teilchen, die eine Ladung tragen und sich bewegen."
+          en: "A current only flows through a liquid if charged particles move in it. So the salt is still there: as particles that carry a charge and move."
+  - type: section
+    id: teilchen
+    title: { de: "Was die Wasser-Moleküle tun", en: "What the water molecules do" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die geladenen Teilchen sind **Ionen**: Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Schon im festen Kochsalz
+            sitzen sie abwechselnd im **Ionengitter**.
+
+            Ein Wasser-Molekül ist ein **Dipol**: Die Seite mit dem O ist ein wenig negativ (δ−), die beiden H sind ein
+            wenig positiv (δ+). Solche kleinen Ladungen heißen **Partialladungen**. Gehe die vier Schritte durch. Welche Seite zeigt zu welchem Ion?
+          en: |
+            The charged particles are **ions**: sodium ions Na⁺ and chloride ions Cl⁻. They already alternate in
+            an **ionic lattice** in solid table salt.
+
+            A water molecule is a **dipole**: the side with the O is slightly negative (δ−), the two H are slightly
+            positive (δ+). Such small charges are called **partial charges**. Go through the four steps. Which side points to which ion?
+      - type: definition
+        term: { de: "Ion", en: "Ion" }
+        explanation:
+          de: "Ein Ion ist ein elektrisch geladenes Teilchen, positiv oder negativ."
+          en: "An ion is an electrically charged particle, positive or negative."
+      - type: definition
+        term: { de: "Ionengitter", en: "Ionic lattice" }
+        explanation:
+          de: "In einem Ionengitter sitzen positive und negative Ionen abwechselnd an festen Plätzen."
+          en: "In an ionic lattice, positive and negative ions alternate in fixed places."
+      - type: definition
+        term: { de: "Dipol", en: "Dipole" }
+        explanation:
+          de: "Ein Dipol ist ein Molekül mit einer etwas negativen und einer etwas positiven Seite."
+          en: "A dipole is a molecule with a slightly negative and a slightly positive side."
+      - type: vue-component
+        component: AufloesenAnzeige
+        props:
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            bild:
+              de: "Teilchenbild: Natrium-Ionen, Chlorid-Ionen und Wasser-Moleküle. Was geschieht, steht im Satz darunter."
+              en: "Particle picture: sodium ions, chloride ions and water molecules. The sentence below says what happens."
+            zaehlung: { de: "Im Bild: {na} Na⁺ und {cl} Cl⁻", en: "In the picture: {na} Na⁺ and {cl} Cl⁻" }
+            wasser:
+              de: "Wasser-Molekül: großes O (rot, δ−), zwei kleine H (weiß, δ+)."
+              en: "Water molecule: large O (red, δ−), two small H (white, δ+)."
+            modell:
+              de: "Das Bild ist ein Modell: In Wirklichkeit sind es viel mehr Wasser-Moleküle, und alles ist räumlich."
+              en: "The picture is a model: in reality there are far more water molecules, and everything is three-dimensional."
+          saetze:
+            - de: "Der Kristall liegt im Wasser. In seinem Gitter wechseln sich Natrium-Ionen (Na⁺) und Chlorid-Ionen (Cl⁻) ab."
+              en: "The crystal is in water. In its lattice, sodium ions (Na⁺) and chloride ions (Cl⁻) alternate."
+            - de: "Wasser-Moleküle am Kristall drehen sich, weil sich entgegengesetzte Ladungen anziehen: Das O zeigt zum Na⁺, ein H zum Cl⁻."
+              en: "Water molecules at the crystal turn, because opposite charges attract: the O points to Na⁺, an H points to Cl⁻."
+            - de: "Ionen an den Ecken gehen zuerst, weil sie die wenigsten Nachbarn haben. Wasser-Moleküle ziehen sie heraus und umhüllen sie."
+              en: "Ions at the corners leave first, because they have the fewest neighbours. Water molecules pull them out and surround them."
+            - de: "Der Kristall ist gelöst. Jedes Ion bewegt sich einzeln in einer Hülle aus Wasser-Molekülen. Kein Ion ist verschwunden."
+              en: "The crystal has dissolved. Each ion moves on its own in a shell of water molecules. No ion has disappeared."
+        nojs:
+          de: "Bild in 4 Schritten: Ein Kristall aus Na⁺ und Cl⁻ liegt im Wasser. Wasser-Moleküle drehen ihr O zum Na⁺ und ein H zum Cl⁻, lösen zuerst die Ionen an den Ecken heraus und umhüllen am Ende jedes Ion einzeln. Kein Ion verschwindet."
+          en: "Picture in 4 steps: a crystal of Na⁺ and Cl⁻ is in water. Water molecules turn their O to Na⁺ and an H to Cl⁻, pull out the ions at the corners first and in the end surround each ion on its own. No ion disappears."
+      - type: definition
+        term: { de: "Hydrathülle", en: "Hydration shell" }
+        explanation:
+          de: "Die Wasser-Moleküle, die ein gelöstes Ion umgeben, bilden seine Hydrathülle. Ihre passende Seite zeigt zum Ion."
+          en: "The water molecules around a dissolved ion form its hydration shell. They point the matching side at the ion."
+  - type: section
+    id: formel
+    title: { de: "Ein anderes Salz", en: "Another salt" }
+    blocks:
+      - type: text
+        text:
+          de: "Magnesiumchlorid MgCl₂ löst sich genauso. Seine Ionen sind Mg²⁺ und Cl⁻. Wechsle zwischen den beiden Zuständen und zähle: Wie viele Cl⁻ kommen auf ein Mg²⁺?"
+          en: "Magnesium chloride MgCl₂ dissolves in the same way. Its ions are Mg²⁺ and Cl⁻. Switch between the two states and count: how many Cl⁻ come with one Mg²⁺?"
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: ion
+          texte:
+            ebene: { de: Teilchen, en: Particles }
+            wahl: { de: Zustand, en: State }
+            pause: { de: Pause, en: Pause }
+            weiter: { de: Bewegen, en: Move }
+          arten:
+            - id: mg
+              name: { de: Magnesium-Ion, en: magnesium ion }
+              ladung: 2
+              kugeln: [{ symbol: { de: Mg, en: Mg }, x: 0, y: 0 }]
+            - id: cl
+              name: { de: Chlorid-Ion, en: chloride ion }
+              ladung: -1
+              kugeln: [{ symbol: { de: Cl, en: Cl }, x: 0, y: 0 }]
+            - id: wasser
+              name: { de: Wasser-Molekül, en: water molecule }
+              kugeln:
+                - { symbol: { de: H, en: H }, x: -18, y: 13 }
+                - { symbol: { de: H, en: H }, x: 18, y: 13 }
+                - { symbol: { de: O, en: O }, x: 0, y: 0 }
+          szenen:
+            - id: fest
+              name: { de: fest, en: solid }
+              anordnung: gitter
+              satz:
+                {
+                  de: "Im festen Salz sitzen die Ionen dicht an festen Plätzen.",
+                  en: "In the solid salt the ions sit close together in fixed places.",
+                }
+              teilchen: [{ art: mg, anzahl: 2 }, { art: cl, anzahl: 4 }]
+            - id: geloest
+              name: { de: in Wasser gelöst, en: dissolved in water }
+              anordnung: geloest
+              satz:
+                {
+                  de: "Jedes Ion hat seine eigene Hydrathülle. Kein Cl⁻ hängt fest an einem Mg²⁺.",
+                  en: "Each ion has its own hydration shell. No Cl⁻ is stuck to an Mg²⁺.",
+                }
+              teilchen: [{ art: mg, anzahl: 2 }, { art: cl, anzahl: 4 }, { art: wasser, anzahl: 18 }]
+        nojs:
+          de: "Bild: Magnesiumchlorid fest und in Wasser gelöst. Auf jedes Mg²⁺ kommen zwei Cl⁻. Gelöst hat jedes Ion eine eigene Hülle aus Wasser-Molekülen."
+          en: "Picture: magnesium chloride, solid and dissolved in water. There are two Cl⁻ for each Mg²⁺. Dissolved, each ion has its own shell of water molecules."
+      - type: text
+        text:
+          de: |
+            Als Gleichung schreibst du nur die Ionen auf. Wasser ist hier kein Ausgangsstoff, denn
+            die Wasser-Moleküle bleiben Wasser-Moleküle:
+
+            NaCl → Na⁺ + Cl⁻
+
+            MgCl₂ → Mg²⁺ + 2 Cl⁻
+
+            Das Bild ist ein flaches Modell: Ein echtes Gitter ist räumlich.
+          en: |
+            As an equation you write down only the ions. Water is not a reactant here, because the water molecules
+            stay water molecules:
+
+            NaCl → Na⁺ + Cl⁻
+
+            MgCl₂ → Mg²⁺ + 2 Cl⁻
+
+            The picture is a flat model: a real lattice is three-dimensional.
+  - type: section
+    id: uebung
+    title: { de: "Aufgaben", en: "Exercises" }
+    blocks:
+      - type: matching
+        id: ion-wasser
+        text:
+          de: "Vier Beschreibungen zeigen je ein Ion aus LiBr oder MgCl₂ in seiner Hydrathülle. Welches Ion ist es jeweils?"
+          en: "Four descriptions each show one ion from LiBr or MgCl₂ in its hydration shell. Which ion is it in each case?"
+        pairs:
+          - left: { de: "LiBr: H zeigen nach innen", en: "LiBr: H point inwards" }
+            right: { de: "Br⁻", en: "Br⁻" }
+          - left: { de: "LiBr: O zeigen nach innen", en: "LiBr: O point inwards" }
+            right: { de: "Li⁺", en: "Li⁺" }
+          - left: { de: "MgCl₂: H zeigen nach innen", en: "MgCl₂: H point inwards" }
+            right: { de: "Cl⁻", en: "Cl⁻" }
+          - left: { de: "MgCl₂: O zeigen nach innen", en: "MgCl₂: O point inwards" }
+            right: { de: "Mg²⁺", en: "Mg²⁺" }
+        explanation:
+          de: "Die etwas positiven H zeigen zu negativen Ionen, das etwas negative O zu positiven. Metalle bilden hier die positiven Ionen."
+          en: "The slightly positive H point to negative ions, the slightly negative O to positive ones. Here the metals form the positive ions."
+        hint:
+          de: "Überlege zuerst, welche Ladung das Ion in der Mitte haben muss."
+          en: "First think about which charge the ion in the middle must have."
+      - type: multiple-choice
+        id: calciumchlorid
+        text:
+          de: "Calciumchlorid CaCl₂ löst sich in Wasser. Welche Aussagen stimmen?"
+          en: "Calcium chloride CaCl₂ dissolves in water. Which statements are true?"
+        options:
+          - text: { de: "In der Lösung schwimmen CaCl₂-Moleküle.", en: "CaCl₂ molecules float in the solution." }
+            correct: false
+            info:
+              de: "Ein Salz besteht aus Ionen, nicht aus Molekülen. Jedes Ion bekommt eine eigene Hülle."
+              en: "A salt is made of ions, not molecules. Each ion gets its own shell."
+          - text:
+              de: "In der Lösung sind doppelt so viele Cl⁻ wie Ca²⁺."
+              en: "The solution holds twice as many Cl⁻ as Ca²⁺."
+            correct: true
+            info:
+              de: "Die Formel sagt, in welchem Verhältnis die Ionen im Salz stecken. Keines geht verloren."
+              en: "The formula gives the ratio of the ions in the salt. None gets lost."
+          - text: { de: "Das Salz schmilzt im Wasser.", en: "The salt melts in the water." }
+            correct: false
+            info:
+              de: "Beim Schmelzen wird ein Stoff durch Hitze flüssig. Hier holen Wasser-Moleküle die Ionen auseinander."
+              en: "In melting, heat turns a substance liquid. Here water molecules pull the ions apart."
+          - text:
+              de: "Die Wasser-Moleküle drehen ihr O zu den Ca²⁺."
+              en: "The water molecules turn their O to the Ca²⁺."
+            correct: true
+            info:
+              de: "Die O-Seite ist etwas negativ, das Calcium-Ion ist positiv."
+              en: "The O side is slightly negative, the calcium ion is positive."
+        explanation:
+          de: "Beim Lösen trennen sich die Ionen, die schon im festen Salz da waren. CaCl₂ → Ca²⁺ + 2 Cl⁻"
+          en: "In dissolving, the ions that were already in the solid separate. CaCl₂ → Ca²⁺ + 2 Cl⁻"
+      - type: single-choice
+        id: masse
+        text:
+          de: "Du löst 3,0 g Kaliumbromid in 50,0 g Wasser. Die Waage zeigt für die Lösung (ohne Glas) 53,0 g. Welche Begründung stimmt?"
+          en: "You dissolve 3.0 g of potassium bromide in 50.0 g of water. The balance shows 53.0 g for the solution (without the glass). Which reason is right?"
+        options:
+          - text:
+              de: "Das Salz ist zu Wasser geworden, und das wiegt gleich viel."
+              en: "The salt has turned into water, which weighs the same."
+            correct: false
+            info:
+              de: "Denk an den Leitfähigkeitsversuch: Welche Teilchen sind noch in der Lösung?"
+              en: "Think of the conductivity experiment: which particles are still in the solution?"
+          - text:
+              de: "Alle Ionen und Wasser-Moleküle sind noch da, nur anders verteilt."
+              en: "All ions and water molecules are still there, just spread differently."
+            correct: true
+            info:
+              de: "Kein Teilchen ist dazugekommen oder verschwunden."
+              en: "No particle has been added or lost."
+          - text:
+              de: "Die Ionen sind verschwunden, aber ihre Masse bleibt im Wasser zurück."
+              en: "The ions have gone, but their mass stays behind in the water."
+            correct: false
+            info:
+              de: "Kann es Masse ohne Teilchen geben?"
+              en: "Can there be mass without particles?"
+          - text:
+              de: "Die Ionen stecken jetzt in den Wasser-Molekülen."
+              en: "The ions are now inside the water molecules."
+            correct: false
+            info:
+              de: "Sieh dir im letzten Schritt des Teilchenbilds an, wo die Wasser-Moleküle sind."
+              en: "Look at where the water molecules are in the last step of the particle picture."
+        explanation:
+          de: "Beim Lösen werden Teilchen nur anders verteilt. Deshalb ändert sich die Gesamtmasse nicht."
+          en: "Dissolving only spreads particles out differently. So the total mass does not change."
+      - type: single-choice
+        id: benzin
+        text:
+          de: "In Benzin löst sich Kochsalz fast nicht. Benzin-Moleküle haben fast keine Partialladungen. Warum bleibt der Kristall liegen?"
+          en: "Table salt hardly dissolves in petrol. Petrol molecules have almost no partial charges. Why does the crystal stay as it is?"
+        options:
+          - text:
+              de: "Die Ionen im Kristall werden kaum angezogen und bleiben zusammen."
+              en: "Hardly anything attracts the ions in the crystal, so they stay together."
+            correct: true
+            info:
+              de: "Ohne Partialladungen halten die Moleküle kein Ion fest genug, um es aus dem Gitter zu holen."
+              en: "Without partial charges the molecules cannot hold an ion well enough to take it out of the lattice."
+          - text:
+              de: "Festes Salz hat noch keine Ionen. Nur Wasser macht welche."
+              en: "Solid salt has no ions yet. Only water makes them."
+            correct: false
+            info:
+              de: "Die Ionen sitzen schon im Gitter. Wasser trennt sie nur."
+              en: "The ions are already in the lattice. Water only separates them."
+          - text:
+              de: "Benzin ist zu kalt, um das Salz zu schmelzen."
+              en: "Petrol is too cold to melt the salt."
+            correct: false
+            info:
+              de: "Lösen ist kein Schmelzen. Es kommt darauf an, wer die Ionen anzieht."
+              en: "Dissolving is not melting. What matters is what attracts the ions."
+          - text:
+              de: "Die Ionen lösen sich, bleiben aber unsichtbar am Boden."
+              en: "The ions dissolve but stay invisible at the bottom."
+            correct: false
+            info:
+              de: "Dann wäre der Kristall verschwunden. Er ist aber noch zu sehen."
+              en: "Then the crystal would have gone. But you can still see it."
+        explanation:
+          de: "Wasser-Moleküle sind Dipole. Deshalb ziehen sie Ionen an und können sie aus dem Gitter holen."
+          en: "Water molecules are dipoles. That is why they attract ions and can take them out of the lattice."
+      - type: ordering
+        id: eindampfen
+        text:
+          de: "Nun rückwärts: Du erhitzt die Salzlösung, bis das Wasser weg ist. Ordne, was nacheinander geschieht."
+          en: "Now backwards: you heat the salt solution until the water is gone. Put what happens in order."
+        items:
+          - { de: "Wasser verdampft.", en: "Water evaporates." }
+          - { de: "Die Ionen rücken näher.", en: "The ions move closer." }
+          - { de: "Na⁺ und Cl⁻ lagern sich an.", en: "Na⁺ and Cl⁻ join up." }
+          - { de: "Kristalle liegen im Glas.", en: "Crystals lie in the glass." }
+        explanation:
+          de: "Fehlt das Wasser, verlieren die Ionen ihre Hüllen. Entgegengesetzte Ladungen ziehen sich an und bauen wieder ein Gitter."
+          en: "Without water the ions lose their shells. Opposite charges attract and build a lattice again."
+        hint:
+          de: "Überlege, was die Ionen auseinanderhält und was davon zuerst verschwindet."
+          en: "Think about what keeps the ions apart and what goes first."
